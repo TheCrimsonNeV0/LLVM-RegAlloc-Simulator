@@ -2,6 +2,7 @@ from pathlib import Path
 from parser import parse_assembly
 from liveness import analyze_liveness
 from interference import build_interference_graph
+from allocator import greedy_allocate
 
 
 def format_set(values: set[str]) -> str:
@@ -41,6 +42,17 @@ def main():
     print("\n=== Interference Graph ===")
     for register, neighbors in graph.items():
         print(f"{register}: {sorted(neighbors)}")
+
+
+    allocation = greedy_allocate(graph, num_registers=2)
+
+    print("\n=== Greedy Register Allocation ===")
+
+    for reg, physical in sorted(allocation.assignments.items()):
+        assigned = physical if physical is not None else "SPILL"
+        print(f"{reg} -> {assigned}")
+
+    print(f"\nSpilled registers: {sorted(allocation.spills)}")
 
 
 if __name__ == "__main__":
