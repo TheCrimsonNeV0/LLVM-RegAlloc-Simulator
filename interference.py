@@ -23,4 +23,11 @@ def build_interference_graph(
         for a, b in combinations(sorted(live_set), 2):
             add_edge(a, b)
 
+    # Even an unused destination writes a register and must not clobber a
+    # different value live after the instruction. Sources are read first.
+    for defs, live_out in zip(result.defs, result.live_out):
+        for dest in defs:
+            for live in live_out:
+                add_edge(dest, live)
+
     return graph

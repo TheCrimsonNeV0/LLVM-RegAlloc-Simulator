@@ -1,18 +1,43 @@
+import argparse
 from pathlib import Path
 from parser import parse_assembly
 from liveness import analyze_liveness
 from interference import build_interference_graph
 from allocator import greedy_allocate
+from cost_model import AllocatorCostTable, ExecutionProfile, estimate_execution_cost
+from timing_model import estimate_timing, load_timing_profiles, workload_fingerprint
 
 
 def format_set(values: set[str]) -> str:
     return "{" + ", ".join(sorted(values)) + "}"
 
 
-def main():
+def main(argv=()):
+    # Empty argv keeps existing programmatic main() calls independent of the
+    # host process's arguments; the script entry point passes None for sys.argv.
+    cli = argparse.ArgumentParser(description="Analytical register-allocation simulation")
+    cli.add_argument("--config", type=Path, default=Path(__file__).with_name("timing_profiles.json"))
+    cli.add_argument("--profile", default="baseline")
+    cli.add_argument("--runs", type=int, default=1, help="Nonnegative program execution count")
+    cli.add_argument("--frequency", type=float, default=1, help="Expected executions per instruction per invocation")
+    cli.add_argument("--no-trace", action="store_true")
+    args = cli.parse_args(argv)
+    try:
+        profiles = load_timing_profiles(args.config)
+        if args.profile not in profiles:
+            raise ValueError(f"Unknown profile {args.profile}; choose from {', '.join(profiles)}")
+        if args.runs < 0:
+            raise ValueError("Execution count must be nonnegative")
+        profile = profiles[args.profile]
+    except (OSError, ValueError) as exc:
+        cli.error(str(exc))
     assembly_file = Path(__file__).parent / "program.asm"
     program = parse_assembly(assembly_file)
     result = analyze_liveness(program)
+    try:
+        execution_profile = ExecutionProfile.uniform(len(program), args.frequency)
+    except ValueError as exc:
+        cli.error(str(exc))
 
     print("=== Program ===")
     for i, instruction in enumerate(program):
@@ -44,16 +69,78 @@ def main():
         print(f"{register}: {sorted(neighbors)}")
 
 
-    allocation = greedy_allocate(graph, num_registers=2)
+    allocation = greedy_allocate(graph, num_registers=profile.num_registers,
+                                 intervals=result.intervals, record_trace=not args.no_trace)
 
-    print("\n=== Greedy Register Allocation ===")
+    print("\n=== LLVM-Inspired Greedy Register Allocation ===")
 
     for reg, physical in sorted(allocation.assignments.items()):
         assigned = physical if physical is not None else "SPILL"
         print(f"{reg} -> {assigned}")
 
     print(f"\nSpilled registers: {sorted(allocation.spills)}")
+    metrics = allocation.metrics
+    print(f"Estimated stores / reloads: {metrics.estimated_stores} / {metrics.estimated_reloads}")
+    print(f"Attempts / evictions / retries: {metrics.allocation_attempts} / "
+          f"{metrics.evictions} / {metrics.retries}")
+    execution = estimate_execution_cost(program, allocation, execution_profile)
+    print("\n=== Modeled Execution Overhead (unit ECU costs) ===")
+    for operation, static in execution.allocation_static_counts.items():
+        print(f"{operation}: static={static}, "
+              f"expected_dynamic={execution.allocation_dynamic_counts[operation]:g}, "
+              f"ECU={execution.overhead_ecu_by_operation[operation]:g}")
+    print(f"Allocation-induced overhead: {execution.allocation_overhead_ecu:g} ECU")
+    print("Original-program cost: unspecified (no opcode cost table)")
+    allocator_costs = AllocatorCostTable()
+    print("\n=== Modeled Allocator Work ===")
+    for operation, awu in sorted(allocator_costs.breakdown(allocation.work).items()):
+        print(f"{operation}: quantity={allocation.work.counts[operation]}, AWU={awu:g}")
+    print(f"Total allocator work: {allocator_costs.estimate(allocation.work):g} AWU")
+    try:
+        timing = estimate_timing(
+            allocation.work, execution, profile, workload_id=workload_fingerprint(program),
+            execution_profile=execution_profile, num_registers=profile.num_registers,
+        )
+        compatible = profile.unit == "analytical_time" or (
+            profile.target_clock_ghz is not None and profile.allocator_clock_ghz is not None
+        )
+        total = timing.total_for_runs(args.runs) if compatible else None
+    except ValueError as exc:
+        cli.error(str(exc))
+    print(f"\n=== Illustrative Analytical Timing: {profile.name} ===")
+    print(profile.description)
+    print(f"Physical registers: {profile.num_registers}; invocations: {args.runs}")
+    timing_unit = "cycles" if profile.unit == "cycles" else "ATU"
+    print("Allocator timing contributions:")
+    for operation, cost in sorted(timing.allocation_by_operation.items()):
+        print(f"  {operation}: {cost:g} {timing_unit}")
+    print(f"Modeled allocation cost: {timing.allocation_cost:g} {timing_unit}")
+    if timing.allocation_us is not None:
+        print(f"Modeled allocation time: {timing.allocation_us:.9g} microseconds "
+              f"(allocator clock {profile.allocator_clock_ghz:g} GHz)")
+    print("Execution-overhead timing contributions per invocation:")
+    for operation, cost in timing.overhead_by_operation.items():
+        print(f"  {operation}: dynamic={execution.allocation_dynamic_counts[operation]:g}, "
+              f"cost={cost:g} {timing_unit}")
+    print(f"Modeled execution overhead per invocation: {timing.execution_overhead:g} {timing_unit}")
+    if timing.execution_overhead_us is not None:
+        print(f"Modeled execution overhead time: {timing.execution_overhead_us:.9g} microseconds "
+              f"(target clock {profile.target_clock_ghz:g} GHz)")
+    if timing.original_by_opcode is not None:
+        print(f"Original-program modeled cost (separate): {sum(timing.original_by_opcode.values()):g} {timing_unit}")
+    if total is not None:
+        print(f"Modeled allocation + execution overhead for R={args.runs}: "
+              f"{total:.9g} {timing.comparable_costs[2]}")
+        print("Identical preprocessing and original-program execution costs excluded.")
+    else:
+        print("Combined total unavailable: separate allocator and target clocks are required.")
+    if metrics.allocation_seconds is not None:
+        print(f"Host runtime diagnostic: {metrics.allocation_seconds:.6f}s")
+    print("\n=== Allocation Decisions ===")
+    for decision in allocation.trace:
+        print(f"{decision.action}: {decision.register} -> "
+              f"{decision.physical_register or '-'}; evicted={list(decision.evicted)}")
 
 
 if __name__ == "__main__":
-    main()
+    main(None)

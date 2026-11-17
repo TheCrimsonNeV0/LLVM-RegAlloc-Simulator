@@ -15,29 +15,31 @@ class TestLiveness(unittest.TestCase):
             Instruction("OUTPUT", None, ("v3",)),
         ]
 
-        intervals = analyze_liveness(program)
+        result = analyze_liveness(program)
+        intervals = result.intervals
 
         self.assertEqual(
             (intervals["v1"].start, intervals["v1"].end),
-            (1, 5)
+            (0, 2)
         )
 
         self.assertEqual(
             (intervals["v2"].start, intervals["v2"].end),
-            (3, 5)
+            (1, 2)
         )
 
         self.assertEqual(
             (intervals["v3"].start, intervals["v3"].end),
-            (5, 7)
+            (2, 3)
         )
 
-        self.assertTrue(
-            intervals["v1"].overlaps(intervals["v2"])
+        self.assertEqual(
+            result.live_in,
+            [set(), {"v1"}, {"v1", "v2"}, {"v3"}]
         )
-
-        self.assertFalse(
-            intervals["v1"].overlaps(intervals["v3"])
+        self.assertEqual(
+            result.live_out,
+            [{"v1"}, {"v1", "v2"}, {"v3"}, set()]
         )
 
     def test_undefined_register(self):
