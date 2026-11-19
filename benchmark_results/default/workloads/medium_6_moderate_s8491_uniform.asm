@@ -1,0 +1,19 @@
+# Synthetic generator v1; seed=8491; not a real compiler workload
+INPUT v5
+INPUT v0
+INPUT v2
+OUTPUT v2
+OUTPUT v5
+OUTPUT v0
+OUTPUT v2
+OUTPUT v5
+OUTPUT v2
+OUTPUT v0
+INPUT v4
+INPUT v1
+INPUT v3
+OUTPUT v3
+OUTPUT v4
+OUTPUT v1
+OUTPUT v4
+OUTPUT v4

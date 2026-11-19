@@ -653,3 +653,122 @@ discarded-work accounting, and five-policy reporting. Future controlled
 experiments should vary workload size/shape, pressure, frequency, operation
 prices, and search budgets. Simulated improvements remain modeled behavior,
 not demonstrated application speedups.
+
+## Reproducible benchmark and controlled ablations
+
+`benchmark.py` and `benchmark_workloads.py` call the existing allocators and
+scorers without changing policies or scoring. No dependencies are added.
+
+```text
+python -B benchmark.py --output benchmark_results/default
+python -B benchmark.py --replay benchmark_results/default/experiment.json --output benchmark_results/replay
+python -B benchmark.py --suite large --output benchmark_results/large
+python -B benchmark.py --search-work-budget 50000 --decision-work-budget 5000 --output benchmark_results/budget50000
+```
+
+The default has 13 saved workload/frequency definitions, 37 workload/frequency/K
+cases, and 925 allocation runs. The optional large suite has 109 definitions,
+325 cases, and 8,125 runs. These are fixed coverage designs, not adaptive searches
+for favorable results. Seeds derive from 7331 plus density/size/distribution
+offsets in the generator. Local `random.Random` instances do not affect global
+RNG state.
+
+### Workloads and reproduction
+
+Synthetic programs contain INPUT definitions and shuffled OUTPUT uses within
+independent live-value groups. Destinations are defined once before use. Small
+groups generate low density, half-program groups medium density, and a single
+whole-program group high density. Graphs come from the actual parser, liveness,
+and interference builder. Actual graph density, peak liveness, interval spans,
+instruction count, and virtual-register count are recorded.
+
+The default covers 6 and 12 virtual registers. Uniform use counts, moderately
+varied counts (1–3), and one hot value (12 uses versus 1) produce different
+spill-penalty distributions. Low-density cases use K={2,4}, medium K={2,3,4},
+and high K={2,3,4,8}; K above live pressure is an intentional no-spill control.
+The large suite crosses all density/distribution settings with sizes {6,12,24}
+and two seeds. The existing `program.asm` is saved separately as a regression,
+not used to tune the suite or policies.
+
+Each synthetic program has uniform frequency 1 and a nonuniform scenario with
+definition frequency 1 and consuming frequency 10. These are synthetic hot-use
+annotations, not actual loop execution. Generation labels describe use-count
+patterns; actual frequency-weighted penalty range and coefficient of variation
+are exported. These simple INPUT/OUTPUT clique groups do not represent real
+compiler arithmetic, control flow, or workload distributions.
+
+`experiment.json` freezes complete assembly, instruction frequencies, register
+budgets, seeds, timing tables, search settings, cap, and execution counts. Python
+version and source SHA-256 hashes are recorded. Replay uses these saved inputs,
+not the current generator or `program.asm`; experiment overrides are rejected.
+Changed source or Python versions produce explicit warnings. Tests verify
+byte-identical CSV replay under identical code/environment.
+
+### Controlled design and measurement
+
+Each case runs Greedy once and each of four search variants under six settings:
+
+- Anchor: depth 2, width 3, quiescence depth 2.
+- Depth 1 or 3, with all other settings unchanged.
+- Width 1 or 2, with all other settings unchanged.
+- Quiescence depth 0, with search depth and width unchanged.
+
+This is one-factor-at-a-time measurement, not a Cartesian sweep or automatic
+optimization. Matched runs retain identical budgets (default 100,000 global /
+10,000 per decision), symmetry setting, eviction cap 2, profile, frequencies,
+and K. Budget truncation may mask the intended depth/width effect, so exhaustion
+and fallback events are reported. Committed traces are saved; trace bookkeeping
+is outside AWU. Python wall-clock time is not collected.
+
+The default profile is hypothetical `baseline` ATU. `--config` and `--profile`
+select external tables. Each workload's explicit K overrides the profile's K
+for all policies in that matched case, and allocation is rerun. Cycle profiles
+are **unsupported for these ATU exports**: every planned row is preserved with
+an explanation instead of relabeling cycles or microseconds as ATU.
+
+Each successful run records validated assignments, spill identities/count, ECU,
+AWU, allocation ATU, per-invocation overhead ATU, search statistics, primitive
+work breakdowns, and totals for R={1,100,1000,10000}. Totals use the existing
+model: allocation once plus R times final execution overhead. Identical common
+compilation preprocessing and original-instruction costs are excluded.
+
+Break-even uses `compare_allocations()` and actual modeled costs. The
+`search_payback_status` field distinguishes equal costs, no execution advantage,
+dominance without a positive threshold, and a positive threshold.
+`execution_cost_advantage` independently reports whether overhead improves:
+equal execution cost with cheaper allocation can still dominate. Search payback
+is blank when absent, zero for immediate dominance, or the positive integer
+threshold. Generic break-even fields preserve reverse tradeoffs where Greedy
+becomes the better investment. At an integer tie, strict improvement starts
+one invocation later. No optimization oracle is involved.
+
+### Artifacts and failure handling
+
+- `results.csv`: every planned run, settings, metadata, status/error, allocations,
+  traces, totals, thresholds, and JSON-encoded raw/weighted work dictionaries.
+- `work_counters.csv`: long-form per-operation quantities, AWU, and ATU,
+  including informational zero-priced events for successful runs.
+- `sum_max.csv`: pairs at fixed workload/K/trigger/bounds; separate flags for
+  different decisions, assignments, spills, execution cost, and identical
+  assignments with different work.
+- `ablations.csv`: matched candidate-minus-anchor deltas; tests ensure only
+  one factor differs in each pair.
+- `summary.md`: metadata, primary per-policy and category aggregates, sum/max
+  cases, ablations, dominant work contributors, regression, and limitations.
+- `experiment.json`, `timing_profiles.json`, and `workloads/*.asm`: exact input
+  and configuration snapshots.
+
+Program-analysis, allocator, validation, and scoring failures remain explicit
+rows with error text, not zero-cost successes. Missing Greedy comparisons are
+labeled. The runner completes exports and exits nonzero for failures or
+unsupported cases. Legal budget-limited outcomes remain successful.
+Primary synthetic aggregates exclude regression/ablations and disclose case
+counts; full observations remain in CSVs. Category means are descriptive and
+equally weighted per case, not population estimates or causal results from the
+small nonfactorial default design.
+
+A unit-test-only fixture compares future risks (3,3) and (0,5): sum scores are
+6 and 5; max scores are 3 and 5. It demonstrates evaluator differences without
+requiring different final allocations and is not inserted into the benchmark
+to manufacture a winner. The suite reports observed differences or their
+absence without adapting workloads or heuristics based on results.
