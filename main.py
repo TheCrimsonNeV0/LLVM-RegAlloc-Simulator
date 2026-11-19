@@ -1,15 +1,63 @@
 import argparse
+from dataclasses import replace
 from pathlib import Path
 from parser import parse_assembly
 from liveness import analyze_liveness
 from interference import build_interference_graph
 from allocator import greedy_allocate
 from cost_model import AllocatorCostTable, ExecutionProfile, estimate_execution_cost
-from timing_model import estimate_timing, load_timing_profiles, workload_fingerprint
+from timing_model import compare_allocations, estimate_timing, load_timing_profiles, workload_fingerprint
+from search_allocator import SearchConfig, search_allocate
 
 
 def format_set(values: set[str]) -> str:
     return "{" + ", ".join(sorted(values)) + "}"
+
+
+def compare_variants(program, liveness, graph, profile, frequencies, config, runs, record_trace):
+    """Five policies, one immutable problem/profile; no speculative ECU charges."""
+    allocations = [("greedy", greedy_allocate(graph, profile.num_registers,
+                    liveness.intervals, record_trace=record_trace))]
+    for trigger in ("all_decisions", "conflict_triggered"):
+        for risk in ("sum", "max"):
+            variant = replace(config, trigger=trigger, risk=risk)
+            allocations.append((f"{trigger}/{risk}", search_allocate(
+                graph, profile.num_registers, liveness.intervals, program=program,
+                execution_profile=frequencies, execution_costs=profile.execution_costs,
+                config=variant, record_trace=record_trace)))
+    baseline = None
+    compatible = profile.unit == "analytical_time" or (
+        profile.allocator_clock_ghz is not None and profile.target_clock_ghz is not None)
+    unit = "ATU" if profile.unit == "analytical_time" else "cycles"
+    total_unit = "ATU" if profile.unit == "analytical_time" else "microseconds"
+    print(f"\n=== Five-Variant Comparison: {profile.name}, K={profile.num_registers}, R={runs} ===")
+    print(profile.description)
+    print(f"variant | spills | ECU | AWU | allocation {unit} | speculative nodes | Q expansions | total {total_unit}")
+    for name, allocation in allocations:
+        execution = estimate_execution_cost(program, allocation, frequencies)
+        timing = estimate_timing(allocation.work, execution, profile,
+                  workload_id=workload_fingerprint(program), execution_profile=frequencies,
+                  num_registers=profile.num_registers)
+        stats = getattr(allocation, "search", None)
+        total = f"{timing.total_for_runs(runs):.9g}" if compatible else "unavailable"
+        print(f"{name} | {sorted(allocation.spills)} | {execution.allocation_overhead_ecu:g} | "
+              f"{AllocatorCostTable().estimate(allocation.work):g} | {timing.allocation_cost:g} | "
+              f"{stats.speculative_nodes if stats else 0} | "
+              f"{stats.quiescence_expansions if stats else 0} | {total}")
+        print(f"  allocations: {dict(sorted(allocation.assignments.items()))}")
+        print(f"  committed attempts/evictions/retries: {allocation.metrics.allocation_attempts}/"
+              f"{allocation.metrics.evictions}/{allocation.metrics.retries}")
+        if stats:
+            print(f"  search statistics: {stats}")
+        if baseline is None:
+            baseline = timing
+        elif compatible:
+            comparison = compare_allocations(baseline, timing, runs)
+            print(f"  versus Greedy: {comparison.status}; break-even R={comparison.break_even_runs}; "
+                  f"strictly better from R={comparison.strictly_better_from}")
+        if record_trace:
+            print(f"  committed trace: {allocation.trace}")
+    print("Totals exclude common preprocessing and original-program costs; timing is hypothetical.")
 
 
 def main(argv=()):
@@ -21,6 +69,14 @@ def main(argv=()):
     cli.add_argument("--runs", type=int, default=1, help="Nonnegative program execution count")
     cli.add_argument("--frequency", type=float, default=1, help="Expected executions per instruction per invocation")
     cli.add_argument("--no-trace", action="store_true")
+    cli.add_argument("--allocator", choices=("greedy", "search", "all"), default="greedy")
+    cli.add_argument("--trigger", choices=("all_decisions", "conflict_triggered"), default="conflict_triggered")
+    cli.add_argument("--risk", choices=("sum", "max"), default="sum")
+    cli.add_argument("--depth", type=int, default=2)
+    cli.add_argument("--width", type=int, default=3)
+    cli.add_argument("--quiescence-depth", type=int, default=2)
+    cli.add_argument("--search-work-budget", type=int, default=100_000)
+    cli.add_argument("--decision-work-budget", type=int, default=10_000)
     args = cli.parse_args(argv)
     try:
         profiles = load_timing_profiles(args.config)
@@ -29,6 +85,8 @@ def main(argv=()):
         if args.runs < 0:
             raise ValueError("Execution count must be nonnegative")
         profile = profiles[args.profile]
+        search_config = SearchConfig(args.trigger, args.risk, args.depth, args.width,
+                       args.quiescence_depth, args.search_work_budget, args.decision_work_budget)
     except (OSError, ValueError) as exc:
         cli.error(str(exc))
     assembly_file = Path(__file__).parent / "program.asm"
@@ -69,10 +127,26 @@ def main(argv=()):
         print(f"{register}: {sorted(neighbors)}")
 
 
-    allocation = greedy_allocate(graph, num_registers=profile.num_registers,
-                                 intervals=result.intervals, record_trace=not args.no_trace)
+    if args.allocator == "all":
+        try:
+            compare_variants(program, result, graph, profile, execution_profile,
+                             search_config, args.runs, not args.no_trace)
+        except ValueError as exc:
+            cli.error(str(exc))
+        return
+    if args.allocator == "search":
+        allocation = search_allocate(graph, profile.num_registers, result.intervals,
+                     program=program, execution_profile=execution_profile,
+                     execution_costs=profile.execution_costs, config=search_config,
+                     record_trace=not args.no_trace)
+    else:
+        allocation = greedy_allocate(graph, num_registers=profile.num_registers,
+                                     intervals=result.intervals, record_trace=not args.no_trace)
 
-    print("\n=== LLVM-Inspired Greedy Register Allocation ===")
+    print("\n=== LLVM-Inspired Greedy Register Allocation ===" if args.allocator == "greedy"
+          else f"\n=== Bounded Search: {args.trigger}/{args.risk} ===")
+    if args.allocator == "search":
+        print(allocation.search)
 
     for reg, physical in sorted(allocation.assignments.items()):
         assigned = physical if physical is not None else "SPILL"

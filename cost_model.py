@@ -134,6 +134,28 @@ def estimate_execution_cost(
     )
 
 
+def estimate_spill_penalties(
+    program: Sequence[Instruction], profile: ExecutionProfile,
+    costs: ExecutionCostTable, work: "WorkCounters",
+) -> dict[str, float]:
+    """One execution-side whole-range penalty per value; prepared once for search."""
+    profile.validate_length(len(program))
+    penalties = {}
+    for instruction, frequency in zip(program, profile.frequencies):
+        work.add("spill_penalty_features", 1 + len(instruction.sources))
+        if instruction.dest is not None:
+            if instruction.dest in penalties:
+                raise ValueError("Spill penalties require single-definition inputs")
+            penalties[instruction.dest] = frequency * costs.spill_store
+        for source in set(instruction.sources):
+            if source not in penalties:
+                raise ValueError("Spill penalties require definitions before uses")
+            penalties[source] += frequency * costs.spill_reload
+    for penalty in penalties.values():
+        _nonnegative_finite(penalty, "Spill penalty")
+    return penalties
+
+
 # Unit coefficients for charged primitives. Composite event counters have zero
 # coefficients: their component operations already carry the charge.
 DEFAULT_ALLOCATOR_COEFFICIENTS = MappingProxyType({
@@ -169,6 +191,26 @@ DEFAULT_ALLOCATOR_COEFFICIENTS = MappingProxyType({
     "assignment_status_checks": 1.0,
     "physical_register_comparisons": 1.0,
     "assignment_writes": 1.0,
+    "spill_penalty_features": 1.0,
+    "trigger_checks": 1.0,
+    "budget_checks": 1.0,
+    "state_clone_calls": 1.0,
+    "state_clone_entries": 2.0,
+    "search_expansions": 1.0,
+    "evaluation_features": 1.0,
+    "pruning_tests": 1.0,
+    "action_candidates": 1.0,
+    "move_order_features": 1.0,
+    "move_order_units": 1.0,
+    "beam_sort_units": 1.0,
+    "symmetry_entries": 1.0,
+    "symmetry_checks": 1.0,
+    "obligation_updates": 1.0,
+    "quiescence_checks": 1.0,
+    "quiescence_expansions": 0.0,
+    "commit_operations": 1.0,
+    "neighbor_order_units": 1.0,
+    "evaluation_order_units": 1.0,
 })
 DIAGNOSTIC_OPERATIONS = frozenset(
     name for name, coefficient in DEFAULT_ALLOCATOR_COEFFICIENTS.items()

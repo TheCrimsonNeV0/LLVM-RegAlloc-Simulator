@@ -3,7 +3,8 @@
 A high-level Python simulator for comparing modeled register-allocation
 decisions. The current baseline is **LLVM-inspired Greedy**, not an
 implementation equivalent to LLVM Greedy. No learning or neural networks are
-used. The proposed bounded search allocator is a subsequent milestone.
+used. A configurable chess-inspired bounded single-agent search allocator runs
+alongside the unchanged LLVM-inspired Greedy baseline.
 
 ## Run
 
@@ -86,7 +87,7 @@ and retries have no spill cost unless the value ultimately spills. Density
 weights guide decisions; their sum is **not** the reported total spill cost.
 
 `AllocationState` centralizes placement and conflict checks for reuse by a
-future search policy. `validate_allocation` checks complete coverage, physical
+search policy. `validate_allocation` checks complete coverage, physical
 register legality, interference, and agreement between spills and assignments.
 The allocator does not mutate its graph or interval inputs.
 
@@ -104,7 +105,8 @@ diagnostic only; it is not the primary algorithmic performance metric.
 The research evaluates whether modeled execution benefits justify allocation
 effort. Greedy correctness means following its documented heuristic; it need
 not minimize spill count or cost. The policy above is unchanged by accounting.
-An optimality oracle is not required. No search or splitting is implemented.
+An optimality oracle is not required. Bounded search is implemented; splitting
+is not supported.
 The separate timing layer below adds hypothetical operation timings and
 amortization; it does not turn ECU/AWU into measured CPU/compilation time.
 
@@ -233,8 +235,8 @@ processing. It excludes parsing/liveness/graph construction, preflight input
 validation, final correctness validation, final reporting/cost aggregation,
 generic unlisted Python control-flow overhead, trace collection/formatting,
 counter bookkeeping, and cost-table evaluation. The scope is an explicit
-algorithmic work model, not exhaustive host execution accounting. Both future
-policies must use these same boundaries. Count future hypothetical-state work,
+algorithmic work model, not exhaustive host execution accounting. Both
+policies use these same boundaries. Count hypothetical-state work,
 discarded branches, cache checks, and fallback work with explicit coefficients;
 score generated-program ECU only from final committed decisions.
 
@@ -328,11 +330,11 @@ and `candidate_selection_comparisons=2` cycles per quantity. All other existing
 charged primitives are 1, and informational events are 0. These prices are
 hypothetical modeling coefficients, not measured instruction latencies.
 
-All profiles additionally specify future placeholders: `state_clone_entries=2`,
+All profiles additionally specify search coefficients: `state_clone_entries=2`,
 `search_expansions=1`, `evaluation_features=1`, and `pruning_tests=1`. They cost
-nothing until work is recorded. A future expansion counter would represent
+nothing unless work is recorded. The expansion counter represents
 fixed expansion overhead only, excluding separately charged feature evaluation,
-copying, and successor operations. These placeholders implement no search.
+copying, and successor operations. Additional search primitives are documented below.
 
 ### Timing aggregation and units
 
@@ -439,10 +441,215 @@ Reference source consulted on 2026-11-17:
 These links track a changing branch. Pin a reference revision before reporting
 research results.
 
-## Next comparison milestone
+## Chess-inspired bounded lookahead
 
-Implement bounded single-agent search over the same graph, register set,
-placement operations, and spill-cost model. Measure search effort explicitly
-and include a deterministic Greedy fallback. Splitting can be introduced later
-as a shared capability. Simulated spill-cost improvements describe modeled
-algorithm behavior, not demonstrated application speedups.
+`search_allocator.py` implements deterministic beam lookahead over the existing
+unsplit allocation model. It introduces no opponent or minimax objective. The
+baseline `greedy_allocate()` implementation is unchanged. Search uses the same
+definition-order/long-range scheduling, normalized density weights, strict summed
+victim-density eligibility, and per-value eviction cap (default 2).
+
+Run one variant or all five policies on identical inputs:
+
+```text
+python main.py --allocator search --trigger all_decisions --risk sum --runs 100
+python main.py --allocator search --trigger conflict_triggered --risk max --no-trace
+python main.py --allocator all --profile baseline --runs 100 --no-trace
+python main.py --allocator all --profile high_memory_cost --runs 100 --no-trace
+```
+
+`--allocator greedy` remains the default. `--allocator all` evaluates Greedy and
+all four trigger/risk combinations. It reports final assignments, spills, unit
+ECU, AWU, profile-specific allocation time, speculative nodes, quiescence
+expansions, and allocation-plus-execution cost for `--runs`. Existing workload,
+frequency, timing-profile, and comparison interfaces are reused. Search
+configuration is separate from the hardware timing profile, so comparing the
+four policies does not require changing timing coefficients or physical inputs.
+
+### Configuration and deterministic control
+
+`SearchConfig` exposes independent `trigger` and `risk` dimensions:
+
+- `all_decisions`: invoke search for every allocation attempt, including retries.
+- `conflict_triggered`: use the exact first-free Greedy choice when available;
+  search only when no conflict-free register exists.
+- `sum`: sum future unresolved risks.
+- `max`: use the highest individual future unresolved risk.
+
+CLI bounds are `--depth 2`, `--width 3`, `--quiescence-depth 2`,
+`--search-work-budget 100000`, and `--decision-work-budget 10000` by default.
+Depth and retained width must be positive integers; quiescence depth and budgets
+must be nonnegative integers. `symmetry_reduction` is configurable through the
+Python `SearchConfig` interface. No wall-clock search cutoff is used.
+
+One ply applies one complete assignment, spill, or eviction-and-assignment.
+For a pending register, search can choose any conflict-free register, any
+eligible eviction target, or a final whole-range spill. Voluntary spill and
+alternative assignment choices are search decisions, while Greedy keeps its
+existing first-free/eviction/final-spill control flow. A branch cannot reopen a
+final spill. Queue priorities and eviction eligibility are never relaxed.
+
+Move ordering favors protecting the current value's execution-side spill cost
+against the estimated displacement cost below. Spill is ordered by its immediate
+penalty. Ordering ties use physical-register order, with spill after assignment
+candidates. Beam ties use deterministic generation order. Every generated child
+is evaluated before beam retention; width bounds retained positions, not the
+number of legal actions generated. No heuristic score is used as a supposedly
+admissible pruning bound.
+
+Only globally empty interchangeable physical registers are symmetry-reduced,
+using the lowest register index as representative. Occupied registers are never
+merged just because they currently have identical conflicts. The reduction is
+safe for this model's register-interchangeable execution constraints; actual
+register-index-dependent lookup work is still charged. There is no state cache
+or general graph-isomorphism canonicalization in this milestone.
+
+### Transactions and quiescence
+
+Each branch independently copies assignments, pending heap, attempted-register
+history, eviction counts, outstanding victims, and committed-event metrics.
+Graph data, intervals, execution penalties, and one monotonic work ledger are
+shared. A transaction validates its full victim set, creates a private child,
+dequeues the current register, updates all placements and histories, and
+requeues every victim before returning. It never modifies its parent. A failed
+or budget-interrupted private child is discarded without evaluation or commit;
+its already performed work is not erased.
+
+Search returns only its selected **first transaction**, not a deeper speculative
+allocation. The next real decision searches again. Committing a selected child
+does not replay and charge its transaction a second time. Committed traces and
+`AllocationMetrics` describe only selected first moves; `SearchMetrics` separately
+records speculative evictions/retries, nodes, discarded beam positions, search
+invocations, quiescence expansions, and budget fallbacks. Speculative node counts
+include completed child transactions even if later evaluation is interrupted;
+aborted partial transactions are not nodes, but their work remains charged.
+
+At the depth horizon, quiescence extends only if the next priority-queue item is
+an outstanding evicted value. It resolves chains for at most the configured
+additional plies, respecting the same width and work limits. If an unrelated
+register is next, the extension stops rather than changing scheduling. A quiet
+position may therefore still have ordinary pending registers or deferred victim
+obligations. Their risk is evaluated statically. The eviction cap and final-spill
+semantics continue to bound committed attempts by `N*(cap+1)`.
+
+### Static execution-cost evaluation
+
+`estimate_spill_penalties()` in the shared cost module prepares one whole-range
+penalty per virtual register from the selected profile's execution-operation
+prices and the same per-instruction frequency profile used for final scoring:
+
+```text
+C(v) = frequency(def(v))*store_cost
+       + sum(frequency(i)*reload_cost for distinct consuming instructions i)
+```
+
+Repeated source operands within an instruction are deduplicated; dead definitions
+retain the existing one-store convention. This cost is not normalized Greedy
+density and is not an allocator-work estimate. A single preprocessing pass is
+charged to search. The evaluator never recursively allocates or completes a
+program, and does not call the full final scorer for each position.
+
+For each distinct pending register v, its risk is zero when a directly legal
+conflict-free assignment exists. Otherwise the evaluator inspects eligible
+eviction actions. For each, a read-only overlay removes every victim and assigns
+v to the target. Its displacement estimate is the sum of C(u) for displaced
+victims u with no immediately conflict-free alternative under that overlay.
+Risk(v) is the least eligible displacement estimate, capped by C(v); without
+an eligible eviction, it is C(v).
+
+The overlay is static feature inspection, not a partially applied allocation
+position: it is never committed or passed to the position evaluator. Alternative
+victim placements are tested independently; they are not an uncharged recursive
+repair algorithm. Multiple victims may compete for the same alternative, and
+later chains may recover a victim whose immediate alternatives are blocked.
+Consequently these values are heuristics, not probabilities, admissible bounds,
+or guarantees of future spills.
+
+Let S be the additive cost of final committed spills and U the distinct pending
+registers (including any outstanding victims):
+
+```text
+E_sum = S + sum(risk(v) for v in U)
+E_max = S + max(risk(v) for v in U, default=0)
+```
+
+Committed spills never enter U. Each pending victim contributes once; no separate
+eviction surcharge or second displacement term is added to the score. The
+displacement estimate is used to estimate an unresolved decision's risk, not to
+mark assigned victims permanently spilled. Different unresolved decisions can
+have correlated risks, so sum/max are alternative approximations, not calibrated
+expectations. At a completed allocation U is empty and both scores equal the
+same additive modeled spill cost (subject to ordinary floating-point rounding).
+Original instructions are common costs; only final committed spills determine
+reported execution ECU and dynamic overhead. Search exploration incurs no
+generated-program execution cost.
+
+### Search-work accounting and limits
+
+All branches share a monotonic `SearchWork` ledger. Primitive placement, neighbor,
+heap, eligibility, and assignment operations reuse existing counters. Search
+also charges the following explicit quantities:
+
+| Counter | Default AWU / timing coefficient | Quantity |
+| --- | ---: | --- |
+| `spill_penalty_features` | 1 | Instruction/source entries processed during penalty preparation |
+| `trigger_checks`, `budget_checks` | 1 | Trigger and algorithmic budget polls |
+| `state_clone_calls` | 1 | Fixed clone overhead |
+| `state_clone_entries` | 2 | Entries copied across maps, heap, sets, and metric fields |
+| `search_expansions` | 1 | Fixed expansion overhead, excluding component work |
+| `evaluation_features` | 1 | Position/value and displacement features inspected |
+| `action_candidates`, `move_order_features` | 1 | Action candidates and move-order feature records visited |
+| `move_order_units`, `beam_sort_units`, `evaluation_order_units`, `neighbor_order_units` | 1 | Each sort: `n*ceil(log2(n))`, zero for n<=1 |
+| `pruning_tests` | 1 | Candidate entries considered for beam retention |
+| `symmetry_entries`, `symmetry_checks` | 1 | Occupancy entries and equivalence tests |
+| `obligation_updates` | 1 | Outstanding-victim set updates |
+| `quiescence_checks` | 1 | Chain-extension eligibility checks |
+| `quiescence_expansions` | 0 | Informational event; generic expansion and component work already charged |
+| `commit_operations` | 1 | Adoption of a selected completed root state |
+
+These keys are added to every supplied external timing profile explicitly.
+Existing coefficients are preserved; Greedy emits none of the new search
+operations, so its 160-AWU/3-ECU regression remains unchanged. New coefficients
+are illustrative defaults, not calibrated hardware measurements. Sorting and
+container costs remain abstract complexity quantities, not Python bytecodes.
+Trace creation and ledger bookkeeping are excluded.
+
+Budgets constrain admitted **speculative AWU under the default abstract work
+table**, independently of hardware timing coefficients. Global and per-decision
+limits are both enforced before a charged speculative primitive executes.
+Mandatory setup, trigger/budget-entry polling, legal fallback transactions, and
+commits remain counted but are outside the abortable speculative budget. Thus
+total allocator AWU can exceed the search budget. `work.search_spent` reports
+the bounded admitted speculative quantity. Exhaustion discards that decision's
+search and chooses a deterministic legal Greedy move with the current history
+and caps; it does not restart Greedy on a residual graph. All previously executed
+speculative work remains in the reported AWU/ATU.
+
+### Default sample comparison
+
+For `program.asm`, K=2, frequency=1, baseline hypothetical ATU profile, default
+search bounds, and R=100:
+
+| Policy | Spills | ECU | AWU / allocation ATU | Speculative nodes | Quiescence expansions | Total ATU |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Greedy | v1 | 3 | 160 | 0 | 0 | 460 |
+| all_decisions / sum | v3 | 2 | 3393 | 37 | 2 | 3593 |
+| all_decisions / max | v3 | 2 | 3393 | 37 | 2 | 3593 |
+| conflict_triggered / sum | v3 | 2 | 1091 | 8 | 0 | 1291 |
+| conflict_triggered / max | v3 | 2 | 1091 | 8 | 0 | 1291 |
+
+Greedy maps `(v1,v2,v3,v4,v5)` to `(SPILL,R1,R0,R0,R0)`. These search runs map
+them to `(R0,R1,SPILL,R0,R0)`. Sum and max need not differ on a particular
+workload; unit tests exercise positions where their scores differ. Search
+reduces modeled execution overhead here, but neither trigger pays back within
+100 invocations under the unit ATU assumptions. This fixture is not evidence of
+general improvement; no heuristic parameters are tuned to it.
+
+Regression tests cover baseline trace preservation, all four configurations,
+empty/disconnected/dense workloads at several register budgets, legal actions,
+rollback/isolation, multi-victim eviction, reassignment, bounded quiescence,
+sum/max terminal scoring, budget fallback, safe empty-register symmetry,
+discarded-work accounting, and five-policy reporting. Future controlled
+experiments should vary workload size/shape, pressure, frequency, operation
+prices, and search budgets. Simulated improvements remain modeled behavior,
+not demonstrated application speedups.
