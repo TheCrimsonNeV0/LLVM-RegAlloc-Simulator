@@ -16,6 +16,7 @@ from cost_model import (AllocatorCostTable, ExecutionProfile, WorkCounters,
                         estimate_execution_cost, estimate_spill_penalties)
 from interference import build_interference_graph
 from liveness import analyze_liveness
+from interval_model import peak_register_pressure
 from parser import parse_assembly
 from search_allocator import SearchConfig, search_allocate
 from timing_model import compare_allocations, estimate_timing, load_timing_profiles, workload_fingerprint
@@ -25,7 +26,7 @@ ROOT = Path(__file__).resolve().parent
 RUNS = (1, 100, 1000, 10000)
 SOURCE_FILES = ("allocator.py", "search_allocator.py", "cost_model.py", "timing_model.py",
                 "instruction.py", "parser.py", "liveness.py", "interference.py",
-                "benchmark.py", "benchmark_workloads.py")
+                "benchmark.py", "benchmark_workloads.py", "interval_model.py")
 FIELDS = [
     "run_id", "workload", "kind", "seed", "density_category", "distribution", "frequency_category",
     "instructions", "virtual_registers", "edges", "graph_density", "peak_live", "mean_interval_span",
@@ -117,7 +118,7 @@ def _metadata(workload, program, live, graph, profile):
     return {
         "instructions": len(program), "virtual_registers": n, "edges": edges,
         "graph_density": 2 * edges / (n * (n - 1)) if n > 1 else 0,
-        "peak_live": max((len(s) for s in live.live_in + live.live_out), default=0),
+        "peak_live": peak_register_pressure(live),
         "mean_interval_span": mean(i.end - i.start + 1 for i in live.intervals.values()) if n else 0,
         "penalty_min": min(penalties, default=0), "penalty_max": max(penalties, default=0),
         "penalty_cv": pstdev(penalties) / mean(penalties) if penalties and mean(penalties) else 0,

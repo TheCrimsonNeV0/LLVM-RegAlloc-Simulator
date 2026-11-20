@@ -1,0 +1,13 @@
+# Hypothetical independent_cliques; fixed seed 1907337
+INPUT v4
+INPUT v0
+INPUT v2
+OUTPUT v2
+OUTPUT v0
+OUTPUT v4
+INPUT v1
+INPUT v3
+INPUT v5
+OUTPUT v5
+OUTPUT v3
+OUTPUT v1

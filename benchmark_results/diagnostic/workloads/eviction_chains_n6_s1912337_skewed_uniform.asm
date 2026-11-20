@@ -1,0 +1,21 @@
+# Hypothetical eviction_chains; fixed seed 1912337
+INPUT v0
+INPUT v1
+INPUT v5
+MOV v3, v0
+OUTPUT v0
+SUB v2, v1, v3
+OUTPUT v1
+MUL v4, v5, v2
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v4
+OUTPUT v5
+OUTPUT v3
+OUTPUT v2
+OUTPUT v4

@@ -772,3 +772,133 @@ A unit-test-only fixture compares future risks (3,3) and (0,5): sum scores are
 requiring different final allocations and is not inserted into the benchmark
 to manufacture a winner. The suite reports observed differences or their
 absence without adapting workloads or heuristics based on results.
+
+## Diagnostic evaluation and independent optimality certificates
+
+This stage adds metadata, workload families, and diagnostic solvers only.
+`allocator.py`, `search_allocator.py`, execution/scoring formulas, and timing
+coefficients are unchanged. The prior `default`/`large` suite definitions and
+`benchmark_results/default` outputs remain control artifacts.
+
+```text
+python -B diagnostic_benchmark.py --output benchmark_results/diagnostic
+python -B diagnostic_benchmark.py --replay benchmark_results/diagnostic/experiment.json --output benchmark_results/diagnostic_replay
+python -B diagnostic_benchmark.py --runs 1 100 1000 10000 --oracle-work 1000000 --reference-work 50000
+```
+
+The default freezes 43 program/frequency definitions, 87 workload/K cases, and
+435 runs of the five existing policies. Families are independent cliques,
+staggered ranges, nesting, shared pressure peaks, short expensive versus long
+inexpensive values, eviction/reassignment-chain opportunities, and connected
+mixed structures. Sizes are 6, 12, and 32 values, with mixed cases up to 64;
+K is 2/3, 2/4, or 4/8 by size. The original program is also evaluated at K=1,2,3.
+Uniform, moderately varied, and skewed extra-use patterns are fixed before
+allocation. Uniform/nonuniform frequencies are explicit workload annotations.
+No workload is selected according to a policy's outcome.
+
+`diagnostic_workloads.py` uses only the existing opcodes. Arithmetic/MOV chains
+exercise the already supported USE/DEF patterns. Fixed seeds permute names and
+extra-use locations; profiles, assembly, frequencies, budgets, and seeds are
+saved in `experiment.json`. Structural contracts check actual graph properties:
+cluster graphs for controls, partial overlap, nesting, shared maximal cliques,
+and connected mixed structures. Eviction families describe opportunities, not
+guaranteed actual eviction events or favorable results. Original-program costs
+and common preprocessing remain excluded from policy comparison totals.
+
+### Correct read/write boundaries and pressure
+
+`interval_model.py` derives half-open event intervals from existing liveness:
+start=`2*definition+1`, end=`2*last_use+1`. Sources read at `2*i`, before the
+destination write at `2*i+1`. An unused definition occupies `[write,write+1)`.
+This distinguishes a dying source from its destination even when their raw
+instruction-index ranges touch. It changes no allocator scheduling intervals.
+
+`validate_representation()` checks graph/interval vertex equality, symmetry,
+missing overlaps, and extra edges. `peak_register_pressure()` takes the maximum
+of read live-ins and write sets `LIVE_OUT union DEF`. Benchmark `peak_live`
+metadata now uses this quantity, including dead destinations that were absent
+from boundary-only live sets. Current old-suite programs have no such dead
+definitions, so their pressure values do not change.
+
+### Oracle objective, algorithm, and proof scope
+
+`optimality_oracle.py` minimizes the additive execution-side cost of whole
+spilled values, under graph legality and K interchangeable registers. It ignores
+heuristic density, scheduling, and eviction caps: those restrict policies, not
+the legality of final solutions. It implements two independent diagnostic methods:
+
+1. **Interval flow:** validate the supplied geometry against the actual graph;
+   create a compressed timeline, capacity-K forward edges, and capacity-one
+   interval shortcuts priced at minus the retained value's spill penalty.
+   Integral min-cost flow maximizes retained penalty. Bellman-Ford shortest
+   augmenting paths handle negative prices and residual reverse edges. Selected
+   intervals are independently colored in start order to produce a witness.
+2. **Exhaustive reference:** search color/spill choices on the graph only, without
+   interval data or flow. Only exact accumulated nonnegative spill cost prunes
+   branches. Unused-color permutations are reduced. It uses an explicit stack
+   rather than relying on Python recursion depth.
+
+Both use `Fraction` to optimize supplied numeric penalties exactly, including
+the exact binary-float values supplied by the cost model. This does not claim
+that hypothetical cost coefficients are empirically accurate. CSV includes the
+rational optimum as well as its floating display. Gap display clamps only tiny
+roundoff discrepancies (relative tolerance 1e-12); proof status is not inferred
+from a near-zero heuristic gap.
+
+The interval solver does not infer interval geometry for arbitrary external
+graphs. A mismatching supplied representation returns `unsupported`; the
+generic reference can still solve a valid noninterval graph within its limits.
+Every returned incumbent is a complete feasible allocation; interrupted private
+flow or witness construction never becomes a certificate. `optimal` means full
+completion with proof, `incomplete` means a limit was reached, and `unsupported`
+means the required structure was not validated. An incomplete result has a legal
+incumbent and trivial nonnegative lower bound, but no reported optimum.
+
+Default limits are 1,000,000 diagnostic work operations, 20,000 network nodes,
+100,000 residual edges, and 20,000 reference frontier states. The reference has
+a separate default work limit of 50,000. These are configurable resource bounds,
+not an arbitrary N cutoff. Work includes validation, network processing,
+augmentations, and witness/reference operations. Preprocessing the program and
+constructing the original graph are outside solver limits. Counters are not
+calibrated runtime costs and do not model rational-number bit complexity.
+
+An oracle is computed once per workload/K/objective, outside all five policy
+work ledgers. Unit ECU is solved independently of the selected profile's
+execution-ATU objective when their spill prices differ. Exhaustive/flow results
+are compared whenever both complete; disagreement is a visible correctness
+failure, not a discarded workload. All available witnesses pass the existing
+allocation validator.
+
+### Results and calibration
+
+Exports under `benchmark_results/diagnostic` include:
+
+- `results.csv`: final allocations and model costs, proof status/method, exact
+  optimal ECU when certified, absolute/relative gaps, profile-specific optimum,
+  search events, and totals for configurable R values.
+- `oracles.csv`: each method's status, reason, witness, incumbent, optimum,
+  diagnostic work breakdown, and network size. Incomplete costs are never used
+  as exact optima. A zero optimum with positive gap has undefined relative gap,
+  recorded explicitly rather than infinity or zero.
+- `oracle_calibration.csv`: separate structural-solver experiments at N=32,128,512
+  and K=2,8 on staggered and nested families, under the same explicit limits.
+- `sum_max.csv`, `work_counters.csv`, `summary.md`, and frozen source/configuration
+  metadata and assembly definitions. Metadata also records source hashes and
+  Python version; replay rejects overrides and warns about source/version drift.
+
+The default measured run certified all 87 cases with interval flow, independently
+cross-checked 73 with exhaustive search, and reported the other 14 references as
+incomplete. The interval solver used at most 18,408 diagnostic operations on
+these policy cases. All 12 separate calibration cases completed: at N=512/K=8,
+staggered ranges used 118,665 operations and nested ranges 615,823. Both had
+1,024 timeline nodes and 3,070 residual edges. This demonstrates structure-dependent
+cost, not a universal guarantee for all 512-value programs or larger cases.
+
+Under the default unit ATU profile, Greedy attains the exact optimum in 58/87
+cases; all-decisions/sum in 76, all-decisions/max in 73, and both conflict-triggered
+variants in 70. The sum variant with all-decision triggering improves execution
+cost versus Greedy in 19 cases, ties in 66, and worsens in 2. Budget limits affect
+102 policy runs, with 2,593 fallbacks. These results include regression controls;
+family/size/K/distribution breakdowns and every observation are exported. They
+demonstrate both benefits and limitations of the unchanged search, not general
+speedups or a reason to tune the heuristic to this suite.

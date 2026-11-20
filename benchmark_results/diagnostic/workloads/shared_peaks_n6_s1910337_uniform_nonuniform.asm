@@ -1,0 +1,13 @@
+# Hypothetical shared_peaks; fixed seed 1910337
+INPUT v3
+INPUT v5
+INPUT v2
+INPUT v1
+OUTPUT v5
+OUTPUT v2
+OUTPUT v1
+INPUT v4
+INPUT v0
+OUTPUT v4
+OUTPUT v0
+OUTPUT v3
