@@ -1,0 +1,792 @@
+% Include with \input{METHODOLOGY.tex}; no document wrapper is present.
+% Required preamble: \usepackage{amsmath,amssymb,booktabs,algorithm,algpseudocode}
+% Source authority: Experiment 2 commit c55ae94; see FORMULA_AUDIT.md.
+\providecommand{\chcode}[1]{\texttt{\detokenize{#1}}}
+\providecommand{\chind}[1]{\mathbf{1}_{\{#1\}}}
+\providecommand{\chPending}{\mathsf{pending}}
+\providecommand{\chSplit}{\mathsf{split}}
+\providecommand{\chSpill}{\mathsf{spill}}
+
+\section{Methodology: LLVM-Integrated Chess-Inspired Allocation}
+\label{sec:chra-method}
+This section specifies the implemented allocator at repository revision
+\chcode{c55ae94}, integrated with LLVM~21.1.0. It selects legal allocation
+actions through bounded, cost-directed lookahead while retaining LLVM's
+allocation lifecycle and native splitting and spilling. The notation below
+transcribes the implementation rather than proposing a different optimization
+problem. Heuristic scores, logical work, and measured execution time are
+distinct quantities.
+
+\subsection{Algorithm Overview and LLVM Integration}
+\label{sec:chra-integration}
+The hybrid policy intercepts \chcode{RAGreedy::}\allowbreak\chcode{selectOrSplit} after normal LLVM
+initialization of spill weights, hints, priorities, split analyses, and the
+inline spiller. \chcode{RegAllocBase::}\allowbreak\chcode{}\allowbreak\chcode{allocatePhysRegs} remains the driver: it
+dequeues an unassigned interval, invalidates virtual-interference queries,
+invokes the hybrid callback, assigns any returned physical register, and
+enqueues the returned \chcode{NewVRegs}. Selecting a register and executing
+\chcode{LiveRegMatrix::}\allowbreak\chcode{assign} are therefore separate operations.
+
+Chess selects a physical register and eligible eviction set, a native split
+attempt, or spilling. \chcode{LiveIntervals} provides current live ranges;
+\chcode{LiveRegMatrix} checks fixed-register, register-mask, and virtual
+interference. \chcode{AllocationOrder} supplies per-class target orders and
+hints, including hard hints. Physical aliases and lane subranges are retained.
+No common register pool, fixed register count, or permanent scratch reservation
+is introduced.
+
+Committed evictions use matrix unassignment, cascade updates, and
+\chcode{NewVRegs}. The hybrid wrapper implements that sequence rather than
+calling ordinary \chcode{tryEvict} or \chcode{evictInterference}. For a selected
+split, native \chcode{trySplit}, \chcode{SplitAnalysis}, and
+\chcode{SplitEditor} choose applicable local, region, block, or instruction
+splits. Exact boundaries, regions, subclass choices, and copies remain
+LLVM-controlled. \chcode{LiveRangeEdit} and \chcode{InlineSpiller} perform
+spilling, folding, and rematerialization. Normal post-optimization, virtual
+rewriting, ABI frame handling, and target legalization remain in LLVM.
+
+Hybrid mode bypasses the historical whole-function interception hooks,
+ordinary selection through
+\chcode{selectOrSplitImpl}, and ordinary post-allocation hint
+recoloring. No ordinary Greedy allocation decision rescues a failed hybrid
+choice. Inconsistent or unsupported allocation is an explicit error.
+
+\subsection{Search State Representation}
+\label{sec:chra-state}
+For one searched callback, let $I=(0,\ldots,N-1)$ index the root, remaining
+eligible queue entries, and assigned intervals. The root is index~$0$.
+Remaining entries are copied from the real priority queue, excluding duplicate,
+unused, absent-interval, and already-assigned entries. Assigned intervals are
+appended in LLVM virtual-register index order. Search uses an immutable model
+$M$ and a private mutable state
+\begin{equation}
+ x=(\ell,Q,\gamma,e,\omega,c),\qquad
+ \ell_i\in\mathcal P\cup\{\chPending,\chSplit,\chSpill\}.
+ \label{eq:chra-state}
+\end{equation}
+$\mathcal P$ indexes the union of encountered physical registers. These dense
+indices are storage identifiers, not a global resource budget. $Q$ is the
+pending vector, $\gamma_i$ a cascade number, $e_i$ an eviction count,
+$\omega_i$ a speculative eviction obligation, and $c$ accumulated action cost.
+The C++ status encodings are $-1,-2,-3$, respectively. Initially queued values
+are pending, assigned values retain their actual locations, and $c=0$.
+Cascades and eviction histories are imported from LLVM and the hybrid context;
+all $\omega_i$ are reset to zero. Thus previous real evictions do not themselves
+create quiescence marks in a new tree.
+
+Model records contain register number $\nu_i$, priority $\pi_i$, stage
+$\sigma_i$, urgency, eviction weight, split/spill flags, and ordered
+candidate/cost/hint records. A value-record cascade is also stored redundantly;
+search reads the mutable state's cascades. Priorities are obtained from the
+LLVM priority advisor and frozen within the tree. The candidate list is
+\begin{equation}
+ \mathcal P_i=\left[\,p\in O_i:
+ \neg\operatorname{Reserved}(p)\land
+ \neg\operatorname{MaskInterf}(L_i,p)\land
+ \neg\operatorname{FixedInterf}(L_i,p)\,\right],
+ \label{eq:chra-candidates}
+\end{equation}
+where $O_i$ is \chcode{AllocationOrder::}\allowbreak\chcode{create}, $L_i$ the actual live interval,
+and the interference predicates are the matrix's register-mask and fixed-unit
+queries. Assigned virtual-register interference is retained for eviction.
+
+Let $G_{ij}$ be main-live-range overlap, with zero diagonal and empty-range
+overlaps false, and $A_{pq}$ be \chcode{TRI->}\allowbreak\chcode{regsOverlap}. If no interval has
+subranges, set $\Lambda(i,p,j,q)=1$. Otherwise, for a shared unit $u$, define
+$\rho(i,p,u)$ as $L_i$ when it has no subranges, or the \emph{first} subrange in
+LLVM iteration order whose lane mask intersects the mask of $u$ in $p$;
+use $\bot$ if none exists. The refined predicate is
+\begin{equation}
+ \begin{aligned}
+ \Lambda(i,p,j,q)&=\chind{\exists u\in U(p)\cap U(q):
+             \operatorname{Overlap}(\rho(i,p,u),\rho(j,q,u))},\\
+ \chi(i,p,j,q)&=G_{ij}A_{pq}\Lambda(i,p,j,q).
+ \end{aligned}
+ \label{eq:chra-lanes}
+\end{equation}
+$U(p)$ denotes target register units. The first-matching-subrange convention
+matches the inspected LLVM matrix helper. Victims are collected in snapshot
+index order by scanning all $N$ entries:
+\begin{equation}
+ V(i,p;x)=\left[\,j\in I:\ell_j\in\mathcal P
+                     \land\chi(i,p,j,\ell_j)=1\,\right].
+ \label{eq:chra-victims}
+\end{equation}
+Here $\operatorname{Overlap}$ is false for absent or empty ranges and otherwise uses the live-range overlap query. Different dense physical indices can still interfere through aliases.
+
+\subsection{Available Allocation Actions}
+\label{sec:chra-actions}
+The action vector contains eligible physical candidates in saved order,
+followed by split if available, followed by spill if available. The wrapper
+sets urgency, availability, and eviction weight as follows:
+\begin{equation}
+ \begin{aligned}
+ z_i&=\chind{\neg\operatorname{isSpillable}(L_i)},\\
+ b_i^{\rm spill}&=\chind{\operatorname{isSpillable}(L_i)
+                              \land\sigma_i<\mathrm{RS\_Done}},\\
+ b_i^{\rm split}&=\chind{\sigma_i<\mathrm{RS\_Spill}
+                              \land L_i\ne\varnothing},\\
+ w_i&=\begin{cases}10^{30},&z_i=1,\\
+ \max(0,\operatorname{double}(\operatorname{weight}(L_i))),&z_i=0.
+ \end{cases}
+ \end{aligned}
+ \label{eq:chra-flags-weight}
+\end{equation}
+The finite $10^{30}$ sentinel and zero clamp are literal code. LLVM's
+normalized \chcode{LI.weight()} is an eviction/fallback input, not the spill
+estimate below. Its upstream calculation is delegated: the default normalizer
+divides an adjusted use/definition weight by
+\chcode{Size + 25*SlotIndex::}\allowbreak\chcode{InstrDist}; class scaling, hints, rematerialization,
+and special cases affect that upstream input.
+
+The incoming private cascade threshold is
+\begin{equation}
+ \bar\gamma_i(x)=\begin{cases}
+ \gamma_i,&\gamma_i\ne0,\\
+ 1+\max_{j\in I}\gamma_j,&\gamma_i=0.
+ \end{cases}
+ \label{eq:chra-cascade}
+\end{equation}
+A physical action with victim list $V$ is eligible exactly when
+\begin{equation}
+ \begin{aligned}
+ \operatorname{Eligible}(i,V;x)={}&
+ \left[\bigwedge_{v\in V}(\sigma_v<5\land e_v<2
+                                   \land\gamma_v<\bar\gamma_i(x))\right]\\
+ &\land\left[V=\varnothing\ \lor\ z_i=1\ \lor\
+                      w_i>\sum_{v\in V}w_v\right].
+ \end{aligned}
+ \label{eq:chra-eligible}
+\end{equation}
+Cascade arithmetic uses native unsigned integers; the mathematical ordering assumes no wraparound. Committed LLVM cascades use its next-cascade counter rather than this private maximum. Stage~$5$ is \chcode{RS_Done}, checked by a static assertion. Urgency bypasses
+only the final strict weight comparison, not stages, cap, or cascades. Empty
+victim lists permit free assignments. Nonempty eligible lists evict every
+listed interferer, rather than a selected subset. The cap counts victim
+evictions, not allocation attempts.
+
+A successor privately copies the state, removes $i=Q[0]$, clears its obligation,
+records its physical or split/spill location, and adds its action charge.
+For a nonempty victim list it gives the incoming value its existing cascade
+or Equation~\eqref{eq:chra-cascade}, and sets
+\begin{equation}
+ \ell'_v=\chPending,\qquad\gamma'_v=\bar\gamma_i(x),\qquad
+ e'_v=e_v+1,\qquad\omega'_v=1\quad(v\in V).
+ \label{eq:chra-victim-update}
+\end{equation}
+Victims are appended to $Q$. Only after eviction is the entire remaining queue
+stably sorted by
+\begin{equation}
+ k_Q(j)=(-\pi_j,\nu_j),\qquad
+ \pi_j=\operatorname{LLVMGetPriority}(L_j).
+ \label{eq:chra-priority}
+\end{equation}
+Non-evicting moves retain queue order. Reassignment is not a separate atomic
+move: a requeued victim later becomes the head and can assign, evict, split,
+or spill. A speculative split/spill creates no interval or instruction and
+advances no LLVM stage; it merely removes the range from the pending vector
+and charges its estimate. All-decisions search retains voluntary eviction,
+split, and spill alternatives even when a free register exists.
+
+\subsection{Exact Mathematical Cost Functions}
+\label{sec:chra-costs}
+\paragraph{Arithmetic and units.}
+The equations transcribe C++ relationships. Costs use ordinary floating-point
+conversions, comparisons, and left-to-right sums, without compensated summation
+or an epsilon tie rule; real-number notation is not a claim of bitwise real
+arithmetic. Nonnegative-cost statements assume ordinary finite LLVM inputs;
+positive infinity is explicitly used for unavailable risks. Let
+\begin{equation}
+ E=\operatorname{MBFIEntryFreq},\quad E_+=\max(1,E),\quad
+ f_b=\frac{\operatorname{double}(\operatorname{MBFIFreq}(b))}
+           {\operatorname{double}(E)}.
+ \label{eq:chra-frequency}
+\end{equation}
+The relative-frequency API requires $E>0$; only explicit CSR and split
+normalizations use $E_+$. Frequencies are LLVM estimates, not measured counts.
+The score mixes target-defined register costs, entry-relative frequency
+estimates, and, in fallback, normalized LLVM weights. It is not a homogeneous
+latency, energy, or nanosecond quantity.
+
+\paragraph{Target register and first-use CSR costs.}
+The base physical-register cost is
+\begin{equation}
+ K_p=\operatorname{double}\!\left(
+              \operatorname{TRIGetRegisterCosts}(\mathrm{MF})[p]\right).
+ \label{eq:chra-target-cost}
+\end{equation}
+Its hardware meaning is target-defined; the hybrid supplies no universal
+latency coefficient. Let $c_{\rm opt}$ be LLVM's first-use CSR option, whose
+inspected default is zero. Native initialization first obtains
+\begin{equation}
+ c_0=\begin{cases}
+ c_{\rm opt},&\text{the option is explicitly supplied},\\
+ \max(c_{\rm opt},\operatorname{TRIGetCSRFirstUseCost}()),&\text{otherwise}.
+ \end{cases}
+ \label{eq:chra-csr-raw}
+\end{equation}
+The actual native rescaling in \chcode{initializeCSRCost} is
+\begin{equation}
+ C_{\rm CSR}^{\rm LLVM}=\begin{cases}
+ 0,&c_0=0\text{ or }E=0,\\
+ \operatorname{BFScale}(c_0,\operatorname{BP}(E,2^{14})),&0<E<2^{14},\\
+ \operatorname{BFInvScale}(c_0,\operatorname{BP}(2^{14},E)),
+                                      &2^{14}\le E\le2^{32}-1,\\
+ \operatorname{u64}(c_0\lfloor E/2^{14}\rfloor),&E>2^{32}-1.
+ \end{cases}
+ \label{eq:chra-csr-scale}
+\end{equation}
+$\operatorname{BP}$, $\operatorname{BFScale}$, and
+$\operatorname{BFInvScale}$ denote LLVM \chcode{BranchProbability} construction
+and \chcode{BlockFrequency} multiplication/division. Integer scaling and
+rounding are delegated to these inspected APIs; this operation-level expression
+must not be replaced by exact real multiplication by $E/2^{14}$. The last
+branch explicitly uses the integer quotient and unsigned product.
+At snapshot construction, the first-use test and charge are
+\begin{equation}
+ \begin{aligned}
+ U_p&=\chind{\operatorname{LastCalleeSavedAlias}(p)\ne0
+                         \land\neg\operatorname{MatrixPhysRegUsed}(p)},\\
+ A_{\rm CSR}(p)&=U_p\frac{\operatorname{double}(C_{\rm CSR}^{\rm LLVM})}
+                           {\operatorname{double}(E_+)}.
+ \end{aligned}
+ \label{eq:chra-csr-penalty}
+\end{equation}
+This is the exact \chcode{isUnusedCalleeSavedReg} query. It is frozen throughout
+the tree: hypothetical assignments do not update usage or amortize shared
+first-use penalties.
+
+\paragraph{Copy hints and physical assignment.}
+Let $\mathcal I_i$ be the non-debug instruction sequence returned by
+\chcode{reg_nodbg_instructions(i)}, and $b(m)$ instruction $m$'s block.
+The iterator steps by machine instruction, so repeated operands do not create
+multiple entries. Let $h_i(p)$ be the allocation iterator's \chcode{isHint}
+bit, and $H_i$ its value at \chcode{begin()}. Then
+\begin{equation}
+ A_{\rm copy}(i,p)=\chind{H_i\land\neg h_i(p)}
+ \sum_{m\in\mathcal I_i}\chind{\operatorname{TIIIsFullCopyInstr}(m)}f_{b(m)},
+ \label{eq:chra-copy-cost}
+\end{equation}
+\begin{equation}
+ a_i(p)=K_p+A_{\rm CSR}(p)+A_{\rm copy}(i,p).
+ \label{eq:chra-assignment-cost}
+\end{equation}
+Equation~\eqref{eq:chra-assignment-cost} is an algebraic decomposition: the code initializes $C=K_p$, conditionally adds the CSR term, and then adds individual copy frequencies directly to $C$ in iterator order. It does not first compute a separately rounded copy sum. These expressions are implemented by \chcode{chessSelect}'s
+\chcode{assignmentCost} lambda. The copy term counts all full-copy sites
+containing $i$ when the order begins with a hint and $p$ is not a hint. It does
+not check whether each particular copy would be eliminated by $p$.
+
+\paragraph{Spill estimation and rematerialization.}
+For $m\in\mathcal I_i$, let $d_i(m)$ indicate at least one operand for $i$
+satisfying \chcode{isDef()}, and $r_i(m)$ indicate at least one satisfying
+\chcode{readsReg()}. Implicit operands count, repeated operands are deduplicated
+by these booleans, and read-modify-write instructions can contribute twice:
+\begin{equation}
+ P_i=\sum_{m\in\mathcal I_i}f_{b(m)}\bigl(d_i(m)+r_i(m)\bigr).
+ \label{eq:chra-spill-raw}
+\end{equation}
+Let $\operatorname{Remat}_{\rm LLVM}(L_i)$ denote
+\chcode{VirtRegAuxInfo::}\allowbreak\chcode{isRematerializable} with current LIS, VRM, and target
+instruction information. The adjustment and saved estimate are
+\begin{equation}
+ \eta_i=\begin{cases}
+ \tfrac12,&L_i\ne\varnothing\land\operatorname{Remat}_{\rm LLVM}(L_i),\\
+ 1,&\text{otherwise},
+ \end{cases}
+ \label{eq:chra-remat}
+\end{equation}
+\begin{equation}
+ s_i=\max(10^{-6},\eta_iP_i).
+ \label{eq:chra-spill-cost}
+\end{equation}
+The LLVM predicate can inspect definitions and copy chains; it is not a
+rematerialization probability. The factor $1/2$ and floor $10^{-6}$ are literal
+wrapper constants. This estimate is computed even if spilling is unavailable
+and does not count exact eventual loads, stores, folds, or rematerializations.
+
+\paragraph{Split estimation.}
+When $b_i^{\rm split}=1$, the wrapper invokes \chcode{SA->}\allowbreak\chcode{analyze(&LI)} and
+\chcode{RAGreedy::}\allowbreak\chcode{calcSpillCost}. Let $\mathcal B_i$ be the use-block records,
+$F_b^{\rm SP}$ be \chcode{SpillPlacer->}\allowbreak\chcode{getBlockFrequency}, and $\delta_b$ denote
+the exact conjunction \chcode{LiveIn && LiveOut && FirstDef}. The native
+accumulator is
+\begin{equation}
+ T_i^{\rm LLVM}=\mathop{\operatorname{SatSum}}_{b\in\mathcal B_i}
+ \left[ F_b^{\rm SP}\ \text{and, if }\delta_b=1,
+                          \text{ a second }F_b^{\rm SP}\right].
+ \label{eq:chra-split-native}
+\end{equation}
+$\operatorname{SatSum}$ means successive LLVM \chcode{BlockFrequency +=}
+operations, saturating at the unsigned 64-bit maximum. Without saturation this
+is $\sum_b F_b^{\rm SP}(1+\delta_b)$. The hybrid stores
+\begin{equation}
+ t_i=\begin{cases}
+ \max\!\left(10^{-6},
+ \dfrac{\operatorname{double}(T_i^{\rm LLVM})}{\operatorname{double}(E_+)}\right),
+                                      &b_i^{\rm split}=1,\\
+ s_i,&b_i^{\rm split}=0.
+ \end{cases}
+ \label{eq:chra-split-cost}
+\end{equation}
+This is LLVM's block-isolation estimate, not the exact cost of the eventual
+native region/boundary choice or measured split time. Saving $t_i=s_i$ when
+splitting is unavailable does not enable a split action.
+
+\paragraph{Action, path, and displacement costs.}
+The action record's cost is
+\begin{equation}
+ g(i,\alpha)=\begin{cases}
+ a_i(p),&\alpha=(p,V(i,p;x)),\\
+ t_i,&\alpha=\chSplit,\\
+ s_i,&\alpha=\chSpill.
+ \end{cases}
+ \label{eq:chra-action-cost}
+\end{equation}
+\chcode{Search::}\allowbreak\chcode{apply} updates only
+\begin{equation}
+ c(x')=c(x)+g(i,\alpha),\qquad c(x_0)=0.
+ \label{eq:chra-path-cost}
+\end{equation}
+Physical successors receive no separate victim-weight or displacement charge.
+Earlier assignment charges are not subtracted if those values are later
+evicted, and pre-existing LLVM placements receive no initial charge. Thus $c$
+is a sum of path-action charges, not a recalculated final-placement cost.
+
+For $(p,V)$, form $x^{i,p,V}$ by copying $x$, assigning $i$ to $p$, and marking
+all victims pending, without changing queue, stages, cascades, or cost. Write
+$\operatorname{Free}(v,x)$ when some saved candidate has an empty victim list.
+The displacement estimate is exactly
+\begin{equation}
+ D(i,(p,V);x)=\sum_{v\in V}
+ \chind{\neg\operatorname{Free}(v,x^{i,p,V})}
+ \min\!\left(s_v,
+ \begin{cases}t_v,&b_v^{\rm split}=1,\\+\infty,&b_v^{\rm split}=0.
+ \end{cases}\right).
+ \label{eq:chra-displacement}
+\end{equation}
+Empty $V$ returns zero immediately. All victims are removed simultaneously;
+recoverability tests do not reserve mutually exclusive recovery registers.
+The test charges only existence of a free candidate, not its assignment cost.
+The source uses $s_v$ even if $b_v^{\rm spill}=0$: it must not be rewritten as
+a minimum over only legal spill actions.
+
+\paragraph{Pending risk and position evaluation.}
+For each pending value initialize
+\begin{equation}
+ R_i^{(0)}(x)=\min\left(
+ \begin{cases}s_i,&b_i^{\rm spill}=1,\\+\infty,&b_i^{\rm spill}=0,
+ \end{cases}\quad
+ \begin{cases}t_i,&b_i^{\rm split}=1,\\+\infty,&b_i^{\rm split}=0.
+ \end{cases}\right).
+ \label{eq:chra-risk-initial}
+\end{equation}
+For physical candidates $p_j$ in saved order, with $V=V(i,p_j;x)$, perform
+\begin{equation}
+ R_i^{(j)}(x)=\begin{cases}
+ \min(R_i^{(j-1)},a_i(p_j)),&V=\varnothing,\\
+ \min(R_i^{(j-1)},a_i(p_j)+D(i,(p_j,V);x)),
+                         &V\ne\varnothing\land\operatorname{Eligible}(i,V;x),\\
+ R_i^{(j-1)},&\text{otherwise}.
+ \end{cases}
+ \label{eq:chra-risk-scan}
+\end{equation}
+The source stops early only after the free-candidate branch yields exactly
+zero; otherwise it scans all candidates. Let $R_i(x)$ be the final value.
+For nonnegative inputs it is the minimum considered assignment, displacement,
+split, or spill estimate; no alternative leaves $+\infty$. Free registers
+can have nonzero risk because their assignment cost is retained. The scores are
+\begin{equation}
+ F_{\rm Sum}(x)=c(x)+\sum_{i\in Q}R_i(x),
+ \label{eq:chra-sum}
+\end{equation}
+\begin{equation}
+ F_{\rm Max}(x)=c(x)+\max\bigl(\{0\}\cup\{R_i(x):i\in Q\}\bigr).
+ \label{eq:chra-max}
+\end{equation}
+Reductions follow pending-vector order. Max changes only pending-risk
+aggregation; path cost is still an accumulated sum. Normally evaluated
+terminal states satisfy
+\begin{equation}
+ Q=\varnothing\ \Longrightarrow\ F_{\rm Sum}(x)=F_{\rm Max}(x)=c(x).
+ \label{eq:chra-terminal}
+\end{equation}
+These scores are neither proved bounds on real LLVM allocation cost nor
+runtime measurements in nanoseconds.
+
+\paragraph{Action ordering, free preferences, and fallback.}
+Actions are stably ordered before expansion by
+\begin{equation}
+ m(i,\alpha;x)=\begin{cases}
+ a_i(p)+D(i,(p,V);x)-s_i,&\alpha=(p,V),\\
+ t_i,&\alpha=\chSplit,\\
+ s_i,&\alpha=\chSpill.
+ \end{cases}
+ \label{eq:chra-move-order}
+\end{equation}
+The subtraction applies to every physical action, including free actions and
+unspillable incoming values. It is an ordering term, not a negative path
+charge. Equal keys retain candidate order, then split, then spill. This order
+determines child serial numbers and work preceding a possible budget exception.
+
+The private free helper returns the candidate preferred by
+\begin{equation}
+ p_i^{\rm free}(x)=\mathop{\operatorname{first\,argmin}}_{
+ p\in\mathcal P_i:\,V(i,p;x)=\varnothing}
+ \bigl(1-\chind{h_i(p)},\ a_i(p),\ \operatorname{ord}_i(p)\bigr).
+ \label{eq:chra-free-choice}
+\end{equation}
+The real-root fast path applies this lexicographic rule to $O_i$ entries
+whose actual matrix result is \chcode{IK_Free}, rather than building a snapshot
+and testing victims. Hints dominate scalar cost; equal hint/cost values retain
+iterator order.
+
+On budget exhaustion, fallback first returns this free candidate if present.
+Otherwise, eligible actions are scored by
+\begin{equation}
+ B(i,\alpha;x)=\begin{cases}
+ \displaystyle\sum_{v\in V}w_v,&\alpha=(p,V),\\
+ t_i,&\alpha=\chSplit,\\
+ s_i,&\alpha=\chSpill,
+ \end{cases}
+ \label{eq:chra-fallback-score}
+\end{equation}
+\begin{equation}
+ \operatorname{Fallback}(i,x)=\begin{cases}
+ (p_i^{\rm free},\varnothing,a_i(p_i^{\rm free})),&\text{a free candidate exists},\\
+ \operatorname{first\,argmin}_{\alpha\in\mathcal A_i(x)}B(i,\alpha;x),
+                                             &\mathcal A_i(x)\ne\varnothing,\\
+ \operatorname{error},&\text{otherwise}.
+ \end{cases}
+ \label{eq:chra-fallback-choice}
+\end{equation}
+Nonfree physical fallback ignores assignment/hint cost and displacement.
+It compares normalized victim weights with differently normalized split/spill
+estimates. It is neither native Greedy selection nor the position evaluator.
+
+\subsection{Chess-Inspired Search Procedure}
+\label{sec:chra-search}
+This is one-agent beam search over sequential allocation choices. Chess
+inspiration consists of bounded lookahead, move ordering, positional scoring,
+root-move commitment, and scheduled quiescence for eviction obligations.
+There is no opponent, alternating minimax, or alpha--beta pruning. Max in
+Equation~\eqref{eq:chra-max} aggregates risks; it is not an adversarial turn.
+
+A beam entry stores state, first path action, score, serial, and a root-present
+flag. All children of an expanded entry are evaluated before width truncation:
+\begin{equation}
+ \operatorname{Retain}_w(Y)=\operatorname{prefix}_w
+ \left(\operatorname{stableSort}_{(F,\,\mathrm{serial})}(Y)\right),\qquad w=3.
+ \label{eq:chra-retain}
+\end{equation}
+Serials increase after applying and evaluating each new child. Carried
+terminal/dead entries keep theirs. After $d=2$ ordinary layers, an entry is
+extended in a quiescence round exactly when
+\begin{equation}
+ \operatorname{Noisy}(x)=\chind{Q\ne\varnothing\land\omega_{Q[0]}=1}.
+ \label{eq:chra-quiescence}
+\end{equation}
+At most $q=2$ extension rounds occur. Other entries are carried; extension
+stops when none is noisy. An obligation deeper in the queue is insufficient.
+In the pseudocode, child vectors and the serial counter passed to helpers
+are updated by reference, as in the C++ lambdas. Algorithms~\ref{alg:chra-callback}, \ref{alg:chra-select}, and~\ref{alg:chra-expand} specify the actual callback, finite selection, and private helpers, respectively.
+
+\begin{algorithm}[t]
+\caption{Actual LLVM hybrid allocation callback}
+\label{alg:chra-callback}
+\begin{algorithmic}[1]
+\Function{HybridDecision}{$r,\mathrm{NewVRegs}$}
+ \State Scan actual order; choose best matrix-free $p$ by the rule of Equation~\eqref{eq:chra-free-choice}
+ \If{trigger is Conflict and $p$ exists}
+  \State \Return $p$ \Comment{RegAllocBase performs assignment}
+ \EndIf
+ \State $(M,x_0)\gets\Call{SnapshotCurrentLLVM}{r}$
+ \State Optionally fingerprint actual allocation state
+ \State $\alpha\gets\Call{SelectRoot}{M,x_0}$
+ \State Verify unchanged fingerprint when requested
+ \State $(p,\mathrm{NewVRegs})\gets\Call{CommitLLVM}{r,\alpha}$
+ \State Run requested post-action verification
+ \State \Return $p$ \Comment{$0$: no physical assignment this round}
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[t]
+\caption{Finite selection shared by Budgeted and Forced modes}
+\label{alg:chra-select}
+\begin{algorithmic}[1]
+\Function{SelectRoot}{$M,x_0$}
+ \State Increment search count; reset decision work; activate charging
+ \Statex \textbf{try}
+ \State If Equation~\eqref{eq:chra-budget-entry} is true, raise \textsc{Exhausted}
+ \State $Y\gets[(x_0,\bot,0,0,\mathrm{false})]$; serial $z\gets0$
+ \For{$k=1,\ldots,d$}
+  \State $Z\gets[\,]$
+  \ForAll{$y\in Y$ in vector order}
+   \State \Call{Expand}{$y,\mathrm{false},Z,z$}
+  \EndFor
+  \State $Y\gets\Call{ChargedRetain}{Z,w}$
+ \EndFor
+ \For{$k=1,\ldots,q$}
+  \State $Z\gets[\,]$; extended $\gets\mathrm{false}$
+  \ForAll{$y\in Y$ in vector order}
+   \If{$\operatorname{Noisy}(y.x)$}
+    \State extended $\gets\mathrm{true}$; \Call{Expand}{$y,\mathrm{true},Z,z$}
+   \Else \State Append $y$ to $Z$ \EndIf
+  \EndFor
+  \If{not extended} \State \textbf{break} \EndIf
+  \State $Y\gets\Call{ChargedRetain}{Z,w}$
+ \EndFor
+ \State Deactivate charging
+ \State If $Y$ is empty or $Y[0]$ lacks a root, raise an allocation error
+ \State Increment completed-search count; \Return $Y[0].\mathrm{root}$
+ \Statex \textbf{catch} \textsc{Exhausted}
+ \State Deactivate charging; increment exhaustion and budget-fallback counts
+ \State \Return \Call{Fallback}{$x_0.Q[0],x_0$} via Equation~\eqref{eq:chra-fallback-choice}
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[t]
+\caption{Private expansion and retention helpers}
+\label{alg:chra-expand}
+\begin{algorithmic}[1]
+\Function{Expand}{$y,\mathrm{isQ},Z,z$}
+ \If{$y.x.Q=\varnothing$} \State Append $y$ to $Z$; \Return \EndIf
+ \State $i\gets y.x.Q[0]$; $A\gets\Call{Actions}{i,y.x}$
+ \If{$A=\varnothing$}
+  \State Copy $y$, set its score to $+\infty$, append to $Z$; \Return
+ \EndIf
+ \State Stably sort $A$ by Equation~\eqref{eq:chra-move-order}
+ \State If isQ, increment quiescence-expansion count
+ \ForAll{$\alpha\in A$ in sorted order}
+  \State $x'\gets\Call{ChargedPrivateApply}{y.x,\alpha}$
+  \State $s\gets F(x')$ \Comment{May raise \textsc{Exhausted}}
+  \State $z\gets z+1$
+  \State $a_0\gets y.\mathrm{root}$ if present, otherwise $\alpha$
+  \State Append $(x',a_0,s,z,\mathrm{true})$ to $Z$
+ \EndFor
+\EndFunction
+\Function{ChargedRetain}{$Z,w$}
+ \State Charge Equation~\eqref{eq:chra-sort-debit}; sort by (score, serial)
+ \State Count entries beyond $w$ as pruned; \Return first at most $w$
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+A no-action entry is carried with infinite score, not deleted. The final
+selection checks root presence, not score finiteness; a completed search can
+therefore return an infinite-score entry's root. Actual root commitment and
+later callbacks, not speculative leaf completion, establish continued safety.
+
+\subsection{Search Triggering Policies}
+\label{sec:chra-triggers}
+Let $\operatorname{Free}_{\rm LLVM}(r)$ mean that an actual allocation-order
+candidate has matrix result \chcode{IK_Free}. Then
+\begin{equation}
+ \operatorname{SearchRoot}(r)=\begin{cases}
+ 1,&\text{All-decisions},\\
+ \chind{\neg\operatorname{Free}_{\rm LLVM}(r)},&\text{Conflict-triggered}.
+ \end{cases}
+ \label{eq:chra-trigger}
+\end{equation}
+This trigger applies only to actual LLVM callbacks. It is not stored in the
+private search configuration. Once invoked, both triggers use the same full
+future-node action generator, including voluntary actions at hypothetical free
+positions. Conflict-triggered committed decisions thus never split, spill, or
+evict when a legal free register exists, although their hypothetical future
+nodes may explore those actions. Sum/Max independently chooses
+Equation~\eqref{eq:chra-sum} or~\eqref{eq:chra-max}. Table~\ref{tab:chra-policies} lists the four combinations.
+\begin{table}[t]
+\centering
+\caption{Trigger and risk policies.}\label{tab:chra-policies}
+\begin{tabular}{lll}
+\toprule
+Policy & Actual-root search trigger & Pending-risk reduction\\
+\midrule
+All/Sum & Every eligible callback & Sum\\
+All/Max & Every eligible callback & Max\\
+Conflict/Sum & No legal matrix-free candidate & Sum\\
+Conflict/Max & No legal matrix-free candidate & Max\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Budgeted and Forced Search}
+\label{sec:chra-budgets}
+Let $W$ be machine-function logical work and $D$ current-decision work.
+\chcode{chessBegin} resets the context; each \chcode{select} resets $D$ but not
+$W$. Budgeted mode uses
+\begin{equation}
+ G=100{,}000,\qquad L=10{,}000.
+ \label{eq:chra-budget-limits}
+\end{equation}
+The entry exception predicate is
+\begin{equation}
+ \neg\mathrm{Forced}\land(W\ge G\lor L=0).
+ \label{eq:chra-budget-entry}
+\end{equation}
+For an active debit $n$, \chcode{charge(n)} throws before updating counters if
+\begin{equation}
+ \neg\mathrm{Forced}\land
+ \bigl((W\boxplus_{64}n)>G\lor(D\boxplus_{64}n)>L\bigr),
+ \label{eq:chra-budget-test}
+\end{equation}
+where $\boxplus_{64}$ denotes unsigned 64-bit addition. Otherwise it performs
+\begin{equation}
+ (W,D)\gets(W\boxplus_{64}n,D\boxplus_{64}n).
+ \label{eq:chra-budget-update}
+\end{equation}
+Inactive charging changes neither counter. Representable totals use ordinary
+addition; the implementation has no overflow guard, so a formal non-wrapping
+budget bound requires that assumption. Accepted work is not refunded when a
+search exhausts its budget; diagnostic counts can include discarded partial
+search nodes.
+
+The explicit debits are enumerated in Table~\ref{tab:chra-charges}. Operations
+not listed have no implicit debit: move-order sorting, displacement-state
+copies, cascade-maximum scans, requeue sorting, and snapshot construction are
+not separately charged. Their helpers can still incur the listed charges.
+\begin{table}[t]
+\centering
+\caption{Exact work debits while charging is active.}\label{tab:chra-charges}
+\begin{tabular}{ll}
+\toprule
+Call site & Debit\\
+\midrule
+\chcode{conflicts} entry & $1$\\
+Each entry scanned by \chcode{conflicts} & $1$\\
+Each visited victim in \chcode{eligible} & $1$\\
+Each candidate in \chcode{freeChoice} & $1$\\
+Each physical candidate in \chcode{actions} & $1$\\
+\chcode{apply} state copy & $4N+|Q|+1$\\
+Each visited victim in \chcode{displacement} & $1$\\
+Each pending value in \chcode{evaluate} & $1$\\
+Each candidate visited by \chcode{evaluate} & $1$\\
+\chcode{retain} call & Equation~\eqref{eq:chra-sort-debit}\\
+\bottomrule
+\end{tabular}
+\end{table}
+For $m$ entries, retention charges
+\begin{equation}
+ n_{\rm retain}(m)=m\left(1+
+ \operatorname{unsigned}\!\left(\log_2(\max(1,m))\right)\right).
+ \label{eq:chra-sort-debit}
+\end{equation}
+The conversion truncates the computed floating-point logarithm; replacing it
+by exact mathematical floor assumes no rounding across an integer boundary.
+This is a proxy, not an actual sorting-comparison or instruction count.
+
+Forced mode bypasses both exception predicates while counting work with the
+same debits. Depth, beam, quiescence, evaluation, ordering, and ties are unchanged.
+Budget fallback and post-selection checks run with charging inactive.
+Non-budget exceptions are not converted into density or Greedy fallback.
+Forced completion means finishing this finite beam procedure, not globally
+exhaustive allocation or guaranteed success for every function.
+The benchmark wrapper separately applies a configurable process-group wall
+limit, default $180$ seconds. It terminates an incomplete process rather than
+choosing an allocator fallback. Native progress safeguards are independent of
+both this timeout and logical cutoffs.
+
+\subsection{Commitment and LLVM State Updates}
+\label{sec:chra-commit}
+Only the chosen root action is committed. For a physical move, the wrapper
+recomputes victims/eligibility against the unchanged snapshot and compares the
+list with the choice. It obtains an actual incoming cascade when needed,
+unassigns victims via the matrix, updates actual cascades and eviction counts,
+and appends victims to \chcode{NewVRegs}. It then requires actual matrix
+\chcode{IK_Free} and returns the physical register for RegAllocBase to assign.
+The actual matrix check is \emph{after} victim unassignment and before incoming
+assignment; no transactional rollback protocol is implemented. The direct free
+path returns before optional wrapper post-action verification; the surrounding
+LLVM pipeline retains its normal verification opportunities.
+
+A split raises the actual root stage to \chcode{RS_Split} if lower, and invokes
+native \chcode{trySplit} with the root's allocation order and an empty fixed
+set. LLVM reanalyzes the root and chooses boundaries. Any nonzero returned
+register is checked against the actual matrix. If both the register and
+\chcode{NewVRegs} are empty, the root advances to \chcode{RS_Spill} and that same
+interval is requeued. This does not silently spill during the current callback;
+a later hybrid decision chooses what follows.
+
+A spill constructs \chcode{LiveRangeEdit}, calls \chcode{spiller().spill}, and
+applies LLVM's range-stage helper with \chcode{RS_Done}. That helper changes
+only entries still at \chcode{RS_New}, rather than overwriting every existing
+stage. LiveDebugVariables is updated for spilled/replaced registers. Native
+splits retain their product-stage and progress rules. LLVM's clone delegate can
+reset a parent to \chcode{RS_Assign} and copy metadata to a new component, so
+actual lifecycle transitions differ from private split/spill markers. LiveRangeEdit delegates can also unassign and requeue an assigned interval before it shrinks, or clear/remove a deleted interval; these are native commitment effects, not speculative transitions.
+
+RegAllocBase discards unused returned intervals or requeues used ones with
+current LLVM priorities, and invalidates matrix queries before the next
+callback. The next searched callback reconstructs candidates, costs,
+priorities, stages, edges, and aliases from current machine state. Path cost
+and speculative obligations restart at zero; committed eviction history
+persists for existing register identities. Normal spiller post-optimization
+and virtual rewriting follow allocation.
+
+A fixed snapshot has finite search under finite inputs and terminating LLVM
+queries. Cascades and the per-interval cap limit repeated evictions, and native
+split-stage rules promote progress. There is no established universal bound on
+new intervals or proof of termination/allocatability for arbitrary LLVM inputs.
+An actionless root or inconsistent placement is an explicit error. A completed
+speculative search does not prove future feasibility.
+
+\subsection{Computational Complexity and Limitations}
+\label{sec:chra-complexity}
+Let $R=\max(1,\max_i|\mathcal P_i|)$ bound candidates per interval, and let $P=|\mathcal P|$ count distinct physical
+indices, $B\le R+2$ bound actions, and $\tau_\chi$ bound one refined conflict
+test including live-range/subrange operations. The following conservative
+bounds assume $|Q|\le N$, finite fixed data, non-wrapping counters, constant-time
+scalar arithmetic, and the buffered comparison-sort path. They are not timings.
+Full scans imply
+\begin{equation}
+ T_{\rm conflicts}=O(N\tau_\chi),\quad
+ T_{\rm free}=O(RN\tau_\chi),\quad T_D=O(RN^2\tau_\chi).
+ \label{eq:chra-complexity-helpers}
+\end{equation}
+The last expression permits $N$ victims each requiring a free-candidate scan.
+Pending-risk evaluation can repeat displacement for $R$ candidates of $N$
+pending values, yielding
+\begin{equation}
+ T_F=O(R^2N^3\tau_\chi).
+ \label{eq:chra-complexity-evaluate}
+\end{equation}
+Zero-risk exits and ineligible evictions often reduce work. LLVM live-range
+queries are not intrinsically assumed constant-time; their cost remains in
+$\tau_\chi$. For $d\ge1$, newly applied/evaluated successors satisfy
+\begin{equation}
+ n_{\rm succ}\le B+(d-1+q)wB.
+ \label{eq:chra-successor-bound}
+\end{equation}
+The configured $d=2,w=3,q=2$ gives $10B$. Carried terminal/dead entries create
+no successor applications. A coarse bound excluding snapshot construction
+and actual LLVM commitment is
+\begin{equation}
+ T_{\rm search}=O\!\left(
+ n_{\rm succ}(R^2N^3\tau_\chi+N\log N)
+ +(d+q)wB\log(wB)\right).
+ \label{eq:chra-complexity-search}
+\end{equation}
+The $N\log N$ term includes eviction-queue sorting. If temporary allocation for
+stable sorting is unavailable, its comparison bound can instead require
+squared logarithms; corresponding sorting terms must be adjusted. These are
+standard-library-path assumptions, not allocator-specific guarantees.
+
+Dense model data and children materialized before pruning require
+\begin{equation}
+ S_{\rm model+beam}=O(N^2+P^2+NR+wBN).
+ \label{eq:chra-complexity-space}
+\end{equation}
+This excludes actual LLVM analyses/instructions and diagnostic traces. Snapshot
+construction additionally calls target, rematerialization, frequency, and split
+analyses; their full LLVM-dependent cost is not included in the search bound.
+Retained beam width alone therefore understates both work and peak storage.
+
+Completing more search need not improve executable performance. Scores mix
+heterogeneous estimates; exact split products are absent until commitment;
+recoverability can be optimistic; charges survive subsequent eviction; and a
+narrow finite beam can discard useful alternatives. Hints, stages, priorities,
+and first-use register costs remain frozen within a tree. Ordinary last-chance
+recoloring is excluded and the hybrid adds an eviction cap. Native legality
+checks and tested execution do not establish full production support across
+targets, unusual constraints, or all LLVM functions. No experimental speedup is
+asserted as an algorithmic property.
