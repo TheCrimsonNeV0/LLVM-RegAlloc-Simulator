@@ -1,0 +1,31 @@
+{
+  "cases": 75,
+  "compile_observations": 375,
+  "dataset": "exp3-full-v1",
+  "files_sha256": {
+    "compilation.jsonl": "5dd79c661356e4e9d99450a8fbb57789a7a32d8b63bd3d663c9fe85638b40885",
+    "configuration.json": "540277e05d0d885b7757166eefc68fc5e2d81f3853adb85d8d459ea8ae2be309",
+    "models.json": "928bf7760947c45e69cb30d133575274ebb1c31dd685f6ea389c420299198ac1",
+    "runtime.jsonl": "21b88e254e4c4a1abaeafdf7f7dc2b0adabee70bbb3f85ead0d3228d2e0cd155"
+  },
+  "hardware": {
+    "architecture": "x86_64",
+    "cpu": "Intel Core i5-13500HX",
+    "governor": "powersave",
+    "kernel": "7.0.0-43-generic",
+    "os": "Ubuntu 26.04.1 LTS",
+    "turbo_enabled": true
+  },
+  "projection": "Every observation, outcome, elapsed value, round, checksum and scalar counter retained exactly; duplicate stderr/decision traces and local executable/source paths omitted. Original tracked session remains unchanged.",
+  "recorded_runtime_observations": 900,
+  "schema_version": 1,
+  "source_commit": "004f227895aa0bfbaee4c47c17fb8011d2435ae0",
+  "source_session": "full_1795272226374717872",
+  "source_sha256": {
+    "compilation.jsonl": "bfbeddfc14632f32a2b6d28cac39ee44075cbf48f7942a2f9978e9464347e83e",
+    "configuration.json": "a246ea60b2a8a2816dd6039fe329ed8b9c69332aa178037576b694d2266021c0",
+    "models.json": "df612bc0020948e9cf59f32964d4bb50acd9a409c2ea84a63bdae9cb370ef108",
+    "runtime.jsonl": "d0f1c0ce940a93a2e1282c890e2effea1aaea63260e8dd62fc0735fc8e9dac1f"
+  },
+  "warmups": 150
+}

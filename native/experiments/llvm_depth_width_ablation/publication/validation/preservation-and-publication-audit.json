@@ -1,0 +1,14 @@
+{
+  "original_source_commit": "004f227895aa0bfbaee4c47c17fb8011d2435ae0",
+  "protected_changes": [],
+  "existing_report_content_preserved": true,
+  "simulator_reference_verbatim": true,
+  "frozen_python_revision_reachable_from_branch": true,
+  "reachable_history_blobs_scanned": 3718,
+  "credential_pattern_hits": [],
+  "new_files_with_collector_home_paths": [],
+  "new_executable_binaries": [],
+  "tracked_build_files": [],
+  "legacy_files_with_home_prefix": 1152,
+  "legacy_provenance_policy": "Existing historical collector metadata retained; no history rewrite. Portable new dataset and outputs contain no collector paths. Origin remains private; no public release or visibility change."
+}

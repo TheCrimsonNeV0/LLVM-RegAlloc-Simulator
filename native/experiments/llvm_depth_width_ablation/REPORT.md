@@ -43,6 +43,51 @@ Ranges retain every completed hybrid cell; they are descriptive, not selected op
 | pressure_28 | 30.119 | 308.072 | -4.262 to 2.776 | 2186.415 to 47684.590 | 18 | 0 | 0 |
 | pressure_6 | 18.171 | 81.517 | -1.326 to 4.047 | 26.093 to 77.544 | 5 | 0 | 0 |
 
+## Compilation–Execution Tradeoff
+
+![Compilation cost versus runtime improvement](publication/figures/A_compilation_runtime_tradeoff.png)
+
+Positive Y values mean reductions in execution time: `100 × (1 − chess mean / Greedy mean)`.
+The log X axis is the whole-TU compilation cost factor over same-session Greedy.
+Shapes identify depth, colors width, diamonds the original controls, and black
+outlines empirical Pareto points including Greedy. Whiskers are descriptive paired
+95% mean-improvement intervals. The six panels retain all 72 hybrid configurations,
+including regressions; code-identical control comparisons are annotated.
+
+The observed pressure_14 Max d1/w2 result is 127.350 ns/call versus
+Greedy 145.712: 12.602% mean time reduction,
+at 195.029 ms compilation versus 22.232 ms
+(8.772×). Its d2/w3 control takes 134.742 ns/call and
+491.884 ms compilation. Thus shallower search can be competitive;
+larger depth/width does not monotonically improve runtime. Max's selected minimum
+is stronger here than Sum's selected minimum, but neither policy uniformly dominates
+the other across the matrix. The pressure_6 plots retain observed regressions and
+many code-identical cells; those timing differences are not allocator effects.
+
+At pressure_28, Sum d3/w5 costs 47.685 seconds to compile
+(1583.2× Greedy) for a 2.820% mean execution-time reduction.
+This very large additional search cost does not establish a benefit over its
+d2/w3 control in this session; the existing paired control interval includes zero.
+The moderate-pressure cells show larger observed gains; more search is not a
+general route to better machine code. Sum/Max and depth/width can alter register
+selection, splitting and spills, while instruction counts alone do not rank runtime.
+
+Compilation is a one-time translation-unit cost in milliseconds/seconds. Runtime
+here is nanoseconds per **amortized kernel call**, not per compiler invocation or
+executable launch. Amortization therefore needs additional compilation seconds
+divided by supported per-call saving seconds; the existing conservative break-even
+screen and numerical tables remain unchanged. A large percent increase in compile
+cost cannot be cancelled by subtracting a runtime percentage.
+
+These are exploratory selections on one session with many comparisons, not
+independently confirmed best settings. Mean-based intervals are not multiplicity
+corrected; empirical Pareto membership is point-estimate dominance rather than
+statistical dominance. New independent sessions are needed for confirmation.
+
+[Vector PDF](publication/figures/A_compilation_runtime_tradeoff.pdf) ·
+[Figure captions, B–D and methods](publication/README.md) ·
+[Immutable paired observations](datasets/exp3-full-v1/README.md).
+
 ## Search, code quality and controls
 
 More depth/width explores a different finite tree; forced completion disables logical-work limits, not finite depth/beam bounds. Budgeted mode is configurable through the manifest but is not measured in this predefined forced-only study. Stage/eviction progress safeguards remain unchanged.

@@ -1,0 +1,108 @@
+=== final standalone figures ===
+Generated 40 figure files from 75 cases.
+
+=== final full analysis CLI ===
+ANALYSIS ${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872 complete 75 of 75
+
+=== saved smoke analysis remains supported ===
+ANALYSIS ${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/smoke_1795273888969472837 complete 2 of 2
+
+=== final tooling/publication tests ===
+test_documented_numeric_anchors_and_sign (test_publication.Publication.test_documented_numeric_anchors_and_sign) ... ok
+test_empirical_pareto_and_failures (test_publication.Publication.test_empirical_pareto_and_failures) ... ok
+test_existing_summary_values_unchanged (test_publication.Publication.test_existing_summary_values_unchanged) ... ok
+test_full_study_guard_preserves_smoke_custom_workflows (test_publication.Publication.test_full_study_guard_preserves_smoke_custom_workflows) ... ok
+test_immutable_observation_counts (test_publication.Publication.test_immutable_observation_counts) ... ${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/compilation.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/configuration.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/models.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/runtime.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_mean_interval_determinism (test_publication.Publication.test_mean_interval_determinism) ... ok
+test_portable_inputs_and_original_simulator_reference (test_publication.Publication.test_portable_inputs_and_original_simulator_reference) ... ok
+test_projection_preserves_every_observation (test_publication.Publication.test_projection_preserves_every_observation) ... ${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/compilation.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/configuration.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/models.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/datasets/exp3-full-v1/runtime.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872/compilation.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872/configuration.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872/models.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872/runtime.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_selected_controls_not_duplicated (test_publication.Publication.test_selected_controls_not_duplicated) ... ok
+test_cli (test_tools.Tools.test_cli) ... ${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_hybrid_search/workloads/pressure_6.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_hybrid_search/workloads/pressure_14.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='${CHECKOUT}/native/experiments/llvm_hybrid_search/workloads/pressure_28.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+usage: python -m unittest [-h] [--preset {smoke,pilot,full}]
+                          [--manifest MANIFEST] [--cpu CPU]
+                          [--process-limit PROCESS_LIMIT] [--fresh-stock]
+                          [--build-only] [--jobs {1,2,4}] [--dry-run]
+                          [--reuse-preflight REUSE_PREFLIGHT]
+                          [--analyze-only ANALYZE_ONLY] [--no-analysis]
+python -m unittest: error: argument --preset: invalid choice: 'unknown' (choose from smoke, pilot, full)
+usage: python -m unittest [-h] [--preset {smoke,pilot,full}]
+                          [--manifest MANIFEST] [--cpu CPU]
+                          [--process-limit PROCESS_LIMIT] [--fresh-stock]
+                          [--build-only] [--jobs {1,2,4}] [--dry-run]
+                          [--reuse-preflight REUSE_PREFLIGHT]
+                          [--analyze-only ANALYZE_ONLY] [--no-analysis]
+python -m unittest: error: --process-limit must be positive
+ok
+test_control_added_to_alternate_grid (test_tools.Tools.test_control_added_to_alternate_grid) ... ok
+test_default_matrix (test_tools.Tools.test_default_matrix) ... ok
+test_dependencies (test_tools.Tools.test_dependencies) ... ok
+test_forced_telemetry_guard (test_tools.Tools.test_forced_telemetry_guard) ... ok
+test_invalid_cpu (test_tools.Tools.test_invalid_cpu) ... ok
+test_invalid_manifest (test_tools.Tools.test_invalid_manifest) ... ok
+test_loop_annotation_parser (test_tools.Tools.test_loop_annotation_parser) ... ok
+test_mean_based_paired_ci (test_tools.Tools.test_mean_based_paired_ci) ... ok
+test_missing_and_failed_results (test_tools.Tools.test_missing_and_failed_results) ... ok
+test_missing_values_and_single_sample (test_tools.Tools.test_missing_values_and_single_sample) ... ok
+test_report_rejects_diagnostic_as_full (test_tools.Tools.test_report_rejects_diagnostic_as_full) ... ok
+test_saved_audit_retains_failed_case (test_tools.Tools.test_saved_audit_retains_failed_case) ... ${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp79wetl85/configuration.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp79wetl85/models.json'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+${CHECKOUT}/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp79wetl85/compilation.jsonl'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_smoke_and_explicit_options (test_tools.Tools.test_smoke_and_explicit_options) ... ok
+test_stock_unknown_allocation_counters_are_na (test_tools.Tools.test_stock_unknown_allocation_counters_are_na) ... ok
+test_timeout_and_verifier_classification (test_tools.Tools.test_timeout_and_verifier_classification) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 13.751s
+
+OK

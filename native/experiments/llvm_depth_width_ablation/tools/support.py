@@ -107,6 +107,8 @@ def environment(tc):
     return d
 
 def preserved():
-    p=run(['git','diff','8b6223f','--','.',':!native/experiments/llvm_depth_width_ablation'])
+    # Publication updates the root guide and preserves its original simulator
+    # text verbatim at this explicit documentation destination.
+    p=run(['git','diff','8b6223f','--','.',':!native/experiments/llvm_depth_width_ablation',':!README.md',':!docs/PYTHON_SIMULATOR.md'])
     if p.returncode or p.stdout:raise StudyError('Historical tracked files changed outside Experiment 3. Inspect git diff before proceeding.')
     return True

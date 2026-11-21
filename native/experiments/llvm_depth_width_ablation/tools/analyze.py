@@ -125,7 +125,10 @@ def analyze(path):
     doc.append('![Compilation/runtime tradeoff](figures/tradeoff.png)\n');doc.append('## Regeneration\n\nFrom the repository root, activate the plotting environment and run:\n\n```sh\npython3 native/experiments/llvm_depth_width_ablation/tools/run.py --analyze-only '+str(path.relative_to(ROOT))+'\n```\nNo compiler or benchmark executable is run by this command.\n')
     resource_table=table(['Workload','Policy','d/w','RA mean ms','RA overhead/G %','Search mean ms','Peak RSS mean MiB','Evictions/splits/spill actions','Instructions/text bytes','Object bytes','Executable bytes'],[[r['workload'],r['policy'],f"{r['depth']}/{r['width']}" if r['trigger'] else 'baseline',f(r['ra_seconds_mean']*1000 if r['ra_seconds_mean'] is not None else None),f(r.get('greedy_ra_overhead_percent'),2),f(r['search_seconds_mean']*1000 if r['search_seconds_mean'] is not None else None),f(r['peak_rss_kib_mean']/1024 if r['peak_rss_kib_mean'] is not None else None),'/'.join(f(r.get(k),0) for k in ('evictions','splits','spill_actions')),f"{r['instruction_count']}/{r['text_bytes']}",r['object_bytes'],r['executable_bytes']] for r in rows])
     doc.insert(doc.index('## Interpretation and limitations\n'),'## Allocation, resources and code sizes\n\nUnavailable stock assignment/eviction/split counters are NA; its search counters are zero because chess is disabled. Available LLVM statistics remain in raw JSON. Peak RSS is the mean of per-compilation process maxima.\n\n'+resource_table)
-    (path/'REPORT.md').write_text('\n'.join(doc));print('ANALYSIS',path,'complete',len(complete),'of',len(rows),flush=True)
+    (path/'REPORT.md').write_text('\n'.join(doc))
+    from publication_figures import render,supports_publication
+    if supports_publication(cfg,rows):render(path,path/'figures/publication',prepared=(cfg,rows,cs,rs))
+    print('ANALYSIS',path,'complete',len(complete),'of',len(rows),flush=True)
     return rows
 if __name__=='__main__':
     import sys

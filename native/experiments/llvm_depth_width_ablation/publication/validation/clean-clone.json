@@ -1,0 +1,177 @@
+{
+  "method": "Full local git clone --no-hardlinks plus candidate tracked-file patch; ignored files excluded; fresh venv with pinned public dependencies. Archive-only analysis also passed; two archive native provenance tests failed for missing history and are retained separately.",
+  "checks": [
+    {
+      "check": "isolated Python dependencies",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "immutable dataset verification",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "publication figures without LLVM",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "legacy analysis CLI without LLVM",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "all publication and tooling tests",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "existing Python tests",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "full matrix dry run",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "missing compiler actionable error",
+      "returncode": 2,
+      "expected_returncode": 2,
+      "passed": true
+    },
+    {
+      "check": "native CMake configure",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "native C++ build",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "native CTest",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "hybrid CMake configure",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "hybrid C++ build",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "hybrid CTest",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "clean numeric points equal published points",
+      "passed": true
+    },
+    {
+      "check": "original measurements unchanged in clean regeneration",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "llvm_compiler_build_performed": false,
+  "benchmarks_rerun": false,
+  "second_machine_validation": false,
+  "final_plot_source_sha256": "d0ec6befcb55a8e6a2eae7a0511a5f6a91a0b04f7e5d6c961680e12a3046b595",
+  "final_source_matches_checkout": true,
+  "deterministic_exports": {
+    "A_compilation_runtime_tradeoff.png": true,
+    "A_compilation_runtime_tradeoff.pdf": true,
+    "A_compilation_runtime_tradeoff.svg": true,
+    "B_absolute_pressure_6.png": true,
+    "B_absolute_pressure_6.pdf": true,
+    "B_absolute_pressure_6.svg": true,
+    "B_absolute_pressure_14.png": true,
+    "B_absolute_pressure_14.pdf": true,
+    "B_absolute_pressure_14.svg": true,
+    "B_absolute_pressure_28.png": true,
+    "B_absolute_pressure_28.pdf": true,
+    "B_absolute_pressure_28.svg": true,
+    "C_sensitivity_pressure_6_conflict_sum_forced.png": true,
+    "C_sensitivity_pressure_6_conflict_sum_forced.pdf": true,
+    "C_sensitivity_pressure_6_conflict_sum_forced.svg": true,
+    "C_sensitivity_pressure_6_conflict_max_forced.png": true,
+    "C_sensitivity_pressure_6_conflict_max_forced.pdf": true,
+    "C_sensitivity_pressure_6_conflict_max_forced.svg": true,
+    "C_sensitivity_pressure_14_conflict_sum_forced.png": true,
+    "C_sensitivity_pressure_14_conflict_sum_forced.pdf": true,
+    "C_sensitivity_pressure_14_conflict_sum_forced.svg": true,
+    "C_sensitivity_pressure_14_conflict_max_forced.png": true,
+    "C_sensitivity_pressure_14_conflict_max_forced.pdf": true,
+    "C_sensitivity_pressure_14_conflict_max_forced.svg": true,
+    "C_sensitivity_pressure_28_conflict_sum_forced.png": true,
+    "C_sensitivity_pressure_28_conflict_sum_forced.pdf": true,
+    "C_sensitivity_pressure_28_conflict_sum_forced.svg": true,
+    "C_sensitivity_pressure_28_conflict_max_forced.png": true,
+    "C_sensitivity_pressure_28_conflict_max_forced.pdf": true,
+    "C_sensitivity_pressure_28_conflict_max_forced.svg": true,
+    "D_selected_pressure_6.png": true,
+    "D_selected_pressure_6.pdf": true,
+    "D_selected_pressure_6.svg": true,
+    "D_selected_pressure_14.png": true,
+    "D_selected_pressure_14.pdf": true,
+    "D_selected_pressure_14.svg": true,
+    "D_selected_pressure_28.png": true,
+    "D_selected_pressure_28.pdf": true,
+    "D_selected_pressure_28.svg": true,
+    "ALL_FIGURES.pdf": true
+  },
+  "final_points_equal": true,
+  "final_checks": [
+    {
+      "check": "final standalone figures",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "final full analysis CLI",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "saved smoke analysis remains supported",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "check": "final tooling/publication tests",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "final_source_sha256": {
+    "tools/publication_figures.py": "dfb02da07f6a1947607d2d1bc87f5d3425b25f98d9c6ea36aad6c1b5a1cb86b8",
+    "tools/analyze.py": "9f5bf5efc2c4fad533c1118767c539571a921f21c4929ce79dcbba1009385346",
+    "tests/test_publication.py": "fac125fe4c4c57c3e61c6b79c3797a1a070080ffefd4b73784eee208420ce29b",
+    "README.md": "d990b28f5671c0ae7ef68acfd5a938d648cf7352889d62534ef7ab2a4f48b00d",
+    "publication/README.md": "6b3eb77d4c75b7290cae080f2a92007c293fe248c80c9d9e0a8055e508a8fd14"
+  },
+  "report_generator_passed": true,
+  "report_source_sha256": "23ccc6cbf41b6ca80fec22697657765d15f219573c05f0ca81055b42d5961c66"
+}

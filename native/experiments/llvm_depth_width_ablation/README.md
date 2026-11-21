@@ -256,3 +256,36 @@ Only the Experiment 2 methodology unit and its preview were present, not a full
 Overleaf project-report document. They are preserved. `PLANNED_ABLATION.tex`
 provides the requested short planned subsection for inclusion in a future project
 report; it contains design only and no fabricated results.
+
+## Publication figures and portable data
+
+The [root guide](../../../README.md) gives the concise clone-to-results workflow.
+The immutable, path-free [exp3-full-v1 dataset](datasets/exp3-full-v1/README.md)
+is committed directly to Git (about 2.4 MB), including all paired runtime rounds,
+compilation samples, outcomes, checksums and scalar telemetry. Original full-run
+observations remain unchanged and tracked. No external release asset is required.
+
+```bash
+python3 native/experiments/llvm_depth_width_ablation/tools/publication_data.py
+python3 native/experiments/llvm_depth_width_ablation/tools/publication_figures.py
+```
+
+See [publication/README.md](publication/README.md) for A–D captions, sign conventions,
+bootstrap/Pareto definitions and vector PDF/SVG exports. The existing
+`run.py --analyze-only RUN` also emits the new views under `RUN/figures/publication/`
+for this predefined full study. Smoke, pilot and custom matrices retain their
+existing generic analysis; the publication-specific panel layout is not imposed
+on them.
+Use `publication_figures.py --output build/figure-check` to regenerate separately
+without changing the published figures or immutable inputs.
+
+Root README updates and the verbatim historical simulator reference in
+`docs/PYTHON_SIMULATOR.md` are permitted documentation changes in the preservation
+guard. LLVM sources, heuristic equations, original Python results and Experiments
+1–2 remain protected. Old provenance contains collector paths/host identifiers;
+these are not required by the portable dataset and are not introduced into it.
+
+Saved-data analysis works from a source archive without Git metadata. The native
+`differential_depth2` and `adapter_dump_oracle` tests intentionally require full
+Git history to verify the frozen Python source revision; run those from the
+documented full clone, not a ZIP/archive or shallow checkout.

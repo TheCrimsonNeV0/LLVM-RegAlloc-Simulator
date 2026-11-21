@@ -1,0 +1,20 @@
+{
+  "bundle": "publication/figures/ALL_FIGURES.pdf",
+  "pages": 13,
+  "exports": 40,
+  "formats": [
+    "PNG 300 dpi",
+    "PDF",
+    "SVG"
+  ],
+  "all_figures_rendered_with": "Poppler pdftoppm",
+  "visual_review": true,
+  "layout_fixes": [
+    "readable full-width typography",
+    "separate footer legends",
+    "compact decimal log ticks",
+    "unclipped value labels",
+    "deduplicated control/best roles"
+  ],
+  "benchmarks_rerun": false
+}

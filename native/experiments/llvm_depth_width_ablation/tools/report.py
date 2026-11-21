@@ -102,6 +102,12 @@ def report(path):
       '## Complete numerical tables and figures\n']
     body=(path/'REPORT.md').read_text().split('\n',1)[1]
     text.append(body.replace('](figures/',']('+relative+'/figures/'))
+    points=EXP/'publication/figures/points.json'
+    # Published interpretation belongs to this immutable session, never a new
+    # researcher's newly measured full run with potentially different findings.
+    if points.exists() and path.name=='full_1795272226374717872':
+        from publication_figures import tradeoff_text
+        text.insert(text.index('## Search, code quality and controls\n'),tradeoff_text(json.loads(points.read_text())))
     (EXP/'REPORT.md').write_text('\n'.join(text))
     print('REPORT',EXP/'REPORT.md')
 
