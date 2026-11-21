@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   3128	    632	     16	   3776	    ec0	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/nested_conflict_triggered_sum_k4/program
+    254	      0	      0	    254	     fe	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/nested_conflict_triggered_sum_k4/compile_4.o

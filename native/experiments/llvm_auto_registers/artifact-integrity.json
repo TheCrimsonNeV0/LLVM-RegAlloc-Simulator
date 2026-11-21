@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "checks": {
+    "source_inputs_match_packaged_hashes": true,
+    "llvm_sources_match_tested_hashes": true,
+    "patch_sha256_matches": true,
+    "historical_native_results_unchanged": true,
+    "all_python_and_prior_tracked_files_unchanged": true,
+    "primary_complete_sample_counts": true,
+    "primary_all_processes_successful": true,
+    "primary_code_deterministic": true,
+    "ablation_complete_sample_counts": true,
+    "ablation_all_processes_successful": true,
+    "ablation_code_deterministic": true
+  },
+  "counts": {
+    "primary": {
+      "configurations": 70,
+      "compile_samples": 350,
+      "recorded_runtime_samples": 840,
+      "warmups": 140
+    },
+    "ablation": {
+      "configurations": 168,
+      "compile_samples": 840,
+      "recorded_runtime_samples": 2016,
+      "warmups": 336
+    }
+  },
+  "implementation_revision": "f535a92149ac0d735c6b7ea70f1721ebac803040",
+  "report_sha256": "6b5e1809e03b49fc6eafab0aaf46d06557218795638e6ff8419c5f189bb16cc2"
+}

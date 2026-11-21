@@ -1,0 +1,1 @@
+CHESSRA_AUTO {"adapter_seconds":5.4759999999999997e-06,"blocks":9,"function":"kernel","permanent_scratch":0,"reason":"empty_or_unspillable","requested_k":8,"risk":"max","status":"llvm_fallback","trigger":"all_decisions"}

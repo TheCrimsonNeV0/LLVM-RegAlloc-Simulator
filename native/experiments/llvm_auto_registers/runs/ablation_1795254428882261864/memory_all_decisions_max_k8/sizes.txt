@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   2848	    632	     16	   3496	    da8	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/memory_all_decisions_max_k8/program
+     80	      0	      0	     80	     50	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/memory_all_decisions_max_k8/compile_4.o

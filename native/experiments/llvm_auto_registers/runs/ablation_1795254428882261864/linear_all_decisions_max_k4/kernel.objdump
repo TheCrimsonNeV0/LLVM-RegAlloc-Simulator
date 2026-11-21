@@ -1,0 +1,12 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/linear_all_decisions_max_k4/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdi, %rax
+       3:      	movq	(%rdx), %rcx
+       6:      	addq	%rsi, %rax
+       9:      	leaq	(%rax,%rcx,4), %rax
+       d:      	addq	$0x5, %rax
+      11:      	retq

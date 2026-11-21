@@ -1,0 +1,14 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254113619195267/chain_greedy_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	addq	(%rdx), %rsi
+       3:      	movq	0x8(%rdx), %rax
+       7:      	leaq	(%rsi,%rsi,2), %rcx
+       b:      	leaq	(%rax,%rax,4), %rax
+       f:      	addq	%rdi, %rax
+      12:      	addq	%rcx, %rax
+      15:      	addq	$0x7, %rax
+      19:      	retq

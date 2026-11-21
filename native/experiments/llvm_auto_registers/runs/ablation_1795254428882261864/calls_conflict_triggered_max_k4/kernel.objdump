@@ -1,0 +1,45 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/calls_conflict_triggered_max_k4/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%r15
+       2:      	pushq	%r14
+       4:      	pushq	%r12
+       6:      	pushq	%rbx
+       7:      	pushq	%rax
+       8:      	movq	%rsi, %r14
+       b:      	movq	%rdi, %rax
+       e:      	movq	%rax, (%rsp)
+      12:      	addq	(%rdx), %r14
+      15:      	movq	0x8(%rdx), %r12
+      19:      	movq	(%rsp), %rax
+      1d:      	testq	%rax, %rax
+      20:      	je	0x59 <kernel+0x59>
+      22:      	movq	%rdx, %r15
+      25:      	xorl	%ebx, %ebx
+      27:      	nopw	(%rax,%rax)
+      30:      	leaq	(%r14,%rbx), %rdi
+      34:      	callq	0x39 <kernel+0x39>
+		0000000000000035:  R_X86_64_PLT32	helper-0x4
+      39:      	addq	%r14, %rax
+      3c:      	xorq	%r12, %rax
+      3f:      	movl	%ebx, %ecx
+      41:      	andl	$0x1f, %ecx
+      44:      	addq	(%r15,%rcx,8), %r12
+      48:      	incq	%rbx
+      4b:      	movq	%rax, %r14
+      4e:      	movq	(%rsp), %rcx
+      52:      	cmpq	%rbx, %rcx
+      55:      	jne	0x30 <kernel+0x30>
+      57:      	jmp	0x5c <kernel+0x5c>
+      59:      	movq	%r14, %rax
+      5c:      	addq	%rax, %r12
+      5f:      	movq	%r12, %rax
+      62:      	addq	$0x8, %rsp
+      66:      	popq	%rbx
+      67:      	popq	%r12
+      69:      	popq	%r14
+      6b:      	popq	%r15
+      6d:      	retq

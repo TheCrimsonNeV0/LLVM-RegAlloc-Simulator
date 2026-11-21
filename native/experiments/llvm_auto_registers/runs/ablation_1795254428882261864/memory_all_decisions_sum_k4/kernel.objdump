@@ -1,0 +1,19 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/memory_all_decisions_sum_k4/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rsi, %rax
+       3:      	movq	%rax, -0x8(%rsp)
+       8:      	movq	%rdi, %rcx
+       b:      	movq	(%rdx), %rax
+       e:      	movq	%rax, (%rdx)
+      11:      	movq	0x8(%rdx), %rsi
+      15:      	movq	0x10(%rdx), %rax
+      19:      	leaq	(%rsi,%rax,4), %rax
+      1d:      	movq	-0x8(%rsp), %rsi
+      22:      	xorq	%rsi, %rcx
+      25:      	xorq	0x18(%rdx), %rcx
+      29:      	xorq	%rcx, %rax
+      2c:      	retq

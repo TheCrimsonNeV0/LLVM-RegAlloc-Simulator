@@ -1,0 +1,28 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/memory_conflict_triggered_max_k2/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rax
+       3:      	movq	%rax, -0x18(%rsp)
+       8:      	movq	%rsi, %rax
+       b:      	movq	%rax, -0x8(%rsp)
+      10:      	movq	%rdi, %rcx
+      13:      	movq	-0x18(%rsp), %rdx
+      18:      	movq	(%rdx), %rax
+      1b:      	movq	-0x18(%rsp), %rdx
+      20:      	movq	%rax, (%rdx)
+      23:      	movq	-0x18(%rsp), %rdx
+      28:      	movq	0x8(%rdx), %rax
+      2c:      	movq	-0x18(%rsp), %rdx
+      31:      	movq	0x10(%rdx), %rsi
+      35:      	movq	%rsi, -0x10(%rsp)
+      3a:      	movq	-0x10(%rsp), %rdx
+      3f:      	leaq	(%rax,%rdx,4), %rax
+      43:      	movq	-0x8(%rsp), %rdx
+      48:      	xorq	%rdx, %rcx
+      4b:      	movq	-0x18(%rsp), %rdx
+      50:      	xorq	0x18(%rdx), %rcx
+      54:      	xorq	%rcx, %rax
+      57:      	retq

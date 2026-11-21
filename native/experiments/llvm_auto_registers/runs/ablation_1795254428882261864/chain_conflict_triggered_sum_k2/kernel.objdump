@@ -1,0 +1,19 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/chain_conflict_triggered_sum_k2/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rcx
+       3:      	movq	%rsi, %rax
+       6:      	movq	%rdi, %rdx
+       9:      	movq	%rdx, -0x8(%rsp)
+       e:      	addq	(%rcx), %rax
+      11:      	movq	0x8(%rcx), %rcx
+      15:      	leaq	(%rax,%rax,2), %rax
+      19:      	leaq	(%rcx,%rcx,4), %rcx
+      1d:      	movq	-0x8(%rsp), %rdx
+      22:      	addq	%rdx, %rcx
+      25:      	addq	%rcx, %rax
+      28:      	addq	$0x7, %rax
+      2c:      	retq

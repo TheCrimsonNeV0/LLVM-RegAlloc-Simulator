@@ -1,0 +1,11 @@
+{
+  "adapter_seconds": 4.6800000000000001e-06,
+  "blocks": 9,
+  "function": "kernel",
+  "permanent_scratch": 0,
+  "reason": "empty_or_unspillable",
+  "requested_k": 4,
+  "risk": "max",
+  "status": "llvm_fallback",
+  "trigger": "conflict_triggered"
+}

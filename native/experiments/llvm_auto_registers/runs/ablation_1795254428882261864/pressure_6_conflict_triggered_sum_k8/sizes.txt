@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   3520	    632	     16	   4168	   1048	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/pressure_6_conflict_triggered_sum_k8/program
+    503	      0	      0	    503	    1f7	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/pressure_6_conflict_triggered_sum_k8/compile_4.o

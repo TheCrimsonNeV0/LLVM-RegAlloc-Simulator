@@ -1,0 +1,134 @@
+	.file	"call_live_8.c"
+	.text
+	.globl	kernel                          # -- Begin function kernel
+	.p2align	4
+	.type	kernel,@function
+kernel:                                 # @kernel
+	.cfi_startproc
+# %bb.0:                                # %entry
+	pushq	%r14
+	.cfi_def_cfa_offset 16
+	pushq	%rbx
+	.cfi_def_cfa_offset 24
+	subq	$104, %rsp
+	.cfi_def_cfa_offset 128
+	.cfi_offset %rbx, -24
+	.cfi_offset %r14, -16
+	movq	%rdx, %rcx
+	movq	%rsi, %rax
+	leaq	(%rsi,%rsi,2), %rdx
+	movq	%rdx, 40(%rsp)                  # 8-byte Spill
+	movq	40(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rsi,%rdx,4), %rsi
+	movq	%rsi, 56(%rsp)                  # 8-byte Spill
+	movq	40(%rsp), %rdx                  # 8-byte Reload
+	addq	(%rcx), %rdx
+	movq	%rdx, 40(%rsp)                  # 8-byte Spill
+	movq	%rdi, %rdx
+	movq	%rdx, 48(%rsp)                  # 8-byte Spill
+	leaq	(%rax,%rax,4), %rdx
+	movq	%rdx, 64(%rsp)                  # 8-byte Spill
+	movq	8(%rcx), %rdx
+	movq	%rdx, 32(%rsp)                  # 8-byte Spill
+	movq	64(%rsp), %rdx                  # 8-byte Reload
+	movq	32(%rsp), %rsi                  # 8-byte Reload
+	addq	%rdx, %rsi
+	movq	%rsi, 32(%rsp)                  # 8-byte Spill
+	leaq	(,%rax,8), %r14
+	addq	16(%rcx), %r14
+	subq	%rax, %r14
+	leaq	(%rax,%rax,8), %rdx
+	movq	%rdx, 24(%rsp)                  # 8-byte Spill
+	movq	24(%rsp), %rdx                  # 8-byte Reload
+	addq	24(%rcx), %rdx
+	movq	%rdx, 24(%rsp)                  # 8-byte Spill
+	movq	64(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rax,%rdx,2), %rsi
+	movq	%rsi, 16(%rsp)                  # 8-byte Spill
+	movq	16(%rsp), %rdx                  # 8-byte Reload
+	addq	32(%rcx), %rdx
+	movq	%rdx, 16(%rsp)                  # 8-byte Spill
+	movq	56(%rsp), %rdx                  # 8-byte Reload
+	addq	40(%rcx), %rdx
+	movq	%rdx, 56(%rsp)                  # 8-byte Spill
+	movq	64(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rdx,2), %rsi
+	movq	%rsi, 8(%rsp)                   # 8-byte Spill
+	movq	8(%rsp), %rdx                   # 8-byte Reload
+	addq	48(%rcx), %rdx
+	movq	%rdx, 8(%rsp)                   # 8-byte Spill
+	movq	%rax, %rbx
+	shlq	$4, %rbx
+	addq	%rax, %rbx
+	addq	56(%rcx), %rbx
+	movq	48(%rsp), %rcx                  # 8-byte Reload
+	addq	%rax, %rcx
+	movq	%rcx, 48(%rsp)                  # 8-byte Spill
+	movq	48(%rsp), %rax                  # 8-byte Reload
+	movq	%rax, %rdi
+	callq	helper@PLT
+	movq	%rax, %rcx
+	movq	%rcx, (%rsp)                    # 8-byte Spill
+	movq	40(%rsp), %rcx                  # 8-byte Reload
+	leaq	(%rcx,%rcx,4), %rax
+	movq	32(%rsp), %rdx                  # 8-byte Reload
+	leaq	(,%rdx,8), %rcx
+	movq	32(%rsp), %rdx                  # 8-byte Reload
+	subq	%rdx, %rcx
+	xorq	%rax, %rcx
+	leaq	(%r14,%r14,8), %rax
+	movq	%rax, 96(%rsp)                  # 8-byte Spill
+	movq	24(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rdx,4), %rax
+	movq	24(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rax,2), %rax
+	movq	96(%rsp), %rdx                  # 8-byte Reload
+	xorq	%rdx, %rax
+	xorq	%rcx, %rax
+	movq	16(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rdx,2), %rcx
+	movq	16(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rcx,4), %rsi
+	movq	%rsi, 88(%rsp)                  # 8-byte Spill
+	movq	56(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rdx,%rdx,4), %rcx
+	leaq	(%rcx,%rcx,2), %rcx
+	movq	88(%rsp), %rdx                  # 8-byte Reload
+	xorq	%rdx, %rcx
+	xorq	%rax, %rcx
+	movq	8(%rsp), %rdx                   # 8-byte Reload
+	movq	%rdx, %rax
+	shlq	$4, %rax
+	movq	8(%rsp), %rdx                   # 8-byte Reload
+	addq	%rdx, %rax
+	leaq	(%rbx,%rbx,8), %rdx
+	movq	%rdx, 80(%rsp)                  # 8-byte Spill
+	movq	80(%rsp), %rdx                  # 8-byte Reload
+	leaq	(%rbx,%rdx,2), %rsi
+	movq	%rsi, 72(%rsp)                  # 8-byte Spill
+	movq	(%rsp), %rdx                    # 8-byte Reload
+	xorq	%rax, %rdx
+	movq	%rdx, (%rsp)                    # 8-byte Spill
+	movq	72(%rsp), %rax                  # 8-byte Reload
+	movq	(%rsp), %rdx                    # 8-byte Reload
+	xorq	%rax, %rdx
+	movq	%rdx, (%rsp)                    # 8-byte Spill
+	movq	(%rsp), %rax                    # 8-byte Reload
+	xorq	%rcx, %rax
+	movq	%rax, (%rsp)                    # 8-byte Spill
+	movq	(%rsp), %rcx                    # 8-byte Reload
+	movq	%rcx, %rax
+	addq	$104, %rsp
+	.cfi_def_cfa_offset 24
+	popq	%rbx
+	.cfi_def_cfa_offset 16
+	popq	%r14
+	.cfi_def_cfa_offset 8
+	retq
+.Lfunc_end0:
+	.size	kernel, .Lfunc_end0-kernel
+	.cfi_endproc
+                                        # -- End function
+	.ident	"clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 516862d9f9610f2ea648452bdf049eb41c75ff68)"
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

@@ -1,0 +1,16 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/repeated_all_decisions_sum_k2/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rcx
+       3:      	movq	%rsi, %rax
+       6:      	movq	%rdi, %rdx
+       9:      	movq	%rdx, -0x8(%rsp)
+       e:      	addq	(%rcx), %rax
+      11:      	leaq	(%rax,%rax,8), %rax
+      15:      	movq	-0x8(%rsp), %rcx
+      1a:      	addq	%rcx, %rax
+      1d:      	addq	$0x7, %rax
+      21:      	retq

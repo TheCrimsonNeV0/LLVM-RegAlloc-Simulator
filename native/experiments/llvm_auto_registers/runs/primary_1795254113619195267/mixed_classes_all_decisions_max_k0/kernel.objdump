@@ -1,0 +1,83 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254113619195267/mixed_classes_all_decisions_max_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rax
+       3:      	movq	%rsi, %rcx
+       6:      	movq	(%rdx), %rdx
+       9:      	andl	$0x3ff, %edx            # imm = 0x3FF
+       f:      	vcvtsi2sd	%edx, %xmm15, %xmm0
+      13:      	testq	%rdi, %rdi
+      16:      	je	0x109 <kernel+0x109>
+      1c:      	cmpq	$0x1, %rdi
+      20:      	jne	0x29 <kernel+0x29>
+      22:      	xorl	%edx, %edx
+      24:      	jmp	0xc7 <kernel+0xc7>
+      29:      	movq	%rdi, %rsi
+      2c:      	andq	$-0x2, %rsi
+      30:      	xorl	%edx, %edx
+      32:      	vmovsd	(%rip), %xmm1           # 0x3a <kernel+0x3a>
+		0000000000000036:  R_X86_64_PC32	.LCPI0_0-0x4
+      3a:      	vmovsd	(%rip), %xmm2           # 0x42 <kernel+0x42>
+		000000000000003e:  R_X86_64_PC32	.LCPI0_1-0x4
+      42:      	nopw	%cs:(%rax,%rax)
+      50:      	vmulsd	%xmm1, %xmm0, %xmm0
+      54:      	movl	%edx, %r8d
+      57:      	andl	$0x1e, %r8d
+      5b:      	movq	(%rax,%r8,8), %r9
+      5f:      	andl	$0x3ff, %r9d            # imm = 0x3FF
+      66:      	vcvtsi2sd	%r9d, %xmm15, %xmm3
+      6b:      	vmulsd	%xmm2, %xmm3, %xmm3
+      6f:      	vaddsd	%xmm3, %xmm0, %xmm0
+      73:      	leaq	(%rcx,%rcx), %r9
+      77:      	shrq	$0x9, %rcx
+      7b:      	xorq	%r9, %rcx
+      7e:      	leal	0x3(%rdx), %r9d
+      82:      	andl	$0x1f, %r9d
+      86:      	xorq	(%rax,%r9,8), %rcx
+      8a:      	movq	0x8(%rax,%r8,8), %r8
+      8f:      	andl	$0x3ff, %r8d            # imm = 0x3FF
+      96:      	vcvtsi2sd	%r8d, %xmm15, %xmm3
+      9b:      	vmulsd	%xmm1, %xmm0, %xmm0
+      9f:      	vmulsd	%xmm2, %xmm3, %xmm3
+      a3:      	vaddsd	%xmm3, %xmm0, %xmm0
+      a7:      	leaq	(%rcx,%rcx), %r8
+      ab:      	shrq	$0x9, %rcx
+      af:      	xorq	%r8, %rcx
+      b2:      	leal	0x4(%rdx), %r8d
+      b6:      	andl	$0x1e, %r8d
+      ba:      	xorq	(%rax,%r8,8), %rcx
+      be:      	addq	$0x2, %rdx
+      c2:      	cmpq	%rdx, %rsi
+      c5:      	jne	0x50 <kernel+0x50>
+      c7:      	testb	$0x1, %dil
+      cb:      	je	0x109 <kernel+0x109>
+      cd:      	vmulsd	(%rip), %xmm0, %xmm0    # 0xd5 <kernel+0xd5>
+		00000000000000d1:  R_X86_64_PC32	.LCPI0_0-0x4
+      d5:      	movl	%edx, %esi
+      d7:      	andl	$0x1f, %esi
+      da:      	movq	(%rax,%rsi,8), %rsi
+      de:      	andl	$0x3ff, %esi            # imm = 0x3FF
+      e4:      	vcvtsi2sd	%esi, %xmm15, %xmm1
+      e8:      	vmulsd	(%rip), %xmm1, %xmm1    # 0xf0 <kernel+0xf0>
+		00000000000000ec:  R_X86_64_PC32	.LCPI0_1-0x4
+      f0:      	vaddsd	%xmm1, %xmm0, %xmm0
+      f4:      	leaq	(%rcx,%rcx), %rsi
+      f8:      	shrq	$0x9, %rcx
+      fc:      	xorq	%rsi, %rcx
+      ff:      	addl	$0x3, %edx
+     102:      	andl	$0x1f, %edx
+     105:      	xorq	(%rax,%rdx,8), %rcx
+     109:      	vcvttsd2si	%xmm0, %rax
+     10e:      	movq	%rax, %rdx
+     111:      	vsubsd	(%rip), %xmm0, %xmm0    # 0x119 <kernel+0x119>
+		0000000000000115:  R_X86_64_PC32	.LCPI0_2-0x4
+     119:      	vcvttsd2si	%xmm0, %rsi
+     11e:      	sarq	$0x3f, %rdx
+     122:      	andq	%rdx, %rsi
+     125:      	orq	%rax, %rsi
+     128:      	xorq	%rcx, %rsi
+     12b:      	movq	%rsi, %rax
+     12e:      	retq

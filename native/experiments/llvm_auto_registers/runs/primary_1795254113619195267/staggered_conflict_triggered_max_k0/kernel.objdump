@@ -1,0 +1,65 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254113619195267/staggered_conflict_triggered_max_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rsi, %rcx
+       3:      	testq	%rdi, %rdi
+       6:      	je	0xc7 <kernel+0xc7>
+       c:      	movq	%rdx, %rax
+       f:      	movq	%rdi, %r8
+      12:      	cmpq	$0x1, %rdi
+      16:      	jne	0x1c <kernel+0x1c>
+      18:      	xorl	%edx, %edx
+      1a:      	jmp	0x92 <kernel+0x92>
+      1c:      	movq	%r8, %rsi
+      1f:      	andq	$-0x2, %rsi
+      23:      	xorl	%edi, %edi
+      25:      	xorl	%edx, %edx
+      27:      	nopw	(%rax,%rax)
+      30:      	leal	0x1(%rdi), %r9d
+      34:      	leal	0x3(%rdi), %r10d
+      38:      	andl	$0x1e, %edi
+      3b:      	movq	(%rax,%rdi,8), %rdi
+      3f:      	andl	$0x1f, %r9d
+      43:      	addq	$0x2, %rdx
+      47:      	movl	%edx, %r11d
+      4a:      	leaq	(%rdi,%rdi,2), %rdi
+      4e:      	addq	%rcx, %rdi
+      51:      	xorq	(%rax,%r9,8), %rdi
+      55:      	andl	$0x1e, %r11d
+      59:      	movq	%rdi, %rcx
+      5c:      	shrq	$0xb, %rcx
+      60:      	addq	(%rax,%r11,8), %rcx
+      64:      	leaq	(%rcx,%rdi,8), %rcx
+      68:      	movq	(%rax,%r9,8), %rdi
+      6c:      	andl	$0x1f, %r10d
+      70:      	leaq	(%rdi,%rdi,2), %rdi
+      74:      	addq	%rcx, %rdi
+      77:      	xorq	(%rax,%r11,8), %rdi
+      7b:      	movq	%rdi, %rcx
+      7e:      	shrq	$0xb, %rcx
+      82:      	addq	(%rax,%r10,8), %rcx
+      86:      	leaq	(%rcx,%rdi,8), %rcx
+      8a:      	movq	%rdx, %rdi
+      8d:      	cmpq	%rdx, %rsi
+      90:      	jne	0x30 <kernel+0x30>
+      92:      	testb	$0x1, %r8b
+      96:      	je	0xc7 <kernel+0xc7>
+      98:      	movl	%edx, %esi
+      9a:      	andl	$0x1f, %esi
+      9d:      	movq	(%rax,%rsi,8), %rsi
+      a1:      	leal	0x1(%rdx), %edi
+      a4:      	andl	$0x1f, %edi
+      a7:      	addl	$0x2, %edx
+      aa:      	andl	$0x1f, %edx
+      ad:      	leaq	(%rsi,%rsi,2), %rsi
+      b1:      	addq	%rcx, %rsi
+      b4:      	xorq	(%rax,%rdi,8), %rsi
+      b8:      	movq	%rsi, %rcx
+      bb:      	shrq	$0xb, %rcx
+      bf:      	addq	(%rax,%rdx,8), %rcx
+      c3:      	leaq	(%rcx,%rsi,8), %rcx
+      c7:      	movq	%rcx, %rax
+      ca:      	retq

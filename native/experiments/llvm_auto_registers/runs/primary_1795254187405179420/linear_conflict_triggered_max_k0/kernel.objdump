@@ -1,0 +1,13 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254187405179420/linear_conflict_triggered_max_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rax
+       3:      	movq	%rdi, %rdx
+       6:      	movq	(%rax), %rax
+       9:      	addq	%rsi, %rdx
+       c:      	leaq	(%rdx,%rax,4), %rax
+      10:      	addq	$0x5, %rax
+      14:      	retq

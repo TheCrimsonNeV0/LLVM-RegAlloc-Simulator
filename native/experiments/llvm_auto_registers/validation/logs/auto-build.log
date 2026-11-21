@@ -1,0 +1,8 @@
+[1/8] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessRA.cpp.o
+[2/8] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o
+[3/8] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessAuto.cpp.o
+[4/8] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessPolicy.cpp.o
+[5/8] Linking CXX static library lib/libLLVMCodeGen.a
+[6/8] Linking CXX executable bin/clang-21
+[7/8] Creating executable symlink bin/clang
+[8/8] Linking CXX executable bin/llc

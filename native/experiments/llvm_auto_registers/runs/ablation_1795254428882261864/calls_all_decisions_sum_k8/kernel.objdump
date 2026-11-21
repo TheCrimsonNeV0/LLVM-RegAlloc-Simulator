@@ -1,0 +1,41 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/calls_all_decisions_sum_k8/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%r15
+       2:      	pushq	%r14
+       4:      	pushq	%r13
+       6:      	pushq	%r12
+       8:      	pushq	%rbx
+       9:      	movq	%rsi, %r12
+       c:      	addq	(%rdx), %r12
+       f:      	movq	0x8(%rdx), %r14
+      13:      	testq	%rdi, %rdi
+      16:      	je	0x46 <kernel+0x46>
+      18:      	movq	%rdx, %r13
+      1b:      	movq	%rdi, %r15
+      1e:      	xorl	%ebx, %ebx
+      20:      	leaq	(%r12,%rbx), %rdi
+      24:      	callq	0x29 <kernel+0x29>
+		0000000000000025:  R_X86_64_PLT32	helper-0x4
+      29:      	addq	%r12, %rax
+      2c:      	xorq	%r14, %rax
+      2f:      	movl	%ebx, %ecx
+      31:      	andl	$0x1f, %ecx
+      34:      	addq	(%r13,%rcx,8), %r14
+      39:      	incq	%rbx
+      3c:      	movq	%rax, %r12
+      3f:      	cmpq	%rbx, %r15
+      42:      	jne	0x20 <kernel+0x20>
+      44:      	jmp	0x49 <kernel+0x49>
+      46:      	movq	%r12, %rax
+      49:      	addq	%rax, %r14
+      4c:      	movq	%r14, %rax
+      4f:      	popq	%rbx
+      50:      	popq	%r12
+      52:      	popq	%r13
+      54:      	popq	%r14
+      56:      	popq	%r15
+      58:      	retq

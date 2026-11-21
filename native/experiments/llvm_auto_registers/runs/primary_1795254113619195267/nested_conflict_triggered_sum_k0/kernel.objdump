@@ -1,0 +1,68 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254113619195267/nested_conflict_triggered_sum_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %r9
+       3:      	movq	%rsi, %rcx
+       6:      	movq	(%rdx), %r10
+       9:      	addq	%rsi, %r10
+       c:      	movq	0x8(%rdx), %rdx
+      10:      	movq	0x10(%r9), %r11
+      14:      	testq	%rdi, %rdi
+      17:      	je	0xbc <kernel+0xbc>
+      1d:      	pushq	%r15
+      1f:      	pushq	%r14
+      21:      	pushq	%rbx
+      22:      	movq	%rdi, %rax
+      25:      	leaq	0x1(%r11), %rbx
+      29:      	leaq	0x2(%r11), %r8
+      2d:      	leaq	0x3(%r11), %rdi
+      31:      	xorl	%esi, %esi
+      33:      	nopw	%cs:(%rax,%rax)
+      40:      	movl	%esi, %r14d
+      43:      	andl	$0x1f, %r14d
+      47:      	movq	(%r9,%r14,8), %r14
+      4b:      	addq	%r10, %r14
+      4e:      	leaq	(%r14,%r14,2), %r15
+      52:      	addq	%rcx, %r15
+      55:      	movq	%r11, %rcx
+      58:      	xorq	%rdx, %rcx
+      5b:      	xorq	%r15, %rcx
+      5e:      	movq	%rcx, %r15
+      61:      	shrq	$0x7, %r15
+      65:      	addq	%r14, %r15
+      68:      	leaq	(%r15,%r15,2), %r14
+      6c:      	addq	%rcx, %r14
+      6f:      	movq	%rbx, %rcx
+      72:      	xorq	%rdx, %rcx
+      75:      	xorq	%r14, %rcx
+      78:      	movq	%rcx, %r14
+      7b:      	shrq	$0x7, %r14
+      7f:      	addq	%r15, %r14
+      82:      	leaq	(%r14,%r14,2), %r15
+      86:      	addq	%rcx, %r15
+      89:      	movq	%r8, %rcx
+      8c:      	xorq	%rdx, %rcx
+      8f:      	xorq	%r15, %rcx
+      92:      	movq	%rcx, %r15
+      95:      	shrq	$0x7, %r15
+      99:      	addq	%r14, %r15
+      9c:      	leaq	(%r15,%r15,2), %r14
+      a0:      	addq	%rcx, %r14
+      a3:      	movq	%rdi, %rcx
+      a6:      	xorq	%rdx, %rcx
+      a9:      	xorq	%r14, %rcx
+      ac:      	addq	%rsi, %rdx
+      af:      	incq	%rsi
+      b2:      	cmpq	%rsi, %rax
+      b5:      	jne	0x40 <kernel+0x40>
+      b7:      	popq	%rbx
+      b8:      	popq	%r14
+      ba:      	popq	%r15
+      bc:      	addq	%rcx, %rdx
+      bf:      	addq	%r10, %r11
+      c2:      	addq	%rdx, %r11
+      c5:      	movq	%r11, %rax
+      c8:      	retq

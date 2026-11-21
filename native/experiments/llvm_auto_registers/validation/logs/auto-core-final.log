@@ -1,0 +1,15 @@
+Test project /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/native
+    Start 1: frozen_reference
+1/5 Test #1: frozen_reference .................   Passed    0.12 sec
+    Start 2: differential_depth2
+2/5 Test #2: differential_depth2 ..............   Passed    8.40 sec
+    Start 3: numeric_fidelity
+3/5 Test #3: numeric_fidelity .................   Passed    0.19 sec
+    Start 4: adapter_dump_oracle
+4/5 Test #4: adapter_dump_oracle ..............   Passed    0.11 sec
+    Start 5: target_candidates
+5/5 Test #5: target_candidates ................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   8.82 sec

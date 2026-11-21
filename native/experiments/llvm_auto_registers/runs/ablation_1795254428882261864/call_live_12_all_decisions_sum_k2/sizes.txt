@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   4032	    632	     16	   4680	   1248	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/call_live_12_all_decisions_sum_k2/program
+    841	      0	      0	    841	    349	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/call_live_12_all_decisions_sum_k2/compile_4.o

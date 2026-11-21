@@ -1,0 +1,120 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/call_live_8_all_decisions_sum_k2/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%r14
+       2:      	pushq	%rbx
+       3:      	subq	$0x68, %rsp
+       7:      	movq	%rdx, %rcx
+       a:      	movq	%rsi, %rax
+       d:      	leaq	(%rsi,%rsi,2), %rdx
+      11:      	movq	%rdx, 0x38(%rsp)
+      16:      	movq	0x38(%rsp), %rdx
+      1b:      	leaq	(%rsi,%rdx,4), %rsi
+      1f:      	movq	%rsi, 0x48(%rsp)
+      24:      	movq	0x38(%rsp), %rdx
+      29:      	addq	(%rcx), %rdx
+      2c:      	movq	%rdx, 0x38(%rsp)
+      31:      	movq	%rdi, %rdx
+      34:      	movq	%rdx, 0x40(%rsp)
+      39:      	leaq	(%rax,%rax,4), %rdx
+      3d:      	movq	%rdx, 0x50(%rsp)
+      42:      	movq	0x8(%rcx), %rdx
+      46:      	movq	%rdx, 0x30(%rsp)
+      4b:      	movq	0x50(%rsp), %rdx
+      50:      	movq	0x30(%rsp), %rsi
+      55:      	addq	%rdx, %rsi
+      58:      	movq	%rsi, 0x30(%rsp)
+      5d:      	leaq	(,%rax,8), %r14
+      65:      	addq	0x10(%rcx), %r14
+      69:      	subq	%rax, %r14
+      6c:      	leaq	(%rax,%rax,8), %rdx
+      70:      	movq	%rdx, 0x28(%rsp)
+      75:      	movq	0x28(%rsp), %rdx
+      7a:      	addq	0x18(%rcx), %rdx
+      7e:      	movq	%rdx, 0x28(%rsp)
+      83:      	movq	0x50(%rsp), %rdx
+      88:      	leaq	(%rax,%rdx,2), %rsi
+      8c:      	movq	%rsi, 0x20(%rsp)
+      91:      	movq	0x20(%rsp), %rdx
+      96:      	addq	0x20(%rcx), %rdx
+      9a:      	movq	%rdx, 0x20(%rsp)
+      9f:      	movq	0x48(%rsp), %rdx
+      a4:      	addq	0x28(%rcx), %rdx
+      a8:      	movq	%rdx, 0x48(%rsp)
+      ad:      	movq	0x50(%rsp), %rdx
+      b2:      	leaq	(%rdx,%rdx,2), %rsi
+      b6:      	movq	%rsi, 0x18(%rsp)
+      bb:      	movq	0x18(%rsp), %rdx
+      c0:      	addq	0x30(%rcx), %rdx
+      c4:      	movq	%rdx, 0x18(%rsp)
+      c9:      	movq	%rax, %rbx
+      cc:      	shlq	$0x4, %rbx
+      d0:      	addq	%rax, %rbx
+      d3:      	addq	0x38(%rcx), %rbx
+      d7:      	movq	0x40(%rsp), %rcx
+      dc:      	addq	%rax, %rcx
+      df:      	movq	%rcx, 0x40(%rsp)
+      e4:      	movq	0x40(%rsp), %rax
+      e9:      	movq	%rax, %rdi
+      ec:      	callq	0xf1 <kernel+0xf1>
+		00000000000000ed:  R_X86_64_PLT32	helper-0x4
+      f1:      	movq	%rax, %rcx
+      f4:      	movq	%rcx, 0x8(%rsp)
+      f9:      	movq	0x38(%rsp), %rax
+      fe:      	leaq	(%rax,%rax,4), %rcx
+     102:      	movq	0x30(%rsp), %rdx
+     107:      	leaq	(,%rdx,8), %rax
+     10f:      	movq	0x30(%rsp), %rdx
+     114:      	subq	%rdx, %rax
+     117:      	xorq	%rcx, %rax
+     11a:      	leaq	(%r14,%r14,8), %rcx
+     11e:      	movq	%rcx, 0x60(%rsp)
+     123:      	movq	0x28(%rsp), %rdx
+     128:      	leaq	(%rdx,%rdx,4), %rcx
+     12c:      	movq	0x28(%rsp), %rdx
+     131:      	leaq	(%rdx,%rcx,2), %rcx
+     135:      	movq	0x60(%rsp), %rdx
+     13a:      	xorq	%rdx, %rcx
+     13d:      	xorq	%rax, %rcx
+     140:      	movq	0x20(%rsp), %rdx
+     145:      	leaq	(%rdx,%rdx,2), %rax
+     149:      	movq	0x20(%rsp), %rdx
+     14e:      	leaq	(%rdx,%rax,4), %rsi
+     152:      	movq	%rsi, 0x58(%rsp)
+     157:      	movq	0x48(%rsp), %rdx
+     15c:      	leaq	(%rdx,%rdx,4), %rax
+     160:      	leaq	(%rax,%rax,2), %rdx
+     164:      	movq	%rdx, 0x10(%rsp)
+     169:      	movq	0x58(%rsp), %rax
+     16e:      	movq	0x10(%rsp), %rdx
+     173:      	xorq	%rax, %rdx
+     176:      	movq	%rdx, 0x10(%rsp)
+     17b:      	movq	0x10(%rsp), %rax
+     180:      	xorq	%rcx, %rax
+     183:      	movq	%rax, 0x10(%rsp)
+     188:      	movq	0x18(%rsp), %rax
+     18d:      	movq	%rax, %rcx
+     190:      	shlq	$0x4, %rcx
+     194:      	movq	0x18(%rsp), %rax
+     199:      	addq	%rax, %rcx
+     19c:      	leaq	(%rbx,%rbx,8), %rax
+     1a0:      	leaq	(%rbx,%rax,2), %rax
+     1a4:      	movq	0x8(%rsp), %rdx
+     1a9:      	xorq	%rcx, %rdx
+     1ac:      	movq	%rdx, 0x8(%rsp)
+     1b1:      	movq	0x8(%rsp), %rcx
+     1b6:      	xorq	%rax, %rcx
+     1b9:      	movq	%rcx, 0x8(%rsp)
+     1be:      	movq	0x10(%rsp), %rax
+     1c3:      	movq	0x8(%rsp), %rcx
+     1c8:      	xorq	%rax, %rcx
+     1cb:      	movq	%rcx, 0x8(%rsp)
+     1d0:      	movq	0x8(%rsp), %rcx
+     1d5:      	movq	%rcx, %rax
+     1d8:      	addq	$0x68, %rsp
+     1dc:      	popq	%rbx
+     1dd:      	popq	%r14
+     1df:      	retq

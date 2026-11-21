@@ -1,0 +1,18 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/memory_conflict_triggered_sum_k4/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %r8
+       3:      	movq	%rsi, %rdx
+       6:      	movq	%rdi, %rcx
+       9:      	movq	(%r8), %rsi
+       c:      	movq	%rsi, (%r8)
+       f:      	movq	0x8(%r8), %rsi
+      13:      	movq	0x10(%r8), %rax
+      17:      	leaq	(%rsi,%rax,4), %rax
+      1b:      	xorq	%rdx, %rcx
+      1e:      	xorq	0x18(%r8), %rcx
+      22:      	xorq	%rcx, %rax
+      25:      	retq

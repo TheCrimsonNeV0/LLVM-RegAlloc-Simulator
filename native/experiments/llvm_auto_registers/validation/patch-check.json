@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "checking file llvm/lib/CodeGen/CMakeLists.txt\nchecking file llvm/lib/CodeGen/RegAllocGreedy.cpp\nchecking file llvm/lib/CodeGen/ChessRA.h\nchecking file llvm/lib/CodeGen/ChessRA.cpp\nchecking file llvm/lib/CodeGen/ChessPolicy.h\nchecking file llvm/lib/CodeGen/ChessPolicy.cpp\nchecking file llvm/lib/CodeGen/ChessAuto.h\nchecking file llvm/lib/CodeGen/ChessAuto.cpp\n",
+  "stderr": ""
+}

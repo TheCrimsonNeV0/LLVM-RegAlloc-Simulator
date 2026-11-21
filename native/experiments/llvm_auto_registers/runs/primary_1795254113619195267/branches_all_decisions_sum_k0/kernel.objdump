@@ -1,0 +1,86 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254113619195267/branches_all_decisions_sum_k0/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rdx, %rcx
+       3:      	movq	(%rdx), %rdx
+       6:      	movq	0x8(%rcx), %rax
+       a:      	testq	%rdi, %rdi
+       d:      	je	0x30 <kernel+0x30>
+       f:      	movq	%rsi, %r9
+      12:      	movq	%rdi, %r11
+      15:      	addq	%rsi, %rdx
+      18:      	cmpq	$0x1, %rdi
+      1c:      	jne	0x36 <kernel+0x36>
+      1e:      	xorl	%esi, %esi
+      20:      	xorl	%edi, %edi
+      22:      	testb	$0x1, %r11b
+      26:      	jne	0xcd <kernel+0xcd>
+      2c:      	movq	%rdi, %rax
+      2f:      	retq
+      30:      	xorl	%edi, %edi
+      32:      	movq	%rdi, %rax
+      35:      	retq
+      36:      	pushq	%rbx
+      37:      	movq	%r11, %r8
+      3a:      	andq	$-0x2, %r8
+      3e:      	xorl	%esi, %esi
+      40:      	xorl	%edi, %edi
+      42:      	movq	%rax, %r10
+      45:      	jmp	0x7a <kernel+0x7a>
+      47:      	nopw	(%rax,%rax)
+      50:      	leaq	(%rdx,%rdx,2), %rdi
+      54:      	addq	%rax, %rdi
+      57:      	xorq	%rbx, %rdi
+      5a:      	movl	%esi, %ebx
+      5c:      	andl	$0x1e, %ebx
+      5f:      	addq	0x8(%rcx,%rbx,8), %rdx
+      64:      	xorq	%rdi, %rax
+      67:      	shrq	$0x3, %rax
+      6b:      	xorq	%r10, %rax
+      6e:      	addq	$0x2, %rsi
+      72:      	movq	%rax, %r10
+      75:      	cmpq	%rsi, %r8
+      78:      	je	0xc2 <kernel+0xc2>
+      7a:      	testb	$0x1, %r9b
+      7e:      	jne	0x90 <kernel+0x90>
+      80:      	leaq	(%r10,%r10,4), %rax
+      84:      	addq	%rdx, %rdi
+      87:      	addq	%rax, %rdi
+      8a:      	jmp	0x9a <kernel+0x9a>
+      8c:      	nopl	(%rax)
+      90:      	leaq	(%rdx,%rdx,2), %rax
+      94:      	addq	%rax, %rdi
+      97:      	xorq	%r10, %rdi
+      9a:      	movq	%rdi, %rax
+      9d:      	movl	%esi, %edi
+      9f:      	andl	$0x1e, %edi
+      a2:      	addq	(%rcx,%rdi,8), %rdx
+      a6:      	movq	%rax, %rbx
+      a9:      	shrq	$0x3, %rbx
+      ad:      	xorq	%r10, %rbx
+      b0:      	testb	$0x1, %r9b
+      b4:      	je	0x50 <kernel+0x50>
+      b6:      	leaq	(%rbx,%rbx,4), %rdi
+      ba:      	addq	%rax, %rdi
+      bd:      	addq	%rdx, %rdi
+      c0:      	jmp	0x5a <kernel+0x5a>
+      c2:      	popq	%rbx
+      c3:      	testb	$0x1, %r11b
+      c7:      	je	0x2c <kernel+0x2c>
+      cd:      	xorl	%esi, %r9d
+      d0:      	testb	$0x1, %r9b
+      d4:      	jne	0xe2 <kernel+0xe2>
+      d6:      	leaq	(%rax,%rax,4), %rax
+      da:      	addq	%rdx, %rax
+      dd:      	addq	%rax, %rdi
+      e0:      	jmp	0xec <kernel+0xec>
+      e2:      	leaq	(%rdx,%rdx,2), %rdx
+      e6:      	addq	%rdx, %rdi
+      e9:      	xorq	%rax, %rdi
+      ec:      	andl	$0x1f, %esi
+      ef:      	movq	(%rcx,%rsi,8), %rax
+      f3:      	movq	%rdi, %rax
+      f6:      	retq

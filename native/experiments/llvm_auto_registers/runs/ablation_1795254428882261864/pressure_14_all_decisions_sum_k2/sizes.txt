@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   6040	    632	     16	   6688	   1a20	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/pressure_14_all_decisions_sum_k2/program
+   2598	      0	      0	   2598	    a26	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/auto-experiments/1795254428882261864/pressure_14_all_decisions_sum_k2/compile_4.o
