@@ -1,0 +1,45 @@
+{
+  "arguments": {
+    "cpu": 0,
+    "compile_samples": 5,
+    "runtime_samples": 12,
+    "warmups": 2,
+    "process_limit": 180
+  },
+  "flags": [
+    "-O2",
+    "-target",
+    "x86_64-unknown-linux-gnu",
+    "-march=x86-64-v3",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-ffp-contract=off",
+    "-resource-dir",
+    "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21"
+  ],
+  "git_revision": "91cb6cade2d4c17106167148bb79a3bd62851d6f",
+  "llvm_source_revision": "3623fe661ae35c6c80ac221f14d85be76aa870f1",
+  "toolchain_sha256": {
+    "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+    "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce"
+  },
+  "stock_clang_sha256": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+  "validation": "validation/1795257298945285930",
+  "seed": 211611,
+  "source_hashes": {
+    "linear": "64432f8996857ee3c326986088d0adb864cc78b8ea097f3ef3d337de4b94849c",
+    "chain": "bdc0a7c86c01185782c1eed56d58ed66c13739e3ecaee0580d34e5a2be200055",
+    "repeated": "0d85c8baeaf46117d3001d1b3677172c9f26a998c6503eb60c4690e5a661d3e6",
+    "memory": "c7ae164e22209e31502f565d07da023622b83b49290acdb18a4da8e49a8b2341",
+    "pressure_6": "8b5783cfe9f6f5883885ff0c74351009dc5e0b04e8e575a366dfcca3d2e74bcb",
+    "pressure_14": "fa8cd3b88a73bcbf3f96e4f09ed2b2e5c8f797a70a35568e6e14c9284da40a44",
+    "pressure_28": "d704a65d87c9f87c5cf15abc12551502b55b33c061a324aad83c9be935579688",
+    "staggered": "8661884ad1e256f21cd9570c20df97c31e93f9105fdfd127f4a0e09f41d5b432",
+    "nested": "301a33dc39ef3a58f2b6fb5d2e7a527de611a61741471bae71546a98b79ba0b6",
+    "branches": "5d41632ff4b7f6494358c8c7f00647e932f3e55d37955506b9c8b553133e50db",
+    "mixed_classes": "b1d133d3fc81286d93bc896802d4b55a7f93047796883550670ef4ddd78d175a",
+    "calls": "3dfc3bedb33b925b3c6cb5b82ca54e58ea03c0ada92c6f6763f94bd7b7013948",
+    "call_live_8": "e78dd46b03bd9d48f9838d18845406f0a9c150d4e7d27bd35255dba4ad6f0265",
+    "call_live_12": "0afb3a3a6723046baed1d0a2ca83ada0f6a57c7bd6829adf0519d75956eb29b3"
+  }
+}

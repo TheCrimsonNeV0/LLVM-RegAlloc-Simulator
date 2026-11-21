@@ -1,0 +1,42 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/calls_all_sum_budgeted/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%r15
+       2:      	pushq	%r14
+       4:      	pushq	%r13
+       6:      	pushq	%r12
+       8:      	pushq	%rbx
+       9:      	movq	%rsi, %r12
+       c:      	addq	(%rdx), %r12
+       f:      	movq	0x8(%rdx), %rbx
+      13:      	testq	%rdi, %rdi
+      16:      	je	0x56 <kernel+0x56>
+      18:      	movq	%rdx, %r14
+      1b:      	movq	%rdi, %r15
+      1e:      	xorl	%r13d, %r13d
+      21:      	nopw	%cs:(%rax,%rax)
+      30:      	leaq	(%r12,%r13), %rdi
+      34:      	callq	0x39 <kernel+0x39>
+		0000000000000035:  R_X86_64_PLT32	helper-0x4
+      39:      	addq	%r12, %rax
+      3c:      	xorq	%rbx, %rax
+      3f:      	movl	%r13d, %ecx
+      42:      	andl	$0x1f, %ecx
+      45:      	addq	(%r14,%rcx,8), %rbx
+      49:      	incq	%r13
+      4c:      	movq	%rax, %r12
+      4f:      	cmpq	%r13, %r15
+      52:      	jne	0x30 <kernel+0x30>
+      54:      	jmp	0x59 <kernel+0x59>
+      56:      	movq	%r12, %rax
+      59:      	addq	%rax, %rbx
+      5c:      	movq	%rbx, %rax
+      5f:      	popq	%rbx
+      60:      	popq	%r12
+      62:      	popq	%r13
+      64:      	popq	%r14
+      66:      	popq	%r15
+      68:      	retq

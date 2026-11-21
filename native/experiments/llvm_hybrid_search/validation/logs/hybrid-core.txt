@@ -1,0 +1,38 @@
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-core
+[1/4] Building CXX object CMakeFiles/chesshybrid_tests.dir/tests.cpp.o
+[2/4] Building CXX object CMakeFiles/chesshybrid.dir/search.cpp.o
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/hybrid/search.cpp: In member function ‘chesshybrid::Action chesshybrid::Search::select(const chesshybrid::State&)’:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/hybrid/search.cpp:138:7: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  138 |       if(!any)break;beam=retain(std::move(next));
+      |       ^~
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/hybrid/search.cpp:138:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  138 |       if(!any)break;beam=retain(std::move(next));
+      |                     ^~~~
+[3/4] Linking CXX static library libchesshybrid.a
+[4/4] Linking CXX executable chesshybrid_tests
+Test project /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-core
+    Start 1: hybrid_policy
+1/1 Test #1: hybrid_policy ....................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec
+[1/4] Building CXX object CMakeFiles/chesshybrid_tests.dir/tests.cpp.o
+[2/4] Building CXX object CMakeFiles/chesshybrid.dir/search.cpp.o
+[3/4] Linking CXX static library libchesshybrid.a
+[4/4] Linking CXX executable chesshybrid_tests
+Test project /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-core
+    Start 1: hybrid_policy
+1/1 Test #1: hybrid_policy ....................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec

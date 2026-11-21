@@ -1,0 +1,78 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/branches_all_sum_forced/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%rbx
+       1:      	movq	(%rdx), %rbx
+       4:      	movq	0x8(%rdx), %rax
+       8:      	testq	%rdi, %rdi
+       b:      	je	0x41 <kernel+0x41>
+       d:      	addq	%rsi, %rbx
+      10:      	cmpq	$0x1, %rdi
+      14:      	jne	0x48 <kernel+0x48>
+      16:      	xorl	%r9d, %r9d
+      19:      	xorl	%ecx, %ecx
+      1b:      	testb	$0x1, %dil
+      1f:      	je	0xe5 <kernel+0xe5>
+      25:      	xorl	%r9d, %esi
+      28:      	testb	$0x1, %sil
+      2c:      	jne	0xd3 <kernel+0xd3>
+      32:      	leaq	(%rax,%rax,4), %rax
+      36:      	addq	%rbx, %rax
+      39:      	addq	%rax, %rcx
+      3c:      	jmp	0xdd <kernel+0xdd>
+      41:      	xorl	%ecx, %ecx
+      43:      	jmp	0xe5 <kernel+0xe5>
+      48:      	movq	%rdi, %r10
+      4b:      	andq	$-0x2, %r10
+      4f:      	xorl	%r9d, %r9d
+      52:      	xorl	%ecx, %ecx
+      54:      	movq	%rax, %r11
+      57:      	jmp	0x8c <kernel+0x8c>
+      59:      	nopl	(%rax)
+      60:      	leaq	(%rbx,%rbx,2), %rcx
+      64:      	addq	%rax, %rcx
+      67:      	xorq	%r8, %rcx
+      6a:      	movl	%r9d, %r8d
+      6d:      	andl	$0x1e, %r8d
+      71:      	addq	0x8(%rdx,%r8,8), %rbx
+      76:      	xorq	%rcx, %rax
+      79:      	shrq	$0x3, %rax
+      7d:      	xorq	%r11, %rax
+      80:      	addq	$0x2, %r9
+      84:      	movq	%rax, %r11
+      87:      	cmpq	%r9, %r10
+      8a:      	je	0x1b <kernel+0x1b>
+      8c:      	testb	$0x1, %sil
+      90:      	jne	0xa0 <kernel+0xa0>
+      92:      	leaq	(%r11,%r11,4), %rax
+      96:      	addq	%rbx, %rcx
+      99:      	addq	%rax, %rcx
+      9c:      	jmp	0xaa <kernel+0xaa>
+      9e:      	nop
+      a0:      	leaq	(%rbx,%rbx,2), %rax
+      a4:      	addq	%rax, %rcx
+      a7:      	xorq	%r11, %rcx
+      aa:      	movq	%rcx, %rax
+      ad:      	movl	%r9d, %ecx
+      b0:      	andl	$0x1e, %ecx
+      b3:      	addq	(%rdx,%rcx,8), %rbx
+      b7:      	movq	%rax, %r8
+      ba:      	shrq	$0x3, %r8
+      be:      	xorq	%r11, %r8
+      c1:      	testb	$0x1, %sil
+      c5:      	je	0x60 <kernel+0x60>
+      c7:      	leaq	(%r8,%r8,4), %rcx
+      cb:      	addq	%rax, %rcx
+      ce:      	addq	%rbx, %rcx
+      d1:      	jmp	0x6a <kernel+0x6a>
+      d3:      	leaq	(%rbx,%rbx,2), %rsi
+      d7:      	addq	%rsi, %rcx
+      da:      	xorq	%rax, %rcx
+      dd:      	andl	$0x1f, %r9d
+      e1:      	movq	(%rdx,%r9,8), %rax
+      e5:      	movq	%rcx, %rax
+      e8:      	popq	%rbx
+      e9:      	retq

@@ -1,0 +1,11 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/linear_all_max_budgeted/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	(%rdx), %rax
+       3:      	addq	%rsi, %rdi
+       6:      	leaq	(%rdi,%rax,4), %rax
+       a:      	addq	$0x5, %rax
+       e:      	retq

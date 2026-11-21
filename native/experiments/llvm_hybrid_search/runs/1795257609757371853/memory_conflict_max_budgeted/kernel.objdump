@@ -1,0 +1,15 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/memory_conflict_max_budgeted/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	(%rdx), %rax
+       3:      	movq	%rax, (%rdx)
+       6:      	movq	0x8(%rdx), %rax
+       a:      	movq	0x10(%rdx), %rcx
+       e:      	leaq	(%rax,%rcx,4), %rax
+      12:      	xorq	%rsi, %rdi
+      15:      	xorq	0x18(%rdx), %rdi
+      19:      	xorq	%rdi, %rax
+      1c:      	retq

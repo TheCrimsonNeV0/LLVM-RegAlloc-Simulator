@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   3192	    632	     16	   3840	    f00	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/branches_all_sum_forced/program
+    290	      0	      0	    290	    122	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/branches_all_sum_forced/compile_4.o

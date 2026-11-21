@@ -1,0 +1,268 @@
+{
+  "linear": {
+    "initial_repetitions": 3000000,
+    "pilot": [
+      {
+        "seconds": 0.001626394,
+        "stdout": "0.001626394 15806105967797229152\n"
+      },
+      {
+        "seconds": 0.001653707,
+        "stdout": "0.001653707 15806105967797229152\n"
+      },
+      {
+        "seconds": 0.001671949,
+        "stdout": "0.001671949 15806105967797229152\n"
+      }
+    ],
+    "repetitions": 90705312,
+    "target_seconds": 0.05
+  },
+  "chain": {
+    "initial_repetitions": 2000000,
+    "pilot": [
+      {
+        "seconds": 0.001341989,
+        "stdout": "0.001341989 450966528114235200\n"
+      },
+      {
+        "seconds": 0.00131241,
+        "stdout": "0.001312410 450966528114235200\n"
+      },
+      {
+        "seconds": 0.001298303,
+        "stdout": "0.001298303 450966528114235200\n"
+      }
+    ],
+    "repetitions": 76195712,
+    "target_seconds": 0.05
+  },
+  "repeated": {
+    "initial_repetitions": 3000000,
+    "pilot": [
+      {
+        "seconds": 0.001784669,
+        "stdout": "0.001784669 12505308483994951072\n"
+      },
+      {
+        "seconds": 0.001694906,
+        "stdout": "0.001694906 12505308483994951072\n"
+      },
+      {
+        "seconds": 0.001774256,
+        "stdout": "0.001774256 12505308483994951072\n"
+      }
+    ],
+    "repetitions": 84542480,
+    "target_seconds": 0.05
+  },
+  "memory": {
+    "initial_repetitions": 1500000,
+    "pilot": [
+      {
+        "seconds": 0.00109535,
+        "stdout": "0.001095350 1457330474404901744\n"
+      },
+      {
+        "seconds": 0.001168515,
+        "stdout": "0.001168515 1457330474404901744\n"
+      },
+      {
+        "seconds": 0.001121334,
+        "stdout": "0.001121334 1457330474404901744\n"
+      }
+    ],
+    "repetitions": 66884624,
+    "target_seconds": 0.05
+  },
+  "pressure_6": {
+    "initial_repetitions": 10000,
+    "pilot": [
+      {
+        "seconds": 0.000888762,
+        "stdout": "0.000888762 8271136253462332409\n"
+      },
+      {
+        "seconds": 0.00082944,
+        "stdout": "0.000829440 8271136253462332409\n"
+      },
+      {
+        "seconds": 0.000811285,
+        "stdout": "0.000811285 8271136253462332409\n"
+      }
+    ],
+    "repetitions": 602832,
+    "target_seconds": 0.05
+  },
+  "pressure_14": {
+    "initial_repetitions": 10000,
+    "pilot": [
+      {
+        "seconds": 0.001444612,
+        "stdout": "0.001444612 5726330574559170553\n"
+      },
+      {
+        "seconds": 0.001435122,
+        "stdout": "0.001435122 5726330574559170553\n"
+      },
+      {
+        "seconds": 0.001473134,
+        "stdout": "0.001473134 5726330574559170553\n"
+      }
+    ],
+    "repetitions": 346128,
+    "target_seconds": 0.05
+  },
+  "pressure_28": {
+    "initial_repetitions": 10000,
+    "pilot": [
+      {
+        "seconds": 0.00305444,
+        "stdout": "0.003054440 4622876197286240272\n"
+      },
+      {
+        "seconds": 0.003070612,
+        "stdout": "0.003070612 4622876197286240272\n"
+      },
+      {
+        "seconds": 0.003013405,
+        "stdout": "0.003013405 4622876197286240272\n"
+      }
+    ],
+    "repetitions": 163712,
+    "target_seconds": 0.05
+  },
+  "staggered": {
+    "initial_repetitions": 20000,
+    "pilot": [
+      {
+        "seconds": 0.006361991,
+        "stdout": "0.006361991 2001842420507410558\n"
+      },
+      {
+        "seconds": 0.006513164,
+        "stdout": "0.006513164 2001842420507410558\n"
+      },
+      {
+        "seconds": 0.00639066,
+        "stdout": "0.006390660 2001842420507410558\n"
+      }
+    ],
+    "repetitions": 156480,
+    "target_seconds": 0.05
+  },
+  "nested": {
+    "initial_repetitions": 10000,
+    "pilot": [
+      {
+        "seconds": 0.002655807,
+        "stdout": "0.002655807 2504903290107849546\n"
+      },
+      {
+        "seconds": 0.002661997,
+        "stdout": "0.002661997 2504903290107849546\n"
+      },
+      {
+        "seconds": 0.002649375,
+        "stdout": "0.002649375 2504903290107849546\n"
+      }
+    ],
+    "repetitions": 188272,
+    "target_seconds": 0.05
+  },
+  "branches": {
+    "initial_repetitions": 15000,
+    "pilot": [
+      {
+        "seconds": 0.003872338,
+        "stdout": "0.003872338 4601681439216979208\n"
+      },
+      {
+        "seconds": 0.003937403,
+        "stdout": "0.003937403 4601681439216979208\n"
+      },
+      {
+        "seconds": 0.00388417,
+        "stdout": "0.003884170 4601681439216979208\n"
+      }
+    ],
+    "repetitions": 193104,
+    "target_seconds": 0.05
+  },
+  "mixed_classes": {
+    "initial_repetitions": 20000,
+    "pilot": [
+      {
+        "seconds": 0.00340082,
+        "stdout": "0.003400820 16926478669760271800\n"
+      },
+      {
+        "seconds": 0.0033897,
+        "stdout": "0.003389700 16926478669760271800\n"
+      },
+      {
+        "seconds": 0.003393888,
+        "stdout": "0.003393888 16926478669760271800\n"
+      }
+    ],
+    "repetitions": 294656,
+    "target_seconds": 0.05
+  },
+  "calls": {
+    "initial_repetitions": 15000,
+    "pilot": [
+      {
+        "seconds": 0.001651093,
+        "stdout": "0.001651093 16516046300887906949\n"
+      },
+      {
+        "seconds": 0.001649246,
+        "stdout": "0.001649246 16516046300887906949\n"
+      },
+      {
+        "seconds": 0.001649759,
+        "stdout": "0.001649759 16516046300887906949\n"
+      }
+    ],
+    "repetitions": 454624,
+    "target_seconds": 0.05
+  },
+  "call_live_8": {
+    "initial_repetitions": 1000000,
+    "pilot": [
+      {
+        "seconds": 0.003140041,
+        "stdout": "0.003140041 14626478887114457728\n"
+      },
+      {
+        "seconds": 0.003216676,
+        "stdout": "0.003216676 14626478887114457728\n"
+      },
+      {
+        "seconds": 0.003171128,
+        "stdout": "0.003171128 14626478887114457728\n"
+      }
+    ],
+    "repetitions": 15767264,
+    "target_seconds": 0.05
+  },
+  "call_live_12": {
+    "initial_repetitions": 1000000,
+    "pilot": [
+      {
+        "seconds": 0.004405506,
+        "stdout": "0.004405506 6473585169124972928\n"
+      },
+      {
+        "seconds": 0.004404894,
+        "stdout": "0.004404894 6473585169124972928\n"
+      },
+      {
+        "seconds": 0.004380002,
+        "stdout": "0.004380002 6473585169124972928\n"
+      }
+    ],
+    "repetitions": 11351024,
+    "target_seconds": 0.05
+  }
+}

@@ -1,0 +1,62 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/staggered_conflict_sum_forced/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	movq	%rsi, %rax
+       3:      	testq	%rdi, %rdi
+       6:      	je	0xc8 <kernel+0xc8>
+       c:      	cmpq	$0x1, %rdi
+      10:      	jne	0x16 <kernel+0x16>
+      12:      	xorl	%ecx, %ecx
+      14:      	jmp	0x93 <kernel+0x93>
+      16:      	movq	%rdi, %rsi
+      19:      	andq	$-0x2, %rsi
+      1d:      	xorl	%r8d, %r8d
+      20:      	xorl	%ecx, %ecx
+      22:      	nopw	%cs:(%rax,%rax)
+      30:      	leal	0x1(%r8), %r9d
+      34:      	leal	0x3(%r8), %r10d
+      38:      	andl	$0x1e, %r8d
+      3c:      	movq	(%rdx,%r8,8), %r8
+      40:      	andl	$0x1f, %r9d
+      44:      	addq	$0x2, %rcx
+      48:      	movl	%ecx, %r11d
+      4b:      	leaq	(%r8,%r8,2), %r8
+      4f:      	addq	%rax, %r8
+      52:      	xorq	(%rdx,%r9,8), %r8
+      56:      	andl	$0x1e, %r11d
+      5a:      	movq	%r8, %rax
+      5d:      	shrq	$0xb, %rax
+      61:      	addq	(%rdx,%r11,8), %rax
+      65:      	leaq	(%rax,%r8,8), %rax
+      69:      	movq	(%rdx,%r9,8), %r8
+      6d:      	andl	$0x1f, %r10d
+      71:      	leaq	(%r8,%r8,2), %r8
+      75:      	addq	%rax, %r8
+      78:      	xorq	(%rdx,%r11,8), %r8
+      7c:      	movq	%r8, %rax
+      7f:      	shrq	$0xb, %rax
+      83:      	addq	(%rdx,%r10,8), %rax
+      87:      	leaq	(%rax,%r8,8), %rax
+      8b:      	movq	%rcx, %r8
+      8e:      	cmpq	%rcx, %rsi
+      91:      	jne	0x30 <kernel+0x30>
+      93:      	testb	$0x1, %dil
+      97:      	je	0xc8 <kernel+0xc8>
+      99:      	movl	%ecx, %esi
+      9b:      	andl	$0x1f, %esi
+      9e:      	movq	(%rdx,%rsi,8), %rsi
+      a2:      	leal	0x1(%rcx), %edi
+      a5:      	andl	$0x1f, %edi
+      a8:      	addl	$0x2, %ecx
+      ab:      	andl	$0x1f, %ecx
+      ae:      	leaq	(%rsi,%rsi,2), %rsi
+      b2:      	addq	%rax, %rsi
+      b5:      	xorq	(%rdx,%rdi,8), %rsi
+      b9:      	movq	%rsi, %rax
+      bc:      	shrq	$0xb, %rax
+      c0:      	addq	(%rdx,%rcx,8), %rax
+      c4:      	leaq	(%rax,%rsi,8), %rax
+      c8:      	retq

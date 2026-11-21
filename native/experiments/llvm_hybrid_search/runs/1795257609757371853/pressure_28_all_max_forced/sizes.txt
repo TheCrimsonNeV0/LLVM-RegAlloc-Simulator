@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   6832	    632	     16	   7480	   1d38	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/pressure_28_all_max_forced/program
+   2517	      0	      0	   2517	    9d5	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/pressure_28_all_max_forced/compile_4.o

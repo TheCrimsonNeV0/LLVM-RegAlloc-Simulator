@@ -1,0 +1,20 @@
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-sanitize
+[1/4] Building CXX object CMakeFiles/chesshybrid_tests.dir/tests.cpp.o
+[2/4] Building CXX object CMakeFiles/chesshybrid.dir/search.cpp.o
+[3/4] Linking CXX static library libchesshybrid.a
+[4/4] Linking CXX executable chesshybrid_tests
+Test project /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-sanitize
+    Start 1: hybrid_policy
+1/1 Test #1: hybrid_policy ....................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.01 sec

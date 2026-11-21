@@ -1,0 +1,72 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/call_live_8_all_max_forced/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%rbp
+       1:      	pushq	%r15
+       3:      	pushq	%r14
+       5:      	pushq	%r13
+       7:      	pushq	%r12
+       9:      	pushq	%rbx
+       a:      	subq	$0x18, %rsp
+       e:      	leaq	(%rsi,%rsi,2), %rax
+      12:      	leaq	(%rsi,%rax,4), %r13
+      16:      	addq	(%rdx), %rax
+      19:      	movq	%rax, 0x10(%rsp)
+      1e:      	leaq	(%rsi,%rsi,4), %rcx
+      22:      	movq	0x8(%rdx), %rax
+      26:      	addq	%rcx, %rax
+      29:      	movq	%rax, 0x8(%rsp)
+      2e:      	leaq	(,%rsi,8), %rbx
+      36:      	addq	0x10(%rdx), %rbx
+      3a:      	subq	%rsi, %rbx
+      3d:      	leaq	(%rsi,%rsi,8), %r14
+      41:      	addq	0x18(%rdx), %r14
+      45:      	leaq	(%rsi,%rcx,2), %r12
+      49:      	addq	0x20(%rdx), %r12
+      4d:      	addq	0x28(%rdx), %r13
+      51:      	leaq	(%rcx,%rcx,2), %rbp
+      55:      	addq	0x30(%rdx), %rbp
+      59:      	movq	%rsi, %r15
+      5c:      	shlq	$0x4, %r15
+      60:      	addq	%rsi, %r15
+      63:      	addq	0x38(%rdx), %r15
+      67:      	addq	%rsi, %rdi
+      6a:      	callq	0x6f <kernel+0x6f>
+		000000000000006b:  R_X86_64_PLT32	helper-0x4
+      6f:      	movq	0x10(%rsp), %rcx
+      74:      	leaq	(%rcx,%rcx,4), %rcx
+      78:      	movq	0x8(%rsp), %rdx
+      7d:      	leaq	(,%rdx,8), %rsi
+      85:      	subq	%rdx, %rsi
+      88:      	xorq	%rcx, %rsi
+      8b:      	leaq	(%rbx,%rbx,8), %rdi
+      8f:      	leaq	(%r14,%r14,4), %rcx
+      93:      	leaq	(%r14,%rcx,2), %rdx
+      97:      	xorq	%rdi, %rdx
+      9a:      	xorq	%rsi, %rdx
+      9d:      	leaq	(%r12,%r12,2), %rcx
+      a1:      	leaq	(%r12,%rcx,4), %rdi
+      a5:      	leaq	(,%r13,4), %rcx
+      ad:      	addq	%r13, %rcx
+      b0:      	leaq	(%rcx,%rcx,2), %rsi
+      b4:      	xorq	%rdi, %rsi
+      b7:      	xorq	%rdx, %rsi
+      ba:      	movq	%rbp, %rcx
+      bd:      	shlq	$0x4, %rcx
+      c1:      	addq	%rbp, %rcx
+      c4:      	leaq	(%r15,%r15,8), %rdx
+      c8:      	leaq	(%r15,%rdx,2), %rdx
+      cc:      	xorq	%rcx, %rax
+      cf:      	xorq	%rdx, %rax
+      d2:      	xorq	%rsi, %rax
+      d5:      	addq	$0x18, %rsp
+      d9:      	popq	%rbx
+      da:      	popq	%r12
+      dc:      	popq	%r13
+      de:      	popq	%r14
+      e0:      	popq	%r15
+      e2:      	popq	%rbp
+      e3:      	retq

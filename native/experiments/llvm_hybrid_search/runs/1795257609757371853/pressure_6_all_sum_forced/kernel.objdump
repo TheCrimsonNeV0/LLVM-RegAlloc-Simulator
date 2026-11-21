@@ -1,0 +1,121 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/pressure_6_all_sum_forced/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%rbp
+       1:      	pushq	%r15
+       3:      	pushq	%r14
+       5:      	pushq	%r13
+       7:      	pushq	%r12
+       9:      	pushq	%rbx
+       a:      	movq	%rdx, %r9
+       d:      	leaq	(%rsi,%rsi,2), %rdx
+      11:      	addq	(%r9), %rdx
+      14:      	leaq	(%rsi,%rsi,4), %r10
+      18:      	movq	0x8(%r9), %r11
+      1c:      	movq	%rsi, %r12
+      1f:      	shlq	$0x4, %r12
+      23:      	addq	%rsi, %r12
+      26:      	addq	0x10(%r9), %r12
+      2a:      	addq	%r10, %r11
+      2d:      	leaq	(%rsi,%rsi,8), %rsi
+      31:      	movq	0x18(%r9), %r13
+      35:      	addq	%rsi, %r13
+      38:      	addq	0x20(%r9), %rsi
+      3c:      	addq	0x28(%r9), %r10
+      40:      	lock
+      41:      	orl	$0x0, -0x40(%rsp)
+      46:      	testq	%rdi, %rdi
+      49:      	je	0x154 <kernel+0x154>
+      4f:      	negq	%rdi
+      52:      	movq	$-0x1, %r8
+      59:      	movl	$0x2, %r14d
+      5f:      	xorl	%r15d, %r15d
+      62:      	nopw	%cs:(%rax,%rax)
+      70:      	leaq	(%rdx,%rdx), %rax
+      74:      	shrq	$0x3, %rdx
+      78:      	xorq	%rax, %rdx
+      7b:      	movq	%rdx, %r9
+      7e:      	addq	%r11, %r9
+      81:      	leaq	(%r8,%r9), %rdx
+      85:      	incq	%rdx
+      88:      	leaq	(,%r11,4), %rax
+      90:      	shrq	$0x4, %r11
+      94:      	xorq	%rax, %r11
+      97:      	movq	%r11, %rbx
+      9a:      	addq	%r12, %rbx
+      9d:      	leaq	(%r8,%rbx), %r11
+      a1:      	incq	%r11
+      a4:      	leaq	(,%r12,8), %rax
+      ac:      	shrq	$0x5, %r12
+      b0:      	xorq	%rax, %r12
+      b3:      	addq	%r13, %r12
+      b6:      	movq	%r12, -0x8(%rsp)
+      bb:      	addq	%r8, %r12
+      be:      	incq	%r12
+      c1:      	movq	%r13, %rax
+      c4:      	shlq	$0x4, %rax
+      c8:      	shrq	$0x6, %r13
+      cc:      	xorq	%rax, %r13
+      cf:      	movq	%r13, %rax
+      d2:      	addq	%rsi, %rax
+      d5:      	leaq	(%r8,%rax), %r13
+      d9:      	incq	%r13
+      dc:      	movq	%rsi, %rcx
+      df:      	shlq	$0x5, %rcx
+      e3:      	shrq	$0x7, %rsi
+      e7:      	xorq	%rcx, %rsi
+      ea:      	movq	%rsi, %rcx
+      ed:      	addq	%r10, %rcx
+      f0:      	leaq	(%r8,%rcx), %rsi
+      f4:      	incq	%rsi
+      f7:      	leaq	(%r10,%r10), %rbp
+      fb:      	shrq	$0x8, %r10
+      ff:      	xorq	%rbp, %r10
+     102:      	movq	%r10, -0x10(%rsp)
+     107:      	addq	%r15, %r10
+     10a:      	addq	%r9, %r10
+     10d:      	leaq	(%rdi,%r8), %rbp
+     111:      	incq	%rbp
+     114:      	incq	%r8
+     117:      	addq	$-0x2, %r14
+     11b:      	addq	$0x2, %r15
+     11f:      	cmpq	$-0x1, %rbp
+     123:      	jne	0x70 <kernel+0x70>
+     129:      	addq	%r8, %rcx
+     12c:      	addq	%r8, %rax
+     12f:      	movq	-0x8(%rsp), %r12
+     134:      	addq	%r8, %r12
+     137:      	addq	%r8, %rbx
+     13a:      	addq	%r9, %r8
+     13d:      	movq	-0x10(%rsp), %r10
+     142:      	addq	%r9, %r10
+     145:      	subq	%r14, %r10
+     148:      	movq	%r8, %rdx
+     14b:      	movq	%rbx, %r11
+     14e:      	movq	%rax, %r13
+     151:      	movq	%rcx, %rsi
+     154:      	leaq	(%rdx,%rdx,2), %rax
+     158:      	leaq	(%r11,%r11,4), %rcx
+     15c:      	xorq	%rax, %rcx
+     15f:      	leaq	(,%r12,8), %rax
+     167:      	subq	%r12, %rax
+     16a:      	leaq	(,%r13,8), %rdx
+     172:      	addq	%r13, %rdx
+     175:      	xorq	%rcx, %rdx
+     178:      	xorq	%rax, %rdx
+     17b:      	leaq	(%rsi,%rsi,4), %rax
+     17f:      	leaq	(%rsi,%rax,2), %rcx
+     183:      	leaq	(%r10,%r10,2), %rax
+     187:      	leaq	(%r10,%rax,4), %rax
+     18b:      	xorq	%rcx, %rax
+     18e:      	xorq	%rdx, %rax
+     191:      	popq	%rbx
+     192:      	popq	%r12
+     194:      	popq	%r13
+     196:      	popq	%r14
+     198:      	popq	%r15
+     19a:      	popq	%rbp
+     19b:      	retq

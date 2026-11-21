@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "checks": {
+    "inputs_match_hashes": true,
+    "llvm_sources_match_hashes": true,
+    "clang_matches_tested_binary": true,
+    "prior_repository_files_preserved": true,
+    "patch_matches_hash": true,
+    "full_126_case_sample_counts": true,
+    "all_processes_successful": true,
+    "deterministic_code": true,
+    "all_forced_searches_complete": true,
+    "no_greedy_rescue": true,
+    "patch_applies_to_clean_upstream": true,
+    "historical_identity_diff_is_only_producer_metadata": true
+  },
+  "implementation_revision": "bdda37b6e80ed795fc643d6aa4d2f6d9ce93e58a",
+  "counts": {
+    "configurations": 126,
+    "compile_samples": 630,
+    "recorded_runtime_samples": 1512,
+    "warmups": 252
+  },
+  "report_sha256": "767b981c54dcc7009ef52e75739d87c3c71dde783878729e4bd022d32380be54",
+  "patch_dry_run": {
+    "returncode": 0,
+    "stdout": "checking file llvm/lib/CodeGen/RegAllocGreedy.h\nchecking file llvm/lib/CodeGen/RegAllocGreedy.cpp\nchecking file llvm/lib/CodeGen/CMakeLists.txt\nchecking file llvm/lib/CodeGen/ChessRA.h\nchecking file llvm/lib/CodeGen/ChessRA.cpp\nchecking file llvm/lib/CodeGen/ChessAuto.h\nchecking file llvm/lib/CodeGen/ChessAuto.cpp\nchecking file llvm/lib/CodeGen/ChessPolicy.h\nchecking file llvm/lib/CodeGen/ChessPolicy.cpp\nchecking file llvm/lib/CodeGen/ChessHybrid.h\nchecking file llvm/lib/CodeGen/ChessHybrid.inc\nchecking file llvm/lib/CodeGen/ChessHybridSearch.h\nchecking file llvm/lib/CodeGen/ChessHybridSearch.cpp\n",
+    "stderr": ""
+  },
+  "producer_identity_evidence": {
+    "c_stock.o": {
+      "original_sha256": "563d7f6b2276e616417f9bbb8bff4bce003036cfd7dd5e5c1b4fcca155be04d5",
+      "neutral_sha256": "938ccd8f1b24cb0cee76d3eddd709d53bd2f7c2c2884c208a31c0f2eff1bb967",
+      "producer": "\nString dump of section '.comment':\n  [     1]  clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 516862d9f9610f2ea648452bdf049eb41c75ff68)\n\n"
+    },
+    "c_disabled.o": {
+      "original_sha256": "812b3568d119f0a5244b7322b6d4507e60b0537c3efa6667810883e16adfdc2e",
+      "neutral_sha256": "938ccd8f1b24cb0cee76d3eddd709d53bd2f7c2c2884c208a31c0f2eff1bb967",
+      "producer": "\nString dump of section '.comment':\n  [     1]  clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 91cb6cade2d4c17106167148bb79a3bd62851d6f)\n\n"
+    }
+  },
+  "policy_test_binaries": {
+    "build/hybrid-core/chesshybrid_tests": "df29ab5e96c227e3d061d02a15e24b0304f9062130e54c347054cd5c338ad71e",
+    "build/hybrid-sanitize/chesshybrid_tests": "c1909782d4025f4a6a3805af9495afa955a4afe64372c77ab3929c55948f8846"
+  }
+}

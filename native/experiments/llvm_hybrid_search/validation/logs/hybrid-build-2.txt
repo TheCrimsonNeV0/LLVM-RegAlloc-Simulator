@@ -1,0 +1,130 @@
+Prepared LLVM source at /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0
+[0/1] Re-running CMake...
+-- bolt project is disabled
+-- clang project is enabled
+-- clang-tools-extra project is disabled
+-- compiler-rt project is disabled
+-- cross-project-tests project is disabled
+-- libclc project is disabled
+-- lld project is disabled
+-- lldb project is disabled
+-- mlir project is disabled
+-- openmp project is disabled
+-- polly project is disabled
+-- flang project is disabled
+-- libc project is disabled
+-- Found Python3: /usr/bin/python3 (found suitable version "3.14.4", minimum required is "3.8") found components: Interpreter
+-- Could NOT find LibEdit (missing: LibEdit_INCLUDE_DIRS LibEdit_LIBRARIES) 
+-- LLVM host triple: x86_64-unknown-linux-gnu
+-- Native target architecture is X86
+-- Threads enabled.
+-- Doxygen disabled.
+-- Ninja version: 1.13.2
+-- Could NOT find OCaml (missing: OCAMLFIND OCAML_VERSION OCAML_STDLIB_PATH) 
+-- Could NOT find OCaml (missing: OCAMLFIND OCAML_VERSION OCAML_STDLIB_PATH) 
+-- OCaml bindings disabled.
+-- LLVM default target triple: x86_64-unknown-linux-gnu
+-- Building with -fPIC
+-- Targeting X86
+-- Clang version: 21.1.0
+-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+-- Registering ExampleIRTransforms as a pass plugin (static build: OFF)
+-- Registering Bye as a pass plugin (static build: OFF)
+-- Configuring done (2.9s)
+-- Generating done (2.0s)
+-- Build files have been written to: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release
+[1/25] Generating VCSRevision.h
+[2/25] Generating VCSVersion.inc
+[3/25] Building CXX object lib/Object/CMakeFiles/LLVMObject.dir/IRSymtab.cpp.o
+[4/25] Linking CXX static library lib/libLLVMObject.a
+[5/25] Building CXX object tools/clang/lib/Basic/CMakeFiles/obj.clangBasic.dir/Version.cpp.o
+[6/25] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/MLRegAllocEvictAdvisor.cpp.o
+[7/25] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/MLRegAllocPriorityAdvisor.cpp.o
+[8/25] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocEvictionAdvisor.cpp.o
+[9/25] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o
+FAILED: [code=1] lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o 
+/usr/bin/c++ -DEXPERIMENTAL_KEY_INSTRUCTIONS -DGTEST_HAS_RTTI=0 -D_DEBUG -D_GLIBCXX_ASSERTIONS -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/CodeGen -I/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen -I/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/include -I/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-redundant-move -Wno-pessimizing-move -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -O3 -DNDEBUG -std=c++17  -fno-exceptions -funwind-tables -fno-rtti -UNDEBUG -fexceptions -fno-fast-math -ffp-contract=off -MD -MT lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o -MF lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o.d -o lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o -c /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/RegAllocGreedy.cpp
+In file included from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/RegAllocGreedy.cpp:2924:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc: In lambda function:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:68:90: error: no matching function for call to ‘max(uint64_t, llvm::BlockFrequency)’
+   68 |     if(EvictAdvisor->isUnusedCalleeSavedReg(R))C+=double(CSRCost.getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq());
+      |                                                                                  ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:68:90: note: there are 4 candidates
+In file included from /usr/include/c++/15/bits/hashtable_policy.h:36,
+                 from /usr/include/c++/15/bits/hashtable.h:37,
+                 from /usr/include/c++/15/bits/unordered_map.h:33,
+                 from /usr/include/c++/15/unordered_map:43,
+                 from /usr/include/c++/15/functional:65,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybridSearch.h:3,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.h:2,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/RegAllocGreedy.h:14,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/RegAllocGreedy.cpp:14:
+/usr/include/c++/15/bits/stl_algobase.h:258:5: note: candidate 1: ‘template<class _Tp> constexpr const _Tp& std::max(const _Tp&, const _Tp&)’
+  258 |     max(const _Tp& __a, const _Tp& __b)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algobase.h:258:5: note: template argument deduction/substitution failed:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:68:90: note:   deduced conflicting types for parameter ‘const _Tp’ (‘long unsigned int’ and ‘llvm::BlockFrequency’)
+   68 |     if(EvictAdvisor->isUnusedCalleeSavedReg(R))C+=double(CSRCost.getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq());
+      |                                                                                  ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_algobase.h:304:5: note: candidate 2: ‘template<class _Tp, class _Compare> constexpr const _Tp& std::max(const _Tp&, const _Tp&, _Compare)’
+  304 |     max(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algobase.h:304:5: note: candidate expects 3 arguments, 2 provided
+In file included from /usr/include/c++/15/algorithm:63,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/include/llvm/ADT/SmallVector.h:19,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/InterferenceCache.h:17,
+                 from /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/RegAllocGreedy.h:16:
+/usr/include/c++/15/bits/stl_algo.h:5784:5: note: candidate 3: ‘template<class _Tp> constexpr _Tp std::max(initializer_list<_Tp>)’
+ 5784 |     max(initializer_list<_Tp> __l)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algo.h:5784:5: note: candidate expects 1 argument, 2 provided
+/usr/include/c++/15/bits/stl_algo.h:5794:5: note: candidate 4: ‘template<class _Tp, class _Compare> constexpr _Tp std::max(initializer_list<_Tp>, _Compare)’
+ 5794 |     max(initializer_list<_Tp> __l, _Compare __comp)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algo.h:5794:5: note: template argument deduction/substitution failed:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:68:90: note:   mismatched types ‘std::initializer_list<_Tp>’ and ‘long unsigned int’
+   68 |     if(EvictAdvisor->isUnusedCalleeSavedReg(R))C+=double(CSRCost.getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq());
+      |                                                                                  ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc: In member function ‘llvm::MCRegister llvm::RAGreedy::chessSelect(const llvm::LiveInterval&, llvm::SmallVectorImpl<llvm::Register>&)’:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:121:80: error: no matching function for call to ‘max(uint64_t, llvm::BlockFrequency)’
+  121 |       V.splitCost=std::max(1e-6,double(calcSpillCost().getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq()));
+      |                                                                        ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:121:80: note: there are 4 candidates
+/usr/include/c++/15/bits/stl_algobase.h:258:5: note: candidate 1: ‘template<class _Tp> constexpr const _Tp& std::max(const _Tp&, const _Tp&)’
+  258 |     max(const _Tp& __a, const _Tp& __b)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algobase.h:258:5: note: template argument deduction/substitution failed:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:121:80: note:   deduced conflicting types for parameter ‘const _Tp’ (‘long unsigned int’ and ‘llvm::BlockFrequency’)
+  121 |       V.splitCost=std::max(1e-6,double(calcSpillCost().getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq()));
+      |                                                                        ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_algobase.h:304:5: note: candidate 2: ‘template<class _Tp, class _Compare> constexpr const _Tp& std::max(const _Tp&, const _Tp&, _Compare)’
+  304 |     max(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algobase.h:304:5: note: candidate expects 3 arguments, 2 provided
+/usr/include/c++/15/bits/stl_algo.h:5784:5: note: candidate 3: ‘template<class _Tp> constexpr _Tp std::max(initializer_list<_Tp>)’
+ 5784 |     max(initializer_list<_Tp> __l)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algo.h:5784:5: note: candidate expects 1 argument, 2 provided
+/usr/include/c++/15/bits/stl_algo.h:5794:5: note: candidate 4: ‘template<class _Tp, class _Compare> constexpr _Tp std::max(initializer_list<_Tp>, _Compare)’
+ 5794 |     max(initializer_list<_Tp> __l, _Compare __comp)
+      |     ^~~
+/usr/include/c++/15/bits/stl_algo.h:5794:5: note: template argument deduction/substitution failed:
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/lib/CodeGen/ChessHybrid.inc:121:80: note:   mismatched types ‘std::initializer_list<_Tp>’ and ‘long unsigned int’
+  121 |       V.splitCost=std::max(1e-6,double(calcSpillCost().getFrequency())/std::max(uint64_t(1),MBFI->getEntryFreq()));
+      |                                                                        ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[10/25] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessRA.cpp.o
+ninja: build stopped: subcommand failed.
+Traceback (most recent call last):
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 34, in main
+    if not args.prepare_only:run(['cmake','--build',BUILD,'--target','clang','llc','llvm-objdump','-j2'])
+                             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 7, in run
+    def run(cmd):subprocess.run(list(map(str,cmd)),check=True,cwd=ROOT)
+                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['cmake', '--build', '/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release', '--target', 'clang', 'llc', 'llvm-objdump', '-j2']' returned non-zero exit status 1.

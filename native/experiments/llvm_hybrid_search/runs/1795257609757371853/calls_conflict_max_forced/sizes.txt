@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+   3072	    632	     16	   3720	    e88	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/calls_conflict_max_forced/program
+    193	      0	      0	    193	     c1	/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/calls_conflict_max_forced/compile_4.o

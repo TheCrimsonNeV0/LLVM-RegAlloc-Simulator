@@ -1,0 +1,11 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/repeated_greedy/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	addq	(%rdx), %rsi
+       3:      	leaq	(%rsi,%rsi,8), %rax
+       7:      	addq	%rdi, %rax
+       a:      	addq	$0x7, %rax
+       e:      	retq

@@ -1,0 +1,2090 @@
+{
+  "status": "passed",
+  "checks": 106,
+  "regression_tests": {
+    "2011-10-11-SpillDead.ll": [
+      "-mtriple=x86_64-apple-macosx10.7",
+      "-no-integrated-as"
+    ],
+    "2008-03-10-RegAllocInfLoop.ll": [
+      "-mtriple=i386-pc-linux-gnu",
+      "-relocation-model=pic",
+      "-frame-pointer=all"
+    ],
+    "2009-09-10-SpillComments.ll": [
+      "-mtriple=x86_64-unknown-linux"
+    ]
+  },
+  "scope": "Focused commands and executable checks; not the complete LLVM test suite",
+  "stock_sha256": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2",
+  "enabled_sha256": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+  "stock_clang_sha256": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+  "enabled_clang_sha256": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+  "commands": [
+    {
+      "label": "stock LLVM version",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "--version"
+      ],
+      "stdout": "LLVM (http://llvm.org/):\n  LLVM version 21.1.0\n  Optimized build with assertions.\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: raptorlake\n\n  Registered Targets:\n    x86    - 32-bit X86: Pentium-Pro and above\n    x86-64 - 64-bit X86: EM64T and AMD64\n",
+      "stderr": ""
+    },
+    {
+      "label": "experimental LLVM version",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "--version"
+      ],
+      "stdout": "LLVM (http://llvm.org/):\n  LLVM version 21.1.0\n  Optimized build with assertions.\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: raptorlake\n\n  Registered Targets:\n    x86    - 32-bit X86: Pentium-Pro and above\n    x86-64 - 64-bit X86: EM64T and AMD64\n",
+      "stderr": ""
+    },
+    {
+      "label": "stock Clang version",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/clang",
+        "--version"
+      ],
+      "stdout": "clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 516862d9f9610f2ea648452bdf049eb41c75ff68)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin\nBuild config: +assertions\n",
+      "stderr": ""
+    },
+    {
+      "label": "experimental Clang version",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "--version"
+      ],
+      "stdout": "clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 91cb6cade2d4c17106167148bb79a3bd62851d6f)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin\nBuild config: +assertions\n",
+      "stderr": ""
+    },
+    {
+      "label": "stock baseline",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "disabled mode",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/disabled.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "create MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-stop-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "all_decisions_sum",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_sum.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=9.584300e-04\n"
+    },
+    {
+      "label": "all_decisions_sum determinism",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_sum_repeat.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.785280e-04\n"
+    },
+    {
+      "label": "all_decisions_sum MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_sum_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.563020e-04\n"
+    },
+    {
+      "label": "all_decisions_sum zero budget",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "-chessra-global-budget=0",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_sum_zero.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=3 speculative_nodes=0 budget_exhaustions=3 algorithmic_fallbacks=3 evictions=0 retries=0 search_awu=0.000000e+00 seconds=1.066530e-04\n"
+    },
+    {
+      "label": "all_decisions_max",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_max.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=9.150170e-04\n"
+    },
+    {
+      "label": "all_decisions_max determinism",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_max_repeat.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.792090e-04\n"
+    },
+    {
+      "label": "all_decisions_max MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_max_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.649950e-04\n"
+    },
+    {
+      "label": "all_decisions_max zero budget",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "-chessra-global-budget=0",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/all_decisions_max_zero.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=3 speculative_nodes=0 budget_exhaustions=3 algorithmic_fallbacks=3 evictions=0 retries=0 search_awu=0.000000e+00 seconds=9.750400e-05\n"
+    },
+    {
+      "label": "conflict_triggered_sum",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_sum.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=1.973610e-04\n"
+    },
+    {
+      "label": "conflict_triggered_sum determinism",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_sum_repeat.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=6.330100e-05\n"
+    },
+    {
+      "label": "conflict_triggered_sum MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_sum_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=6.638800e-05\n"
+    },
+    {
+      "label": "conflict_triggered_sum zero budget",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "-chessra-global-budget=0",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_sum_zero.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=5.959700e-05\n"
+    },
+    {
+      "label": "conflict_triggered_max",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_max.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=1.678720e-04\n"
+    },
+    {
+      "label": "conflict_triggered_max determinism",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_max_repeat.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=8.776800e-05\n"
+    },
+    {
+      "label": "conflict_triggered_max MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_max_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=6.483500e-05\n"
+    },
+    {
+      "label": "conflict_triggered_max zero budget",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-trace",
+        "-chessra-require",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "-chessra-global-budget=0",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/conflict_triggered_max_zero.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v0 physical=RCX victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=9.546000e-05\n"
+    },
+    {
+      "label": "spill_all_decisions_sum",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_sum.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=2.659410e-04\n"
+    },
+    {
+      "label": "spill_all_decisions_sum MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=sum",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_sum_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.599370e-04\n"
+    },
+    {
+      "label": "spill_all_decisions_max",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_max.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=4.202700e-04\n"
+    },
+    {
+      "label": "spill_all_decisions_max MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=all_decisions",
+        "-chessra-risk=max",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_all_decisions_max_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.672970e-04\n"
+    },
+    {
+      "label": "spill_conflict_triggered_sum",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_sum.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=2.338470e-04\n"
+    },
+    {
+      "label": "spill_conflict_triggered_sum MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=sum",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_sum_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.284160e-04\n"
+    },
+    {
+      "label": "spill_conflict_triggered_max",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "-chessra-dump-prefix=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_max.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=3.523080e-04\n"
+    },
+    {
+      "label": "spill_conflict_triggered_max MIR",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-require",
+        "-chessra-trace",
+        "-chessra-spill-scratch=2",
+        "-chessra-registers=1",
+        "-chessra-trigger=conflict_triggered",
+        "-chessra-risk=max",
+        "-start-before=greedy",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/kernel.mir",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_conflict_triggered_max_mir.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA_TRACE function=chess_kernel action=assign value=v1 physical=RAX victims=\nCHESSRA_TRACE function=chess_kernel action=evict_assign value=v0 physical=RAX victims=v1,\nCHESSRA_TRACE function=chess_kernel action=retry value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=spill value=v1 physical=none victims=\nCHESSRA_TRACE function=chess_kernel action=assign value=v2 physical=RAX victims=\nCHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.292080e-04\n"
+    },
+    {
+      "label": "c stock object",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-c",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_stock.o"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c disabled object",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-c",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_disabled.o"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_greedy_none compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_greedy_none run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.767880e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.643720e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=5.448100e-05\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=5.397000e-05\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_spills_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.453160e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_spills_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_spills_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=all_decisions risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.345270e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_spills_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_spills_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.055340e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_spills_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "c_spills_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_kernel status=experimental trigger=conflict_triggered risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.077750e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "c_spills_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/c_spills_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp stock object",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-c",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_stock.o"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp disabled object",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-c",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_disabled.o"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_greedy_none compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_greedy_none run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=all_decisions risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.127140e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=all_decisions risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=4 speculative_nodes=207 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.548100e+04 seconds=7.345260e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=conflict_triggered risk=sum k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=5.077800e-05\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=conflict_triggered risk=max k=14 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=2 values=3 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=5.129300e-05\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_spills_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=all_decisions risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.538710e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_spills_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_spills_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=all_decisions risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=4 speculative_nodes=17 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=1.007000e+03 seconds=1.419680e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_spills_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_spills_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=conflict_triggered risk=sum k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.163690e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_spills_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "cpp_spills_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-fno-ident",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-resource-dir",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/lib/clang/21",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-spill-scratch=2",
+        "-mllvm",
+        "-chessra-registers=1",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/pilot.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=chess_cpp_kernel status=experimental trigger=conflict_triggered risk=max k=1 scratch=2 spills=1 spill_stores=1 spill_reloads=1 classes=2 values=3 search_invocations=2 speculative_nodes=8 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=1 retries=1 search_awu=4.620000e+02 seconds=1.069880e-04\nCHESSRA function=main status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "cpp_spills_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/cpp_spills_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_greedy_none compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_greedy_none run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=all_decisions risk=sum k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=1 speculative_nodes=16 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=9.250000e+02 seconds=9.367100e-05\n"
+    },
+    {
+      "label": "whole_c_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=all_decisions risk=max k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=1 speculative_nodes=16 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=9.250000e+02 seconds=9.483800e-05\n"
+    },
+    {
+      "label": "whole_c_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=conflict_triggered risk=sum k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=4.040700e-05\n"
+    },
+    {
+      "label": "whole_c_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_c_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.c",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=conflict_triggered risk=max k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=4.087100e-05\n"
+    },
+    {
+      "label": "whole_c_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_c_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_greedy_none compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_greedy_none run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_greedy_none"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_all_decisions_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=all_decisions risk=sum k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=1 speculative_nodes=16 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=9.250000e+02 seconds=1.397980e-04\n"
+    },
+    {
+      "label": "whole_cpp_all_decisions_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_all_decisions_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_all_decisions_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=all_decisions",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=all_decisions risk=max k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=1 speculative_nodes=16 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=9.250000e+02 seconds=9.895300e-05\n"
+    },
+    {
+      "label": "whole_cpp_all_decisions_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_all_decisions_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_conflict_triggered_sum compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=sum",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=conflict_triggered risk=sum k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=4.281800e-05\n"
+    },
+    {
+      "label": "whole_cpp_conflict_triggered_sum run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_conflict_triggered_sum"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "whole_cpp_conflict_triggered_max compile",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/clang",
+        "-O2",
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-mllvm",
+        "-regalloc=greedy",
+        "-mllvm",
+        "-verify-machineinstrs",
+        "-mllvm",
+        "-verify-regalloc",
+        "-mllvm",
+        "-chessra-enable",
+        "-mllvm",
+        "-chessra-report",
+        "-mllvm",
+        "-chessra-require",
+        "-mllvm",
+        "-chessra-trigger=conflict_triggered",
+        "-mllvm",
+        "-chessra-risk=max",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/whole.cpp",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=main status=experimental trigger=conflict_triggered risk=max k=15 scratch=0 spills=0 spill_stores=0 spill_reloads=0 classes=1 values=1 search_invocations=0 speculative_nodes=0 budget_exhaustions=0 algorithmic_fallbacks=0 evictions=0 retries=0 search_awu=0.000000e+00 seconds=3.962800e-05\n"
+    },
+    {
+      "label": "whole_cpp_conflict_triggered_max run",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/whole_cpp_conflict_triggered_max"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "unsupported stock",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/unsupported.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/unsupported_stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "unsupported preflight fallback",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/unsupported.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/unsupported_fallback.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=call_case status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "spill policy fallback",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-mtriple=x86_64-unknown-linux-gnu",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-chessra-enable",
+        "-chessra-report",
+        "-chessra-registers=1",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/tests/programs/kernel.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/spill_fallback.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA policy_executed function=chess_kernel speculative_nodes=8\nCHESSRA function=chess_kernel status=llvm_fallback reason=whole_range_spill_requires_lowering\n"
+    },
+    {
+      "label": "upstream regression 2011-10-11-SpillDead.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-apple-macosx10.7",
+        "-no-integrated-as",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2011-10-11-SpillDead.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2011-10-11-SpillDead.ll_stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "disabled regression 2011-10-11-SpillDead.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-apple-macosx10.7",
+        "-no-integrated-as",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2011-10-11-SpillDead.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2011-10-11-SpillDead.ll.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "enabled regression 2011-10-11-SpillDead.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-apple-macosx10.7",
+        "-no-integrated-as",
+        "-chessra-enable",
+        "-chessra-report",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2011-10-11-SpillDead.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2011-10-11-SpillDead.ll_enabled.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=f status=llvm_fallback reason=multiple_or_missing_definitions\n"
+    },
+    {
+      "label": "upstream regression 2008-03-10-RegAllocInfLoop.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=i386-pc-linux-gnu",
+        "-relocation-model=pic",
+        "-frame-pointer=all",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2008-03-10-RegAllocInfLoop.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2008-03-10-RegAllocInfLoop.ll_stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "disabled regression 2008-03-10-RegAllocInfLoop.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=i386-pc-linux-gnu",
+        "-relocation-model=pic",
+        "-frame-pointer=all",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2008-03-10-RegAllocInfLoop.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2008-03-10-RegAllocInfLoop.ll.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "enabled regression 2008-03-10-RegAllocInfLoop.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=i386-pc-linux-gnu",
+        "-relocation-model=pic",
+        "-frame-pointer=all",
+        "-chessra-enable",
+        "-chessra-report",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2008-03-10-RegAllocInfLoop.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2008-03-10-RegAllocInfLoop.ll_enabled.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=parse_backslash status=llvm_fallback reason=multiple_blocks\n"
+    },
+    {
+      "label": "upstream regression 2009-09-10-SpillComments.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/stock-bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-unknown-linux",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll_stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "disabled regression 2009-09-10-SpillComments.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-unknown-linux",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "enabled regression 2009-09-10-SpillComments.ll",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/llc",
+        "-O2",
+        "-regalloc=greedy",
+        "-verify-machineinstrs",
+        "-verify-regalloc",
+        "-mtriple=x86_64-unknown-linux",
+        "-chessra-enable",
+        "-chessra-report",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "-o",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll_enabled.s"
+      ],
+      "stdout": "",
+      "stderr": "CHESSRA function=walk_fixup_memory_subreg status=llvm_fallback reason=multiple_blocks\n"
+    },
+    {
+      "label": "FileCheck 2009-09-10-SpillComments.ll_stock.s",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/FileCheck",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "--input-file=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll_stock.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "FileCheck 2009-09-10-SpillComments.ll.s",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/FileCheck",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "--input-file=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "FileCheck 2009-09-10-SpillComments.ll_enabled.s",
+      "command": [
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release/bin/FileCheck",
+        "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/test/CodeGen/X86/2009-09-10-SpillComments.ll",
+        "--input-file=/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-historical-neutral-validation/2009-09-10-SpillComments.ll_enabled.s"
+      ],
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

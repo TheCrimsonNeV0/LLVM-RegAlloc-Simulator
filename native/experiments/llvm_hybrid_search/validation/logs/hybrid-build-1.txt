@@ -1,0 +1,12 @@
+Prepared LLVM source at /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0
+Traceback (most recent call last):
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 33, in main
+    prepare()
+    ~~~~~~~^^
+  File "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/build.py", line 17, in prepare
+    assert '#include "ChessHybrid.h"' in s
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

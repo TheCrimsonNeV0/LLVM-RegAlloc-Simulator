@@ -1,0 +1,54 @@
+Prepared LLVM source at /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-download/llvm-project-llvmorg-21.1.0
+[0/1] Re-running CMake...
+-- bolt project is disabled
+-- clang project is enabled
+-- clang-tools-extra project is disabled
+-- compiler-rt project is disabled
+-- cross-project-tests project is disabled
+-- libclc project is disabled
+-- lld project is disabled
+-- lldb project is disabled
+-- mlir project is disabled
+-- openmp project is disabled
+-- polly project is disabled
+-- flang project is disabled
+-- libc project is disabled
+-- Found Python3: /usr/bin/python3 (found suitable version "3.14.4", minimum required is "3.8") found components: Interpreter
+-- Could NOT find LibEdit (missing: LibEdit_INCLUDE_DIRS LibEdit_LIBRARIES) 
+-- LLVM host triple: x86_64-unknown-linux-gnu
+-- Native target architecture is X86
+-- Threads enabled.
+-- Doxygen disabled.
+-- Ninja version: 1.13.2
+-- Could NOT find OCaml (missing: OCAMLFIND OCAML_VERSION OCAML_STDLIB_PATH) 
+-- Could NOT find OCaml (missing: OCAMLFIND OCAML_VERSION OCAML_STDLIB_PATH) 
+-- OCaml bindings disabled.
+-- LLVM default target triple: x86_64-unknown-linux-gnu
+-- Building with -fPIC
+-- Targeting X86
+-- Clang version: 21.1.0
+-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+-- Registering ExampleIRTransforms as a pass plugin (static build: OFF)
+-- Registering Bye as a pass plugin (static build: OFF)
+-- Configuring done (2.7s)
+-- Generating done (2.0s)
+-- Build files have been written to: /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/llvm-release
+[1/20] Linking CXX static library lib/libclangBasic.a
+[2/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/MLRegAllocPriorityAdvisor.cpp.o
+[3/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/MLRegAllocEvictAdvisor.cpp.o
+[4/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocEvictionAdvisor.cpp.o
+[5/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessRA.cpp.o
+[6/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocGreedy.cpp.o
+[7/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessAuto.cpp.o
+[8/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessHybridSearch.cpp.o
+[9/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/RegAllocPriorityAdvisor.cpp.o
+[10/20] Building CXX object lib/CodeGen/CMakeFiles/LLVMCodeGen.dir/ChessPolicy.cpp.o
+[11/20] Building CXX object lib/CodeGen/AsmPrinter/CMakeFiles/LLVMAsmPrinter.dir/AsmPrinter.cpp.o
+[12/20] Linking CXX executable bin/llvm-objdump
+[13/20] Linking CXX static library lib/libLLVMCodeGen.a
+[14/20] Linking CXX static library lib/libLLVMAsmPrinter.a
+[15/20] Linking CXX executable bin/llc
+[16/20] Building CXX object lib/LTO/CMakeFiles/LLVMLTO.dir/LTO.cpp.o
+[17/20] Linking CXX static library lib/libLLVMLTO.a
+[18/20] Linking CXX executable bin/clang-21
+[19/20] Creating executable symlink bin/clang

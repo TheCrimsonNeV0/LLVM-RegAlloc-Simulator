@@ -1,0 +1,68 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/hybrid-experiments/1795257609757371853/nested_all_sum_forced/compile_4.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%r15
+       2:      	pushq	%r14
+       4:      	pushq	%r12
+       6:      	pushq	%rbx
+       7:      	movq	(%rdx), %r9
+       a:      	addq	%rsi, %r9
+       d:      	movq	0x8(%rdx), %r14
+      11:      	movq	0x10(%rdx), %r11
+      15:      	testq	%rdi, %rdi
+      18:      	je	0xa9 <kernel+0xa9>
+      1e:      	leaq	0x1(%r11), %rbx
+      22:      	leaq	0x2(%r11), %r12
+      26:      	leaq	0x3(%r11), %r8
+      2a:      	xorl	%r15d, %r15d
+      2d:      	nopl	(%rax)
+      30:      	movl	%r15d, %ecx
+      33:      	andl	$0x1f, %ecx
+      36:      	movq	(%rdx,%rcx,8), %r10
+      3a:      	addq	%r9, %r10
+      3d:      	leaq	(%r10,%r10,2), %rcx
+      41:      	addq	%rsi, %rcx
+      44:      	movq	%r11, %rax
+      47:      	xorq	%r14, %rax
+      4a:      	xorq	%rcx, %rax
+      4d:      	movq	%rax, %rcx
+      50:      	movq	%rax, %rsi
+      53:      	shrq	$0x7, %rcx
+      57:      	addq	%r10, %rcx
+      5a:      	leaq	(%rcx,%rcx,2), %rax
+      5e:      	addq	%rsi, %rax
+      61:      	movq	%rbx, %rsi
+      64:      	xorq	%r14, %rsi
+      67:      	xorq	%rax, %rsi
+      6a:      	movq	%rsi, %r10
+      6d:      	shrq	$0x7, %r10
+      71:      	addq	%rcx, %r10
+      74:      	leaq	(%r10,%r10,2), %rcx
+      78:      	addq	%rsi, %rcx
+      7b:      	movq	%r12, %rax
+      7e:      	xorq	%r14, %rax
+      81:      	xorq	%rcx, %rax
+      84:      	movq	%rax, %rsi
+      87:      	shrq	$0x7, %rsi
+      8b:      	addq	%r10, %rsi
+      8e:      	leaq	(%rsi,%rsi,2), %rcx
+      92:      	addq	%rax, %rcx
+      95:      	movq	%r8, %rsi
+      98:      	xorq	%r14, %rsi
+      9b:      	xorq	%rcx, %rsi
+      9e:      	addq	%r15, %r14
+      a1:      	incq	%r15
+      a4:      	cmpq	%r15, %rdi
+      a7:      	jne	0x30 <kernel+0x30>
+      a9:      	addq	%rsi, %r14
+      ac:      	addq	%r9, %r11
+      af:      	addq	%r14, %r11
+      b2:      	movq	%r11, %rax
+      b5:      	popq	%rbx
+      b6:      	popq	%r12
+      b8:      	popq	%r14
+      ba:      	popq	%r15
+      bc:      	retq
