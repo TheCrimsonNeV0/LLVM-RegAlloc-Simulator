@@ -1,0 +1,15 @@
+% Optional inclusion in a project report. This is a design statement, not results.
+\subsection{Search Depth and Beam Width Ablation}
+The planned experiment keeps the implemented LLVM hybrid allocator unchanged
+and varies search depth over $\{1,2,3\}$ and beam width over $\{1,2,3,5\}$.
+Quiescence depth is fixed at two. Conflict-triggered Sum and Max policies run
+in forced-completion mode on the deterministic pressure kernels with 6, 14,
+and 28 initially constructed values. The full matrix contains 72 hybrid cases
+and three stock LLVM Greedy baselines; depth two and width three are measured
+again as within-session controls. Correctness and LLVM verification precede
+measurement. The full preset records five compilation samples and twelve
+runtime samples after two warmups, using randomized, interleaved rounds and
+recorded CPU affinity. Paired mean-based confidence intervals, code identity,
+compilation overhead, and cautiously screened per-kernel break-even counts
+support exploratory comparison. Failed or timed-out cases remain explicit.
+Results will be generated from saved observations rather than prefilled here.

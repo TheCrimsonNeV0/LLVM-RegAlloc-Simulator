@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "name": "forced-conflict-depth-width",
+  "base_allocator_commit": "c55ae94",
+  "random_seed": 211611,
+  "target": {
+    "triple": "x86_64-unknown-linux-gnu",
+    "cpu": "x86-64-v3",
+    "optimization": "-O2"
+  },
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "widths": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "quiescences": [
+    2
+  ],
+  "policies": [
+    {
+      "trigger": "conflict",
+      "risk": "sum",
+      "mode": "forced"
+    },
+    {
+      "trigger": "conflict",
+      "risk": "max",
+      "mode": "forced"
+    }
+  ],
+  "control": {
+    "depth": 2,
+    "width": 3,
+    "quiescence": 2
+  },
+  "presets": {
+    "smoke": {
+      "compile_samples": 1,
+      "runtime_samples": 2,
+      "warmups": 2
+    },
+    "pilot": {
+      "compile_samples": 1,
+      "runtime_samples": 4,
+      "warmups": 2
+    },
+    "full": {
+      "compile_samples": 5,
+      "runtime_samples": 12,
+      "warmups": 2
+    }
+  },
+  "calibration_target_seconds": 0.05,
+  "workloads": [
+    {
+      "id": "pressure_6",
+      "kind": "kernel_u64_v1",
+      "sources": [
+        "../llvm_hybrid_search/workloads/pressure_6.c"
+      ],
+      "language": "c",
+      "compiler_flags": [],
+      "reference_flags": [],
+      "seed": 611213,
+      "sha256": "8b5783cfe9f6f5883885ff0c74351009dc5e0b04e8e575a366dfcca3d2e74bcb",
+      "rounds": 32,
+      "initial_repetitions": 10000,
+      "future_program_input": {
+        "arguments": null,
+        "stdin": null,
+        "expected_stdout": null,
+        "reference_executable": null,
+        "measurement_procedure": null
+      }
+    },
+    {
+      "id": "pressure_14",
+      "kind": "kernel_u64_v1",
+      "sources": [
+        "../llvm_hybrid_search/workloads/pressure_14.c"
+      ],
+      "language": "c",
+      "compiler_flags": [],
+      "reference_flags": [],
+      "seed": 611213,
+      "sha256": "fa8cd3b88a73bcbf3f96e4f09ed2b2e5c8f797a70a35568e6e14c9284da40a44",
+      "rounds": 32,
+      "initial_repetitions": 10000,
+      "future_program_input": {
+        "arguments": null,
+        "stdin": null,
+        "expected_stdout": null,
+        "reference_executable": null,
+        "measurement_procedure": null
+      }
+    },
+    {
+      "id": "pressure_28",
+      "kind": "kernel_u64_v1",
+      "sources": [
+        "../llvm_hybrid_search/workloads/pressure_28.c"
+      ],
+      "language": "c",
+      "compiler_flags": [],
+      "reference_flags": [],
+      "seed": 611213,
+      "sha256": "d704a65d87c9f87c5cf15abc12551502b55b33c061a324aad83c9be935579688",
+      "rounds": 32,
+      "initial_repetitions": 10000,
+      "future_program_input": {
+        "arguments": null,
+        "stdin": null,
+        "expected_stdout": null,
+        "reference_executable": null,
+        "measurement_procedure": null
+      }
+    }
+  ]
+}
