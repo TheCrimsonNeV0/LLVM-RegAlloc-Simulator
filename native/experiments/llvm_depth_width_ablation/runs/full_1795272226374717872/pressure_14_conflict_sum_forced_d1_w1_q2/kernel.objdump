@@ -1,0 +1,240 @@
+
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/preflight.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <kernel>:
+       0:      	pushq	%rbp
+       1:      	pushq	%r15
+       3:      	pushq	%r14
+       5:      	pushq	%r13
+       7:      	pushq	%r12
+       9:      	pushq	%rbx
+       a:      	pushq	%rax
+       b:      	movq	%rdi, -0x80(%rsp)
+      10:      	leaq	(%rsi,%rsi,8), %rax
+      14:      	movq	(%rdx), %rdi
+      17:      	addq	%rax, %rdi
+      1a:      	movq	%rsi, %r13
+      1d:      	shlq	$0x4, %r13
+      21:      	addq	%rsi, %r13
+      24:      	movq	0x8(%rdx), %r9
+      28:      	addq	%r13, %r9
+      2b:      	movq	0x10(%rdx), %rcx
+      2f:      	addq	%rax, %rcx
+      32:      	leaq	(%rsi,%rsi,2), %r11
+      36:      	movq	0x18(%rdx), %r10
+      3a:      	addq	%r11, %r10
+      3d:      	movq	0x20(%rdx), %r12
+      41:      	addq	%r13, %r12
+      44:      	movq	0x28(%rdx), %r15
+      48:      	addq	%r13, %r15
+      4b:      	movq	0x30(%rdx), %r14
+      4f:      	addq	%r13, %r14
+      52:      	movq	0x38(%rdx), %rbx
+      56:      	addq	%r13, %rbx
+      59:      	leaq	(%rsi,%rsi,4), %rbp
+      5d:      	addq	0x40(%rdx), %rbp
+      61:      	movq	0x48(%rdx), %rsi
+      65:      	addq	%r11, %rsi
+      68:      	movq	0x50(%rdx), %r8
+      6c:      	addq	%r11, %r8
+      6f:      	addq	0x58(%rdx), %rax
+      73:      	addq	0x60(%rdx), %r11
+      77:      	addq	0x68(%rdx), %r13
+      7b:      	lock
+      7c:      	orl	$0x0, -0x40(%rsp)
+      81:      	cmpq	$0x0, -0x80(%rsp)
+      87:      	je	0x2d9 <kernel+0x2d9>
+      8d:      	negq	-0x80(%rsp)
+      92:      	movq	$-0x1, %rdx
+      99:      	movq	$-0x2, -0x78(%rsp)
+      a2:      	movq	%r13, -0x60(%rsp)
+      a7:      	nopw	(%rax,%rax)
+      b0:      	leaq	(%rdi,%rdi), %r13
+      b4:      	shrq	$0x3, %rdi
+      b8:      	xorq	%r13, %rdi
+      bb:      	addq	%r9, %rdi
+      be:      	leaq	(,%r9,4), %r13
+      c6:      	shrq	$0x4, %r9
+      ca:      	xorq	%r13, %r9
+      cd:      	addq	%rcx, %r9
+      d0:      	leaq	(,%rcx,8), %r13
+      d8:      	shrq	$0x5, %rcx
+      dc:      	xorq	%r13, %rcx
+      df:      	addq	%r10, %rcx
+      e2:      	movq	%rcx, -0x68(%rsp)
+      e7:      	movq	%r10, %r13
+      ea:      	shlq	$0x4, %r13
+      ee:      	shrq	$0x6, %r10
+      f2:      	xorq	%r13, %r10
+      f5:      	addq	%r12, %r10
+      f8:      	movq	%r12, %r13
+      fb:      	shlq	$0x5, %r13
+      ff:      	shrq	$0x7, %r12
+     103:      	xorq	%r13, %r12
+     106:      	addq	%r15, %r12
+     109:      	leaq	(%r15,%r15), %r13
+     10d:      	shrq	$0x8, %r15
+     111:      	xorq	%r13, %r15
+     114:      	addq	%r14, %r15
+     117:      	leaq	(,%r14,4), %r13
+     11f:      	shrq	$0x9, %r14
+     123:      	xorq	%r13, %r14
+     126:      	addq	%rbx, %r14
+     129:      	leaq	(,%rbx,8), %r13
+     131:      	shrq	$0x3, %rbx
+     135:      	xorq	%r13, %rbx
+     138:      	addq	%rbp, %rbx
+     13b:      	movq	%rbp, %r13
+     13e:      	shlq	$0x4, %r13
+     142:      	shrq	$0x4, %rbp
+     146:      	xorq	%r13, %rbp
+     149:      	addq	%rsi, %rbp
+     14c:      	movq	%rsi, %r13
+     14f:      	shlq	$0x5, %r13
+     153:      	shrq	$0x5, %rsi
+     157:      	xorq	%r13, %rsi
+     15a:      	addq	%r8, %rsi
+     15d:      	leaq	(%r8,%r8), %r13
+     161:      	shrq	$0x6, %r8
+     165:      	xorq	%r13, %r8
+     168:      	addq	%rax, %r8
+     16b:      	leaq	(,%rax,4), %r13
+     173:      	shrq	$0x7, %rax
+     177:      	xorq	%r13, %rax
+     17a:      	addq	%r11, %rax
+     17d:      	movq	%rax, -0x70(%rsp)
+     182:      	leaq	(,%r11,8), %r13
+     18a:      	shrq	$0x8, %r11
+     18e:      	xorq	%r13, %r11
+     191:      	movq	-0x60(%rsp), %r13
+     196:      	addq	%r13, %r11
+     199:      	movq	%r13, %rax
+     19c:      	shlq	$0x4, %rax
+     1a0:      	shrq	$0x9, %r13
+     1a4:      	xorq	%rax, %r13
+     1a7:      	movq	%r13, -0x58(%rsp)
+     1ac:      	leaq	(%rdi,%r13), %rax
+     1b0:      	movq	-0x78(%rsp), %rcx
+     1b5:      	leaq	(%rcx,%rax), %r13
+     1b9:      	addq	$0x2, %r13
+     1bd:      	movq	%r13, -0x60(%rsp)
+     1c2:      	movq	%rdi, (%rsp)
+     1c6:      	leaq	0x1(%rdx,%rdi), %rdi
+     1cb:      	movq	%r9, -0x8(%rsp)
+     1d0:      	leaq	0x1(%rdx,%r9), %r9
+     1d5:      	movq	-0x68(%rsp), %rax
+     1da:      	leaq	0x1(%rdx,%rax), %rcx
+     1df:      	movq	%r10, -0x10(%rsp)
+     1e4:      	leaq	0x1(%rdx,%r10), %r10
+     1e9:      	movq	%r12, -0x18(%rsp)
+     1ee:      	leaq	0x1(%rdx,%r12), %r12
+     1f3:      	movq	%r15, -0x20(%rsp)
+     1f8:      	leaq	0x1(%rdx,%r15), %r15
+     1fd:      	movq	%r14, -0x28(%rsp)
+     202:      	leaq	0x1(%rdx,%r14), %r14
+     207:      	movq	%rbx, -0x30(%rsp)
+     20c:      	leaq	0x1(%rdx,%rbx), %rbx
+     211:      	movq	%rbp, -0x38(%rsp)
+     216:      	leaq	0x1(%rdx,%rbp), %rbp
+     21b:      	movq	%rsi, -0x40(%rsp)
+     220:      	leaq	0x1(%rdx,%rsi), %rsi
+     225:      	movq	%r8, -0x48(%rsp)
+     22a:      	leaq	0x1(%rdx,%r8), %r8
+     22f:      	movq	-0x70(%rsp), %rax
+     234:      	leaq	0x1(%rdx,%rax), %rax
+     239:      	movq	%r11, -0x50(%rsp)
+     23e:      	addq	%rdx, %r11
+     241:      	incq	%r11
+     244:      	movq	-0x80(%rsp), %r13
+     249:      	addq	%rdx, %r13
+     24c:      	incq	%r13
+     24f:      	incq	%rdx
+     252:      	addq	$0x2, -0x78(%rsp)
+     258:      	cmpq	$-0x1, %r13
+     25c:      	jne	0xb0 <kernel+0xb0>
+     262:      	movq	-0x58(%rsp), %r13
+     267:      	addq	-0x78(%rsp), %r13
+     26c:      	movq	-0x50(%rsp), %r11
+     271:      	addq	%rdx, %r11
+     274:      	movq	-0x70(%rsp), %rax
+     279:      	addq	%rdx, %rax
+     27c:      	movq	-0x48(%rsp), %r8
+     281:      	addq	%rdx, %r8
+     284:      	movq	-0x40(%rsp), %rsi
+     289:      	addq	%rdx, %rsi
+     28c:      	movq	-0x38(%rsp), %rbp
+     291:      	addq	%rdx, %rbp
+     294:      	movq	-0x30(%rsp), %rbx
+     299:      	addq	%rdx, %rbx
+     29c:      	movq	-0x28(%rsp), %r14
+     2a1:      	addq	%rdx, %r14
+     2a4:      	movq	-0x20(%rsp), %r15
+     2a9:      	addq	%rdx, %r15
+     2ac:      	movq	-0x18(%rsp), %r12
+     2b1:      	addq	%rdx, %r12
+     2b4:      	movq	-0x10(%rsp), %r10
+     2b9:      	addq	%rdx, %r10
+     2bc:      	movq	-0x68(%rsp), %rcx
+     2c1:      	addq	%rdx, %rcx
+     2c4:      	movq	-0x8(%rsp), %r9
+     2c9:      	addq	%rdx, %r9
+     2cc:      	movq	(%rsp), %rdi
+     2d0:      	addq	%rdi, %rdx
+     2d3:      	addq	%rdi, %r13
+     2d6:      	movq	%rdx, %rdi
+     2d9:      	leaq	(%rdi,%rdi,2), %rdx
+     2dd:      	leaq	(%r9,%r9,4), %rdi
+     2e1:      	xorq	%rdx, %rdi
+     2e4:      	leaq	(,%rcx,8), %rdx
+     2ec:      	subq	%rcx, %rdx
+     2ef:      	leaq	(%r10,%r10,8), %rcx
+     2f3:      	xorq	%rdx, %rcx
+     2f6:      	xorq	%rdi, %rcx
+     2f9:      	leaq	(%r12,%r12,4), %rdx
+     2fd:      	leaq	(%r12,%rdx,2), %rdx
+     301:      	leaq	(%r15,%r15,2), %rdi
+     305:      	leaq	(%r15,%rdi,4), %rdi
+     309:      	xorq	%rdx, %rdi
+     30c:      	xorq	%rcx, %rdi
+     30f:      	leaq	(%r14,%r14,4), %rcx
+     313:      	leaq	(%rcx,%rcx,2), %rcx
+     317:      	movq	%rbx, %rdx
+     31a:      	shlq	$0x4, %rdx
+     31e:      	addq	%rbx, %rdx
+     321:      	xorq	%rcx, %rdx
+     324:      	leaq	(,%rbp,8), %rcx
+     32c:      	addq	%rbp, %rcx
+     32f:      	leaq	(,%rcx,2), %rcx
+     337:      	addq	%rbp, %rcx
+     33a:      	xorq	%rdx, %rcx
+     33d:      	xorq	%rdi, %rcx
+     340:      	leaq	(%rsi,%rsi,4), %rdx
+     344:      	leaq	(%rsi,%rdx,4), %rdx
+     348:      	leaq	(%r8,%r8,2), %rsi
+     34c:      	shlq	$0x3, %rsi
+     350:      	subq	%r8, %rsi
+     353:      	xorq	%rdx, %rsi
+     356:      	leaq	(%rax,%rax,4), %rax
+     35a:      	leaq	(%rax,%rax,4), %rax
+     35e:      	xorq	%rsi, %rax
+     361:      	leaq	(%r11,%r11,8), %rdx
+     365:      	leaq	(%rdx,%rdx,2), %rdx
+     369:      	xorq	%rax, %rdx
+     36c:      	xorq	%rcx, %rdx
+     36f:      	leaq	(,%r13,8), %rax
+     377:      	addq	%r13, %rax
+     37a:      	leaq	(%rax,%rax,2), %rax
+     37e:      	addq	%r13, %r13
+     381:      	addq	%rax, %r13
+     384:      	xorq	%rdx, %r13
+     387:      	movq	%r13, %rax
+     38a:      	addq	$0x8, %rsp
+     38e:      	popq	%rbx
+     38f:      	popq	%r12
+     391:      	popq	%r13
+     393:      	popq	%r14
+     395:      	popq	%r15
+     397:      	popq	%rbp
+     398:      	retq

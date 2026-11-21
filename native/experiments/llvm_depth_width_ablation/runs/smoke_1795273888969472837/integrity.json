@@ -1,0 +1,19 @@
+{
+  "raw_accounting_valid": true,
+  "completed_cases": 2,
+  "planned_cases": 2,
+  "all_cases_completed": true,
+  "observations": {
+    "compilation_passed": 2,
+    "runtime_passed": 8
+  },
+  "incomplete": [],
+  "errors": [],
+  "raw_sha256": {
+    "configuration.json": "93e862ca16df36761736d00afada3efd9d8a5483bcd354b12a890a8bf6ed5fb3",
+    "models.json": "ffb13478466b0ad4c63fc0d3bbdc2373673c7b794f016f0e2b6826cf3832b348",
+    "preflight.jsonl": "b2858ae447f8455e59959a11f8b229872ae26ef1664a8f046302386924881a2c",
+    "compilation.jsonl": "63170847d8f012edc80da2d58e9abb68a853da2ec427cc11729b8be4cadf5a01",
+    "runtime.jsonl": "7d0c6e3338d2acd8c516bf6174918199490b32b0227f804ee1f401e976746621"
+  }
+}

@@ -1,0 +1,152 @@
+	.file	"pressure_6.c"
+	.text
+	.globl	kernel                          # -- Begin function kernel
+	.p2align	4
+	.type	kernel,@function
+kernel:                                 # @kernel
+	.cfi_startproc
+# %bb.0:                                # %entry
+	pushq	%rbp
+	.cfi_def_cfa_offset 16
+	pushq	%r15
+	.cfi_def_cfa_offset 24
+	pushq	%r14
+	.cfi_def_cfa_offset 32
+	pushq	%r13
+	.cfi_def_cfa_offset 40
+	pushq	%r12
+	.cfi_def_cfa_offset 48
+	pushq	%rbx
+	.cfi_def_cfa_offset 56
+	.cfi_offset %rbx, -56
+	.cfi_offset %r12, -48
+	.cfi_offset %r13, -40
+	.cfi_offset %r14, -32
+	.cfi_offset %r15, -24
+	.cfi_offset %rbp, -16
+	leaq	(%rsi,%rsi,2), %rcx
+	addq	(%rdx), %rcx
+	leaq	(%rsi,%rsi,4), %r15
+	movq	8(%rdx), %r9
+	movq	%rsi, %r8
+	shlq	$4, %r8
+	addq	%rsi, %r8
+	addq	16(%rdx), %r8
+	addq	%r15, %r9
+	leaq	(%rsi,%rsi,8), %rsi
+	movq	24(%rdx), %r10
+	addq	%rsi, %r10
+	addq	32(%rdx), %rsi
+	addq	40(%rdx), %r15
+	lock		orl	$0, -64(%rsp)
+	movq	%rdi, -16(%rsp)                 # 8-byte Spill
+	testq	%rdi, %rdi
+	je	.LBB0_4
+# %bb.1:                                # %for.body.preheader
+	negq	-16(%rsp)                       # 8-byte Folded Spill
+	movq	$-1, %rbx
+	movl	$2, %r11d
+	xorl	%edi, %edi
+	.p2align	4
+.LBB0_2:                                # %for.body
+                                        # =>This Inner Loop Header: Depth=1
+	leaq	(%rcx,%rcx), %rax
+	shrq	$3, %rcx
+	xorq	%rax, %rcx
+	movq	%rcx, %r14
+	addq	%r9, %r14
+	leaq	(%rbx,%r14), %rcx
+	incq	%rcx
+	leaq	(,%r9,4), %rax
+	shrq	$4, %r9
+	xorq	%rax, %r9
+	addq	%r8, %r9
+	movq	%r9, -8(%rsp)                   # 8-byte Spill
+	addq	%rbx, %r9
+	incq	%r9
+	leaq	(,%r8,8), %rax
+	shrq	$5, %r8
+	xorq	%rax, %r8
+	movq	%r8, %r12
+	addq	%r10, %r12
+	leaq	(%rbx,%r12), %r8
+	incq	%r8
+	movq	%r10, %rax
+	shlq	$4, %rax
+	shrq	$6, %r10
+	xorq	%rax, %r10
+	movq	%r10, %r13
+	addq	%rsi, %r13
+	leaq	(%rbx,%r13), %r10
+	incq	%r10
+	movq	%rsi, %rax
+	shlq	$5, %rax
+	shrq	$7, %rsi
+	xorq	%rax, %rsi
+	movq	%rsi, %rbp
+	addq	%r15, %rbp
+	leaq	(%rbx,%rbp), %rsi
+	incq	%rsi
+	leaq	(%r15,%r15), %rax
+	shrq	$8, %r15
+	movq	%r15, %rdx
+	xorq	%rax, %rdx
+	leaq	(%rdi,%rdx), %r15
+	addq	%r14, %r15
+	movq	-16(%rsp), %rax                 # 8-byte Reload
+	addq	%rbx, %rax
+	incq	%rax
+	incq	%rbx
+	addq	$-2, %r11
+	addq	$2, %rdi
+	cmpq	$-1, %rax
+	jne	.LBB0_2
+# %bb.3:                                # %for.cond.cleanup.loopexit
+	addq	%rbx, %rbp
+	addq	%rbx, %r13
+	addq	%rbx, %r12
+	movq	-8(%rsp), %r9                   # 8-byte Reload
+	addq	%rbx, %r9
+	addq	%r14, %rbx
+	addq	%r14, %rdx
+	subq	%r11, %rdx
+	movq	%rbx, %rcx
+	movq	%r12, %r8
+	movq	%r13, %r10
+	movq	%rbp, %rsi
+	movq	%rdx, %r15
+.LBB0_4:                                # %for.cond.cleanup
+	leaq	(%rcx,%rcx,2), %rax
+	leaq	(%r9,%r9,4), %rcx
+	xorq	%rax, %rcx
+	leaq	(,%r8,8), %rax
+	subq	%r8, %rax
+	leaq	(%r10,%r10,8), %rdx
+	xorq	%rcx, %rdx
+	xorq	%rax, %rdx
+	leaq	(%rsi,%rsi,4), %rax
+	leaq	(%rsi,%rax,2), %rcx
+	leaq	(%r15,%r15,2), %rax
+	leaq	(%r15,%rax,4), %rax
+	xorq	%rcx, %rax
+	xorq	%rdx, %rax
+	popq	%rbx
+	.cfi_def_cfa_offset 48
+	popq	%r12
+	.cfi_def_cfa_offset 40
+	popq	%r13
+	.cfi_def_cfa_offset 32
+	popq	%r14
+	.cfi_def_cfa_offset 24
+	popq	%r15
+	.cfi_def_cfa_offset 16
+	popq	%rbp
+	.cfi_def_cfa_offset 8
+	retq
+.Lfunc_end0:
+	.size	kernel, .Lfunc_end0-kernel
+	.cfi_endproc
+                                        # -- End function
+	.ident	"clang version 21.1.0 (https://github.com/TheCrimsonNeV0/LLVM-RegAlloc-Simulator.git 91cb6cade2d4c17106167148bb79a3bd62851d6f)"
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

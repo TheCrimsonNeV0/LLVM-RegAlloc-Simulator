@@ -1,0 +1,175 @@
+{
+  "pressure_6": {
+    "distinct_text_hashes": 6,
+    "groups": {
+      "c32aa8708f83e103f11ec33b3cbad17331604d8d06e45cb621025716230f5640": [
+        "pressure_6_greedy"
+      ],
+      "07c2feffa07ba7ec6d266b6d307b793a8db0f6f040cf39cf6620ff5d413dcd8b": [
+        "pressure_6_conflict_sum_forced_d1_w1_q2",
+        "pressure_6_conflict_sum_forced_d1_w2_q2",
+        "pressure_6_conflict_sum_forced_d1_w3_q2",
+        "pressure_6_conflict_sum_forced_d1_w5_q2",
+        "pressure_6_conflict_sum_forced_d2_w1_q2",
+        "pressure_6_conflict_sum_forced_d2_w2_q2",
+        "pressure_6_conflict_sum_forced_d2_w3_q2",
+        "pressure_6_conflict_sum_forced_d3_w1_q2",
+        "pressure_6_conflict_sum_forced_d3_w2_q2",
+        "pressure_6_conflict_sum_forced_d3_w3_q2",
+        "pressure_6_conflict_max_forced_d1_w1_q2",
+        "pressure_6_conflict_max_forced_d1_w2_q2",
+        "pressure_6_conflict_max_forced_d2_w1_q2",
+        "pressure_6_conflict_max_forced_d2_w2_q2",
+        "pressure_6_conflict_max_forced_d2_w3_q2",
+        "pressure_6_conflict_max_forced_d3_w1_q2",
+        "pressure_6_conflict_max_forced_d3_w2_q2",
+        "pressure_6_conflict_max_forced_d3_w3_q2"
+      ],
+      "44ffb864a052a5fc0779cd00930df14545ed243b98aed00686a0af83f54f0067": [
+        "pressure_6_conflict_sum_forced_d2_w5_q2",
+        "pressure_6_conflict_sum_forced_d3_w5_q2"
+      ],
+      "aea90b8636d2a1cdb62883c59373f2928ad07bd0bbfd90ffed832e632480629e": [
+        "pressure_6_conflict_max_forced_d1_w3_q2",
+        "pressure_6_conflict_max_forced_d1_w5_q2"
+      ],
+      "6d84ee5331f05a3a209182ecc0f33247b88fda793ce7dee02a46cec277f600f2": [
+        "pressure_6_conflict_max_forced_d2_w5_q2"
+      ],
+      "a5dcd0ab6537328465899f16ce9adc3e3440b4ed6049f679aaeecc4babaee1ab": [
+        "pressure_6_conflict_max_forced_d3_w5_q2"
+      ]
+    },
+    "sum_max_same_code_cells": 8
+  },
+  "pressure_14": {
+    "distinct_text_hashes": 15,
+    "groups": {
+      "4c6213bfd444d3017087021dd523d0b03063d5913c1754b16bc8020baf6e1b83": [
+        "pressure_14_greedy"
+      ],
+      "8297284dc48dcb52cd41c547757e7bf54d39ee4ce5d4424b93e1e1fc08e02c3e": [
+        "pressure_14_conflict_sum_forced_d1_w1_q2",
+        "pressure_14_conflict_sum_forced_d2_w1_q2",
+        "pressure_14_conflict_sum_forced_d3_w1_q2"
+      ],
+      "3a61e67d85a3b5b1addbe6f886a9275193a8dfa6abb78221e27b32a7f9c5508b": [
+        "pressure_14_conflict_sum_forced_d1_w2_q2",
+        "pressure_14_conflict_sum_forced_d1_w3_q2",
+        "pressure_14_conflict_sum_forced_d1_w5_q2"
+      ],
+      "63f3da6938aa4120caf941f277f92d9f6e4e072773486cb5362ae97a8656164f": [
+        "pressure_14_conflict_sum_forced_d2_w2_q2",
+        "pressure_14_conflict_sum_forced_d2_w3_q2"
+      ],
+      "5e9dd5c6c49c751fa799e38fc463a2a61fb077f964156fc9011f924cc42c8bce": [
+        "pressure_14_conflict_sum_forced_d2_w5_q2"
+      ],
+      "ce27db4e6e1ad313042c62980c000a66c2371d2e9493afba3423de4af0a16882": [
+        "pressure_14_conflict_sum_forced_d3_w2_q2"
+      ],
+      "874e4e66546dbe62027180c73ea871803d6b21e1315fb2e764a8b6e3e2adf759": [
+        "pressure_14_conflict_sum_forced_d3_w3_q2"
+      ],
+      "1ec1b410b6824748a10ca0d6ab34b7e12aa81d911a002d5b677aec2d58600b5f": [
+        "pressure_14_conflict_sum_forced_d3_w5_q2"
+      ],
+      "1b47c267f853839e75a309dc214bc17daf4eb1004e41ef2607a72205e6c8c1b5": [
+        "pressure_14_conflict_max_forced_d1_w1_q2",
+        "pressure_14_conflict_max_forced_d2_w1_q2",
+        "pressure_14_conflict_max_forced_d3_w1_q2"
+      ],
+      "f7fd0088c2c2fe52029d77a60a73d95b00c92549d9f99595c84405acc5b78362": [
+        "pressure_14_conflict_max_forced_d1_w2_q2"
+      ],
+      "6642a59e983493be9e376fb0ceca16eadad03fe6b47ae4f6e08432214f4ce0d6": [
+        "pressure_14_conflict_max_forced_d1_w3_q2",
+        "pressure_14_conflict_max_forced_d1_w5_q2"
+      ],
+      "a728e6225cff69ad521e4e37775f13ff9b6fe241dbdb904ac59d15f8c0fa0f9d": [
+        "pressure_14_conflict_max_forced_d2_w2_q2",
+        "pressure_14_conflict_max_forced_d2_w3_q2"
+      ],
+      "c1f2cbe8f1bcff6ba61c98f36b66f47a1db3e0625406862df8994bd1d451e9cc": [
+        "pressure_14_conflict_max_forced_d2_w5_q2"
+      ],
+      "30af703e64d6a5db1eab308c435c2a69c0c3acc6386eb7aa6024830327ce9b3d": [
+        "pressure_14_conflict_max_forced_d3_w2_q2",
+        "pressure_14_conflict_max_forced_d3_w3_q2"
+      ],
+      "2296d95f3efe2de72c241c4670867606422e6c2748ad0ff4555b369e80d608ae": [
+        "pressure_14_conflict_max_forced_d3_w5_q2"
+      ]
+    },
+    "sum_max_same_code_cells": 0
+  },
+  "pressure_28": {
+    "distinct_text_hashes": 19,
+    "groups": {
+      "aa3078756928846b36a0bbdb77ab0b5a9eb435bd58fcabeb3a89eb1c104c2097": [
+        "pressure_28_greedy"
+      ],
+      "c47f64b36feabbaec4ebc35e3696aa9e32dad905faed0934bf5070631d85d8b3": [
+        "pressure_28_conflict_sum_forced_d1_w1_q2",
+        "pressure_28_conflict_sum_forced_d2_w1_q2",
+        "pressure_28_conflict_sum_forced_d3_w1_q2"
+      ],
+      "9ff785ae4543282f2e5a2bde4218039b789e4779d7802ac20f6b20c9a657391d": [
+        "pressure_28_conflict_sum_forced_d1_w2_q2"
+      ],
+      "3b1d00f7c8baece1043a2830239e7420b1a189ad7feeec2d2503102de5ad1f97": [
+        "pressure_28_conflict_sum_forced_d1_w3_q2"
+      ],
+      "0b18fc6ad6db3e4174a7e85fa19a8e5ab8dd08cc78507833a87c75c835685590": [
+        "pressure_28_conflict_sum_forced_d1_w5_q2"
+      ],
+      "a3e8dad265775baa16247c4ac53b5c47b27fab0093ef3cddcb68727426965ec9": [
+        "pressure_28_conflict_sum_forced_d2_w2_q2"
+      ],
+      "d4a19d818075103c2c9f17be873fa7c2a049f360ec2639e721385d1833c90ed3": [
+        "pressure_28_conflict_sum_forced_d2_w3_q2"
+      ],
+      "5f0bd433ce3aa0797dd5864e55e40f9188c394ce096bbe58f643bcc19f1d0f3b": [
+        "pressure_28_conflict_sum_forced_d2_w5_q2"
+      ],
+      "bb4d90cc3c7935582e3113192f80291ce51de8e7fcf97141a0d8eefb1c1de374": [
+        "pressure_28_conflict_sum_forced_d3_w2_q2"
+      ],
+      "7e298af08d49435f7a3ed7c7047e55fc166841a2a0fa70324f835f8a717cab27": [
+        "pressure_28_conflict_sum_forced_d3_w3_q2"
+      ],
+      "4961e424f658248a4edcd42aa6103760b42bb07ca4ba277fb57a527648ee2f24": [
+        "pressure_28_conflict_sum_forced_d3_w5_q2"
+      ],
+      "5fb573f44210284a6f120d541e8eccbcb0b0a568c5c56c6274b3a9fe02c0ca08": [
+        "pressure_28_conflict_max_forced_d1_w1_q2",
+        "pressure_28_conflict_max_forced_d2_w1_q2",
+        "pressure_28_conflict_max_forced_d3_w1_q2"
+      ],
+      "e711694361d724cf4a0bd1200e55fa9855bde6245cd4323f20d5918c0d0db54a": [
+        "pressure_28_conflict_max_forced_d1_w2_q2"
+      ],
+      "87942fa3bffc93a73969025576ce2b99651080a0e8628a5e12b332d956a17691": [
+        "pressure_28_conflict_max_forced_d1_w3_q2",
+        "pressure_28_conflict_max_forced_d1_w5_q2"
+      ],
+      "b40e80bb0a6962471fe480430f2c5bc722b42fad4f18846447270165f8f95e80": [
+        "pressure_28_conflict_max_forced_d2_w2_q2"
+      ],
+      "5beba219d60e544a7a005dd84ac02d5a320f08358dcd52ba5ab05bf8edd5006d": [
+        "pressure_28_conflict_max_forced_d2_w3_q2",
+        "pressure_28_conflict_max_forced_d2_w5_q2"
+      ],
+      "1ef88c4c9a38f1a83c7b0b90bb94f1890b55d83b8cfe8f755d2b0a0bd01ac84d": [
+        "pressure_28_conflict_max_forced_d3_w2_q2"
+      ],
+      "ee0a079c1d1931455417a3a4aa47db16a4ad4e8bdc579371438b9d76e786d47c": [
+        "pressure_28_conflict_max_forced_d3_w3_q2"
+      ],
+      "cfa177e742efb0c5d93f07a062f1cad41bf599b32096bf8d939fdc1c95fb4cef": [
+        "pressure_28_conflict_max_forced_d3_w5_q2"
+      ]
+    },
+    "sum_max_same_code_cells": 0
+  }
+}

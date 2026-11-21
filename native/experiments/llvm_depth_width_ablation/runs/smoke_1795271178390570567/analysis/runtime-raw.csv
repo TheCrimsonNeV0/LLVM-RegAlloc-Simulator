@@ -1,0 +1,17 @@
+id,sample,returncode,repetitions,command,stdout,stderr,status,runtime_seconds,checksum
+pressure_6_conflict_sum_forced_d2_w3_q2,-2,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '599472']","0.049130174 10077036869378252595
+",,passed,0.049130174,10077036869378252595
+pressure_6_greedy,-2,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_greedy/program', '32', '599472']","0.049511236 10077036869378252595
+",,passed,0.049511236,10077036869378252595
+pressure_6_conflict_sum_forced_d2_w3_q2,-1,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '599472']","0.049446577 10077036869378252595
+",,passed,0.049446577,10077036869378252595
+pressure_6_greedy,-1,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_greedy/program', '32', '599472']","0.049763100 10077036869378252595
+",,passed,0.0497631,10077036869378252595
+pressure_6_conflict_sum_forced_d2_w3_q2,0,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '599472']","0.048863184 10077036869378252595
+",,passed,0.048863184,10077036869378252595
+pressure_6_greedy,0,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_greedy/program', '32', '599472']","0.049151106 10077036869378252595
+",,passed,0.049151106,10077036869378252595
+pressure_6_greedy,1,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_greedy/program', '32', '599472']","0.049816967 10077036869378252595
+",,passed,0.049816967,10077036869378252595
+pressure_6_conflict_sum_forced_d2_w3_q2,1,0,599472,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271178390570567/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '599472']","0.048862706 10077036869378252595
+",,passed,0.048862706,10077036869378252595

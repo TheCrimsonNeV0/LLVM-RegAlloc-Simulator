@@ -1,0 +1,10 @@
+{
+  "source_check_passed": true,
+  "complete_export_check_returncode": 2,
+  "generated_formatting_warnings_by_suffix": {
+    ".csv": 2212,
+    ".svg": 17130,
+    ".txt": 1
+  },
+  "note": "Retained generated CSV CRLF, Matplotlib SVG path spacing, and exported CMake cache EOF formatting. No raw observation was normalized or changed."
+}

@@ -1,0 +1,901 @@
+id,sample,returncode,repetitions,command,stdout,stderr,status,runtime_seconds,checksum
+pressure_6_conflict_sum_forced_d1_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.048048325 6976850219589437917
+",,passed,0.048048325,6976850219589437917
+pressure_28_conflict_max_forced_d3_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.047625972 8682044018417374672
+",,passed,0.047625972,8682044018417374672
+pressure_14_conflict_max_forced_d2_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.045632499 9578767056421388368
+",,passed,0.045632499,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.045244174 9578767056421388368
+",,passed,0.045244174,9578767056421388368
+pressure_28_conflict_sum_forced_d1_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.046385120 8682044018417374672
+",,passed,0.04638512,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.049130065 6976850219589437917
+",,passed,0.049130065,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.048130956 6976850219589437917
+",,passed,0.048130956,6976850219589437917
+pressure_14_conflict_max_forced_d2_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.045165330 9578767056421388368
+",,passed,0.04516533,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.044198453 9578767056421388368
+",,passed,0.044198453,9578767056421388368
+pressure_28_conflict_max_forced_d1_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.047767953 8682044018417374672
+",,passed,0.047767953,8682044018417374672
+pressure_28_conflict_max_forced_d2_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.046705253 8682044018417374672
+",,passed,0.046705253,8682044018417374672
+pressure_6_conflict_max_forced_d3_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.049671017 6976850219589437917
+",,passed,0.049671017,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.047270367 8682044018417374672
+",,passed,0.047270367,8682044018417374672
+pressure_6_conflict_max_forced_d3_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.049572340 6976850219589437917
+",,passed,0.04957234,6976850219589437917
+pressure_28_conflict_max_forced_d3_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.048026967 8682044018417374672
+",,passed,0.048026967,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.046519311 9578767056421388368
+",,passed,0.046519311,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.045445054 9578767056421388368
+",,passed,0.045445054,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.046847352 8682044018417374672
+",,passed,0.046847352,8682044018417374672
+pressure_14_greedy,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.048678555 9578767056421388368
+",,passed,0.048678555,9578767056421388368
+pressure_14_conflict_max_forced_d3_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.043826813 9578767056421388368
+",,passed,0.043826813,9578767056421388368
+pressure_14_conflict_max_forced_d1_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.047402596 9578767056421388368
+",,passed,0.047402596,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.045328132 9578767056421388368
+",,passed,0.045328132,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.044348524 9578767056421388368
+",,passed,0.044348524,9578767056421388368
+pressure_28_conflict_max_forced_d2_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.046166239 8682044018417374672
+",,passed,0.046166239,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.044662680 9578767056421388368
+",,passed,0.04466268,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.047973412 6976850219589437917
+",,passed,0.047973412,6976850219589437917
+pressure_14_conflict_max_forced_d1_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.044819749 9578767056421388368
+",,passed,0.044819749,9578767056421388368
+pressure_14_conflict_max_forced_d2_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.045531124 9578767056421388368
+",,passed,0.045531124,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.046080052 8682044018417374672
+",,passed,0.046080052,8682044018417374672
+pressure_6_conflict_max_forced_d1_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.049466454 6976850219589437917
+",,passed,0.049466454,6976850219589437917
+pressure_14_conflict_max_forced_d1_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.043643402 9578767056421388368
+",,passed,0.043643402,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.048201172 6976850219589437917
+",,passed,0.048201172,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.046292212 8682044018417374672
+",,passed,0.046292212,8682044018417374672
+pressure_28_conflict_max_forced_d1_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.050567550 8682044018417374672
+",,passed,0.05056755,8682044018417374672
+pressure_6_conflict_max_forced_d3_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.050593656 6976850219589437917
+",,passed,0.050593656,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w3_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.047244668 8682044018417374672
+",,passed,0.047244668,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.049793528 9578767056421388368
+",,passed,0.049793528,9578767056421388368
+pressure_6_conflict_max_forced_d2_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.048516173 6976850219589437917
+",,passed,0.048516173,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.046191510 8682044018417374672
+",,passed,0.04619151,8682044018417374672
+pressure_6_greedy,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.079169376 6976850219589437917
+",,passed,0.079169376,6976850219589437917
+pressure_28_greedy,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.094985807 8682044018417374672
+",,passed,0.094985807,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.059296385 9578767056421388368
+",,passed,0.059296385,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.045884559 9578767056421388368
+",,passed,0.045884559,9578767056421388368
+pressure_14_conflict_max_forced_d1_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.072661418 9578767056421388368
+",,passed,0.072661418,9578767056421388368
+pressure_6_conflict_max_forced_d1_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.048913187 6976850219589437917
+",,passed,0.048913187,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.048412215 6976850219589437917
+",,passed,0.048412215,6976850219589437917
+pressure_6_conflict_max_forced_d1_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.048250308 6976850219589437917
+",,passed,0.048250308,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.046553940 8682044018417374672
+",,passed,0.04655394,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.045450925 9578767056421388368
+",,passed,0.045450925,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.046444544 8682044018417374672
+",,passed,0.046444544,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.047596098 6976850219589437917
+",,passed,0.047596098,6976850219589437917
+pressure_14_conflict_max_forced_d3_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.044935030 9578767056421388368
+",,passed,0.04493503,9578767056421388368
+pressure_6_conflict_max_forced_d2_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.048170794 6976850219589437917
+",,passed,0.048170794,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.047990130 6976850219589437917
+",,passed,0.04799013,6976850219589437917
+pressure_28_conflict_max_forced_d1_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.047034319 8682044018417374672
+",,passed,0.047034319,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.048530139 6976850219589437917
+",,passed,0.048530139,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.092621815 8682044018417374672
+",,passed,0.092621815,8682044018417374672
+pressure_14_conflict_max_forced_d3_w3_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.060849137 9578767056421388368
+",,passed,0.060849137,9578767056421388368
+pressure_6_conflict_sum_forced_d1_w3_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.048752707 6976850219589437917
+",,passed,0.048752707,6976850219589437917
+pressure_28_conflict_max_forced_d1_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.046703798 8682044018417374672
+",,passed,0.046703798,8682044018417374672
+pressure_28_conflict_max_forced_d2_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.047593727 8682044018417374672
+",,passed,0.047593727,8682044018417374672
+pressure_28_conflict_max_forced_d2_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.064484098 8682044018417374672
+",,passed,0.064484098,8682044018417374672
+pressure_6_conflict_max_forced_d1_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.049075785 6976850219589437917
+",,passed,0.049075785,6976850219589437917
+pressure_6_conflict_max_forced_d3_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.047875345 6976850219589437917
+",,passed,0.047875345,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.046033335 8682044018417374672
+",,passed,0.046033335,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w1_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.045732473 8682044018417374672
+",,passed,0.045732473,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w1_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.044953912 9578767056421388368
+",,passed,0.044953912,9578767056421388368
+pressure_14_conflict_max_forced_d3_w2_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.043564476 9578767056421388368
+",,passed,0.043564476,9578767056421388368
+pressure_6_conflict_max_forced_d2_w1_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.048021653 6976850219589437917
+",,passed,0.048021653,6976850219589437917
+pressure_14_conflict_max_forced_d2_w5_q2,-2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.046153552 9578767056421388368
+",,passed,0.046153552,9578767056421388368
+pressure_28_conflict_max_forced_d3_w2_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.046969760 8682044018417374672
+",,passed,0.04696976,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.048174747 6976850219589437917
+",,passed,0.048174747,6976850219589437917
+pressure_6_conflict_max_forced_d2_w5_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.048474360 6976850219589437917
+",,passed,0.04847436,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w2_q2,-2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.048665356 6976850219589437917
+",,passed,0.048665356,6976850219589437917
+pressure_28_conflict_max_forced_d3_w5_q2,-2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.047679213 8682044018417374672
+",,passed,0.047679213,8682044018417374672
+pressure_28_conflict_max_forced_d3_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.053814501 8682044018417374672
+",,passed,0.053814501,8682044018417374672
+pressure_14_conflict_max_forced_d3_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.085028097 9578767056421388368
+",,passed,0.085028097,9578767056421388368
+pressure_6_conflict_max_forced_d1_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.075067755 6976850219589437917
+",,passed,0.075067755,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.091812238 8682044018417374672
+",,passed,0.091812238,8682044018417374672
+pressure_28_conflict_max_forced_d3_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.094662418 8682044018417374672
+",,passed,0.094662418,8682044018417374672
+pressure_28_conflict_max_forced_d3_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.047947066 8682044018417374672
+",,passed,0.047947066,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.049699593 6976850219589437917
+",,passed,0.049699593,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.049635119 6976850219589437917
+",,passed,0.049635119,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.046679611 9578767056421388368
+",,passed,0.046679611,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.049581439 6976850219589437917
+",,passed,0.049581439,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.046804701 9578767056421388368
+",,passed,0.046804701,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.046023417 9578767056421388368
+",,passed,0.046023417,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.045172675 9578767056421388368
+",,passed,0.045172675,9578767056421388368
+pressure_6_conflict_max_forced_d2_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.048438031 6976850219589437917
+",,passed,0.048438031,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.048862567 6976850219589437917
+",,passed,0.048862567,6976850219589437917
+pressure_6_greedy,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.050127408 6976850219589437917
+",,passed,0.050127408,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.046744599 8682044018417374672
+",,passed,0.046744599,8682044018417374672
+pressure_28_conflict_max_forced_d2_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.051560974 8682044018417374672
+",,passed,0.051560974,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.054669218 8682044018417374672
+",,passed,0.054669218,8682044018417374672
+pressure_14_conflict_max_forced_d1_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.044376930 9578767056421388368
+",,passed,0.04437693,9578767056421388368
+pressure_6_conflict_sum_forced_d1_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.047665437 6976850219589437917
+",,passed,0.047665437,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.046482014 8682044018417374672
+",,passed,0.046482014,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.048349082 6976850219589437917
+",,passed,0.048349082,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.050495916 8682044018417374672
+",,passed,0.050495916,8682044018417374672
+pressure_14_conflict_max_forced_d2_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.056161824 9578767056421388368
+",,passed,0.056161824,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.046806149 8682044018417374672
+",,passed,0.046806149,8682044018417374672
+pressure_28_conflict_max_forced_d1_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.047117439 8682044018417374672
+",,passed,0.047117439,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.048247138 6976850219589437917
+",,passed,0.048247138,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.047938325 6976850219589437917
+",,passed,0.047938325,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.047644465 6976850219589437917
+",,passed,0.047644465,6976850219589437917
+pressure_28_conflict_max_forced_d2_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.046388974 8682044018417374672
+",,passed,0.046388974,8682044018417374672
+pressure_14_conflict_max_forced_d2_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.044561307 9578767056421388368
+",,passed,0.044561307,9578767056421388368
+pressure_6_conflict_max_forced_d1_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.049603500 6976850219589437917
+",,passed,0.0496035,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.045761372 8682044018417374672
+",,passed,0.045761372,8682044018417374672
+pressure_6_conflict_max_forced_d1_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.051346706 6976850219589437917
+",,passed,0.051346706,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.049248465 6976850219589437917
+",,passed,0.049248465,6976850219589437917
+pressure_14_conflict_max_forced_d1_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.045323898 9578767056421388368
+",,passed,0.045323898,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.051653099 8682044018417374672
+",,passed,0.051653099,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.052362140 9578767056421388368
+",,passed,0.05236214,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.048422971 6976850219589437917
+",,passed,0.048422971,6976850219589437917
+pressure_14_conflict_max_forced_d3_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.043693900 9578767056421388368
+",,passed,0.0436939,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.045720071 9578767056421388368
+",,passed,0.045720071,9578767056421388368
+pressure_14_conflict_max_forced_d3_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.044976977 9578767056421388368
+",,passed,0.044976977,9578767056421388368
+pressure_14_conflict_max_forced_d1_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.044683720 9578767056421388368
+",,passed,0.04468372,9578767056421388368
+pressure_6_conflict_max_forced_d1_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.053063037 6976850219589437917
+",,passed,0.053063037,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.048091538 8682044018417374672
+",,passed,0.048091538,8682044018417374672
+pressure_6_conflict_max_forced_d3_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.050057179 6976850219589437917
+",,passed,0.050057179,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.047985987 6976850219589437917
+",,passed,0.047985987,6976850219589437917
+pressure_14_conflict_max_forced_d2_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.044805427 9578767056421388368
+",,passed,0.044805427,9578767056421388368
+pressure_28_conflict_sum_forced_d1_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.046256823 8682044018417374672
+",,passed,0.046256823,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.044879860 9578767056421388368
+",,passed,0.04487986,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.044301012 9578767056421388368
+",,passed,0.044301012,9578767056421388368
+pressure_6_conflict_max_forced_d2_w5_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.047674875 6976850219589437917
+",,passed,0.047674875,6976850219589437917
+pressure_28_conflict_max_forced_d2_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.047476415 8682044018417374672
+",,passed,0.047476415,8682044018417374672
+pressure_28_conflict_max_forced_d3_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.046929818 8682044018417374672
+",,passed,0.046929818,8682044018417374672
+pressure_28_conflict_max_forced_d1_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.047406766 8682044018417374672
+",,passed,0.047406766,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.054150049 8682044018417374672
+",,passed,0.054150049,8682044018417374672
+pressure_28_conflict_max_forced_d2_w2_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.047826101 8682044018417374672
+",,passed,0.047826101,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w1_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.045601710 9578767056421388368
+",,passed,0.04560171,9578767056421388368
+pressure_6_conflict_max_forced_d2_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.048845624 6976850219589437917
+",,passed,0.048845624,6976850219589437917
+pressure_28_conflict_max_forced_d1_w5_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.048199409 8682044018417374672
+",,passed,0.048199409,8682044018417374672
+pressure_14_greedy,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.049202968 9578767056421388368
+",,passed,0.049202968,9578767056421388368
+pressure_28_conflict_max_forced_d1_w1_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.047097475 8682044018417374672
+",,passed,0.047097475,8682044018417374672
+pressure_6_conflict_max_forced_d3_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.049016227 6976850219589437917
+",,passed,0.049016227,6976850219589437917
+pressure_14_conflict_max_forced_d3_w5_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.043067373 9578767056421388368
+",,passed,0.043067373,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w3_q2,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.046924728 8682044018417374672
+",,passed,0.046924728,8682044018417374672
+pressure_6_conflict_max_forced_d3_w2_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.049951115 6976850219589437917
+",,passed,0.049951115,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.045734767 9578767056421388368
+",,passed,0.045734767,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.044397299 9578767056421388368
+",,passed,0.044397299,9578767056421388368
+pressure_28_greedy,-1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.047368186 8682044018417374672
+",,passed,0.047368186,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.044364491 9578767056421388368
+",,passed,0.044364491,9578767056421388368
+pressure_14_conflict_max_forced_d2_w3_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.044761300 9578767056421388368
+",,passed,0.0447613,9578767056421388368
+pressure_6_conflict_max_forced_d3_w3_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.048342048 6976850219589437917
+",,passed,0.048342048,6976850219589437917
+pressure_6_conflict_max_forced_d2_w1_q2,-1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.048476460 6976850219589437917
+",,passed,0.04847646,6976850219589437917
+pressure_14_conflict_max_forced_d1_w2_q2,-1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.042341819 9578767056421388368
+",,passed,0.042341819,9578767056421388368
+pressure_28_conflict_max_forced_d1_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.047364268 8682044018417374672
+",,passed,0.047364268,8682044018417374672
+pressure_14_conflict_max_forced_d3_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.044102759 9578767056421388368
+",,passed,0.044102759,9578767056421388368
+pressure_6_conflict_max_forced_d2_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.047649876 6976850219589437917
+",,passed,0.047649876,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.048165652 6976850219589437917
+",,passed,0.048165652,6976850219589437917
+pressure_28_conflict_max_forced_d1_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.047977705 8682044018417374672
+",,passed,0.047977705,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.048475321 8682044018417374672
+",,passed,0.048475321,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.046533741 8682044018417374672
+",,passed,0.046533741,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.044723426 9578767056421388368
+",,passed,0.044723426,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.048939425 6976850219589437917
+",,passed,0.048939425,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.048076403 6976850219589437917
+",,passed,0.048076403,6976850219589437917
+pressure_6_conflict_max_forced_d1_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.050835975 6976850219589437917
+",,passed,0.050835975,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.046511532 9578767056421388368
+",,passed,0.046511532,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.045607733 9578767056421388368
+",,passed,0.045607733,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.047684214 6976850219589437917
+",,passed,0.047684214,6976850219589437917
+pressure_14_conflict_max_forced_d3_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.044891850 9578767056421388368
+",,passed,0.04489185,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.044318278 9578767056421388368
+",,passed,0.044318278,9578767056421388368
+pressure_28_conflict_max_forced_d1_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.046394473 8682044018417374672
+",,passed,0.046394473,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.045442091 8682044018417374672
+",,passed,0.045442091,8682044018417374672
+pressure_14_conflict_max_forced_d3_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.042332659 9578767056421388368
+",,passed,0.042332659,9578767056421388368
+pressure_14_conflict_max_forced_d1_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.043891381 9578767056421388368
+",,passed,0.043891381,9578767056421388368
+pressure_6_conflict_sum_forced_d1_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.048357364 6976850219589437917
+",,passed,0.048357364,6976850219589437917
+pressure_14_conflict_max_forced_d2_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.044503546 9578767056421388368
+",,passed,0.044503546,9578767056421388368
+pressure_28_conflict_max_forced_d3_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.046882402 8682044018417374672
+",,passed,0.046882402,8682044018417374672
+pressure_6_conflict_max_forced_d1_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.048575395 6976850219589437917
+",,passed,0.048575395,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.046838305 8682044018417374672
+",,passed,0.046838305,8682044018417374672
+pressure_6_conflict_max_forced_d2_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.047675663 6976850219589437917
+",,passed,0.047675663,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.047959597 6976850219589437917
+",,passed,0.047959597,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.045015649 9578767056421388368
+",,passed,0.045015649,9578767056421388368
+pressure_28_conflict_max_forced_d1_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.047950777 8682044018417374672
+",,passed,0.047950777,8682044018417374672
+pressure_14_greedy,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.050447177 9578767056421388368
+",,passed,0.050447177,9578767056421388368
+pressure_14_conflict_max_forced_d2_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.045260293 9578767056421388368
+",,passed,0.045260293,9578767056421388368
+pressure_28_conflict_max_forced_d2_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.046770588 8682044018417374672
+",,passed,0.046770588,8682044018417374672
+pressure_28_conflict_max_forced_d2_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.046956298 8682044018417374672
+",,passed,0.046956298,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.045466582 9578767056421388368
+",,passed,0.045466582,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.047352475 8682044018417374672
+",,passed,0.047352475,8682044018417374672
+pressure_6_conflict_max_forced_d2_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.049572327 6976850219589437917
+",,passed,0.049572327,6976850219589437917
+pressure_14_conflict_max_forced_d1_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.044036486 9578767056421388368
+",,passed,0.044036486,9578767056421388368
+pressure_28_conflict_max_forced_d3_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.046736793 8682044018417374672
+",,passed,0.046736793,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.044932246 9578767056421388368
+",,passed,0.044932246,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.048616889 6976850219589437917
+",,passed,0.048616889,6976850219589437917
+pressure_6_greedy,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.049062020 6976850219589437917
+",,passed,0.04906202,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.045419477 8682044018417374672
+",,passed,0.045419477,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.044757179 9578767056421388368
+",,passed,0.044757179,9578767056421388368
+pressure_28_conflict_sum_forced_d1_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.046314587 8682044018417374672
+",,passed,0.046314587,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.044966696 9578767056421388368
+",,passed,0.044966696,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.045305468 9578767056421388368
+",,passed,0.045305468,9578767056421388368
+pressure_6_conflict_sum_forced_d1_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.048054663 6976850219589437917
+",,passed,0.048054663,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.047930626 6976850219589437917
+",,passed,0.047930626,6976850219589437917
+pressure_28_conflict_max_forced_d2_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.046231872 8682044018417374672
+",,passed,0.046231872,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.048448351 6976850219589437917
+",,passed,0.048448351,6976850219589437917
+pressure_14_conflict_max_forced_d1_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.047447303 9578767056421388368
+",,passed,0.047447303,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.046259748 8682044018417374672
+",,passed,0.046259748,8682044018417374672
+pressure_6_conflict_max_forced_d3_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.048310190 6976850219589437917
+",,passed,0.04831019,6976850219589437917
+pressure_6_conflict_max_forced_d3_w1_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.052075298 6976850219589437917
+",,passed,0.052075298,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w1_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.046605529 8682044018417374672
+",,passed,0.046605529,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.046698094 8682044018417374672
+",,passed,0.046698094,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w1_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.045070366 9578767056421388368
+",,passed,0.045070366,9578767056421388368
+pressure_14_conflict_max_forced_d1_w2_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.043495488 9578767056421388368
+",,passed,0.043495488,9578767056421388368
+pressure_14_conflict_max_forced_d2_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.045086229 9578767056421388368
+",,passed,0.045086229,9578767056421388368
+pressure_28_conflict_max_forced_d3_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.047685003 8682044018417374672
+",,passed,0.047685003,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w5_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.048367109 8682044018417374672
+",,passed,0.048367109,8682044018417374672
+pressure_14_conflict_max_forced_d2_w5_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.046426320 9578767056421388368
+",,passed,0.04642632,9578767056421388368
+pressure_28_greedy,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.047371129 8682044018417374672
+",,passed,0.047371129,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.048014614 6976850219589437917
+",,passed,0.048014614,6976850219589437917
+pressure_6_conflict_max_forced_d1_w2_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.048007594 6976850219589437917
+",,passed,0.048007594,6976850219589437917
+pressure_14_conflict_max_forced_d3_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.044012250 9578767056421388368
+",,passed,0.04401225,9578767056421388368
+pressure_28_conflict_max_forced_d2_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.047266500 8682044018417374672
+",,passed,0.0472665,8682044018417374672
+pressure_6_conflict_max_forced_d3_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.050265244 6976850219589437917
+",,passed,0.050265244,6976850219589437917
+pressure_6_conflict_max_forced_d2_w5_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.047872057 6976850219589437917
+",,passed,0.047872057,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w3_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.046575210 8682044018417374672
+",,passed,0.04657521,8682044018417374672
+pressure_6_conflict_max_forced_d3_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.047657232 6976850219589437917
+",,passed,0.047657232,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.048262160 6976850219589437917
+",,passed,0.04826216,6976850219589437917
+pressure_14_conflict_sum_forced_d1_w3_q2,0,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.044355192 9578767056421388368
+",,passed,0.044355192,9578767056421388368
+pressure_6_conflict_max_forced_d1_w3_q2,0,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.050009149 6976850219589437917
+",,passed,0.050009149,6976850219589437917
+pressure_28_conflict_max_forced_d3_w2_q2,0,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.049744473 8682044018417374672
+",,passed,0.049744473,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.048085297 9578767056421388368
+",,passed,0.048085297,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.074678274 6976850219589437917
+",,passed,0.074678274,6976850219589437917
+pressure_6_conflict_max_forced_d1_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.049802661 6976850219589437917
+",,passed,0.049802661,6976850219589437917
+pressure_6_conflict_max_forced_d2_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.048937695 6976850219589437917
+",,passed,0.048937695,6976850219589437917
+pressure_14_conflict_max_forced_d2_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.045648305 9578767056421388368
+",,passed,0.045648305,9578767056421388368
+pressure_14_conflict_max_forced_d3_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.046108648 9578767056421388368
+",,passed,0.046108648,9578767056421388368
+pressure_28_conflict_max_forced_d2_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.046608253 8682044018417374672
+",,passed,0.046608253,8682044018417374672
+pressure_14_conflict_max_forced_d2_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.044990393 9578767056421388368
+",,passed,0.044990393,9578767056421388368
+pressure_6_conflict_max_forced_d1_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.049335425 6976850219589437917
+",,passed,0.049335425,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.044910477 9578767056421388368
+",,passed,0.044910477,9578767056421388368
+pressure_6_conflict_max_forced_d3_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.050827629 6976850219589437917
+",,passed,0.050827629,6976850219589437917
+pressure_14_conflict_max_forced_d2_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.045283335 9578767056421388368
+",,passed,0.045283335,9578767056421388368
+pressure_28_conflict_max_forced_d1_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.046596580 8682044018417374672
+",,passed,0.04659658,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.047994592 6976850219589437917
+",,passed,0.047994592,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.046415386 8682044018417374672
+",,passed,0.046415386,8682044018417374672
+pressure_6_conflict_max_forced_d2_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.048905851 6976850219589437917
+",,passed,0.048905851,6976850219589437917
+pressure_28_greedy,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.047488169 8682044018417374672
+",,passed,0.047488169,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.046621490 8682044018417374672
+",,passed,0.04662149,8682044018417374672
+pressure_28_conflict_max_forced_d3_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.047891293 8682044018417374672
+",,passed,0.047891293,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.051004458 6976850219589437917
+",,passed,0.051004458,6976850219589437917
+pressure_14_conflict_max_forced_d2_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.047017637 9578767056421388368
+",,passed,0.047017637,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.044999106 9578767056421388368
+",,passed,0.044999106,9578767056421388368
+pressure_6_conflict_max_forced_d1_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.047990969 6976850219589437917
+",,passed,0.047990969,6976850219589437917
+pressure_6_conflict_max_forced_d2_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.048821556 6976850219589437917
+",,passed,0.048821556,6976850219589437917
+pressure_28_conflict_max_forced_d1_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.048286858 8682044018417374672
+",,passed,0.048286858,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.046853224 8682044018417374672
+",,passed,0.046853224,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.047549705 6976850219589437917
+",,passed,0.047549705,6976850219589437917
+pressure_14_conflict_sum_forced_d1_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.044394018 9578767056421388368
+",,passed,0.044394018,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.045827025 8682044018417374672
+",,passed,0.045827025,8682044018417374672
+pressure_14_conflict_max_forced_d1_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.044220500 9578767056421388368
+",,passed,0.0442205,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.045372550 9578767056421388368
+",,passed,0.04537255,9578767056421388368
+pressure_28_conflict_max_forced_d1_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.047134157 8682044018417374672
+",,passed,0.047134157,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.046811513 8682044018417374672
+",,passed,0.046811513,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.045261532 9578767056421388368
+",,passed,0.045261532,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.045272182 9578767056421388368
+",,passed,0.045272182,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.047889050 6976850219589437917
+",,passed,0.04788905,6976850219589437917
+pressure_14_greedy,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.047926919 9578767056421388368
+",,passed,0.047926919,9578767056421388368
+pressure_28_conflict_max_forced_d3_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.046784296 8682044018417374672
+",,passed,0.046784296,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.045002921 9578767056421388368
+",,passed,0.045002921,9578767056421388368
+pressure_28_conflict_max_forced_d2_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.047243059 8682044018417374672
+",,passed,0.047243059,8682044018417374672
+pressure_6_conflict_max_forced_d2_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.047711346 6976850219589437917
+",,passed,0.047711346,6976850219589437917
+pressure_14_conflict_sum_forced_d1_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.044826086 9578767056421388368
+",,passed,0.044826086,9578767056421388368
+pressure_6_conflict_max_forced_d3_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.047566771 6976850219589437917
+",,passed,0.047566771,6976850219589437917
+pressure_14_conflict_max_forced_d3_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.042770014 9578767056421388368
+",,passed,0.042770014,9578767056421388368
+pressure_6_conflict_sum_forced_d1_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.057639034 6976850219589437917
+",,passed,0.057639034,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.047557044 6976850219589437917
+",,passed,0.047557044,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w5_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.046557917 9578767056421388368
+",,passed,0.046557917,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.045525471 9578767056421388368
+",,passed,0.045525471,9578767056421388368
+pressure_14_conflict_max_forced_d1_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.042968804 9578767056421388368
+",,passed,0.042968804,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.045885809 8682044018417374672
+",,passed,0.045885809,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.048684117 6976850219589437917
+",,passed,0.048684117,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.045459831 8682044018417374672
+",,passed,0.045459831,8682044018417374672
+pressure_14_conflict_max_forced_d1_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.044635242 9578767056421388368
+",,passed,0.044635242,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.047547604 6976850219589437917
+",,passed,0.047547604,6976850219589437917
+pressure_14_conflict_max_forced_d1_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.043472686 9578767056421388368
+",,passed,0.043472686,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.048066306 6976850219589437917
+",,passed,0.048066306,6976850219589437917
+pressure_6_conflict_max_forced_d3_w1_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.047690719 6976850219589437917
+",,passed,0.047690719,6976850219589437917
+pressure_14_conflict_max_forced_d3_w2_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.043240815 9578767056421388368
+",,passed,0.043240815,9578767056421388368
+pressure_28_conflict_max_forced_d1_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.046676916 8682044018417374672
+",,passed,0.046676916,8682044018417374672
+pressure_28_conflict_max_forced_d2_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.046253835 8682044018417374672
+",,passed,0.046253835,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.046408272 8682044018417374672
+",,passed,0.046408272,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w1_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.045388085 9578767056421388368
+",,passed,0.045388085,9578767056421388368
+pressure_6_greedy,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.048901585 6976850219589437917
+",,passed,0.048901585,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.046258321 8682044018417374672
+",,passed,0.046258321,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.048685648 6976850219589437917
+",,passed,0.048685648,6976850219589437917
+pressure_14_conflict_max_forced_d3_w3_q2,1,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.044067394 9578767056421388368
+",,passed,0.044067394,9578767056421388368
+pressure_6_conflict_max_forced_d1_w3_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.049259348 6976850219589437917
+",,passed,0.049259348,6976850219589437917
+pressure_28_conflict_max_forced_d3_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.046534337 8682044018417374672
+",,passed,0.046534337,8682044018417374672
+pressure_6_conflict_max_forced_d3_w2_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.048089045 6976850219589437917
+",,passed,0.048089045,6976850219589437917
+pressure_28_conflict_max_forced_d3_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.047299302 8682044018417374672
+",,passed,0.047299302,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w5_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.046291551 8682044018417374672
+",,passed,0.046291551,8682044018417374672
+pressure_28_conflict_max_forced_d2_w3_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.047092448 8682044018417374672
+",,passed,0.047092448,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w1_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.046532052 8682044018417374672
+",,passed,0.046532052,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w2_q2,1,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.046276160 8682044018417374672
+",,passed,0.04627616,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w5_q2,1,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.047962032 6976850219589437917
+",,passed,0.047962032,6976850219589437917
+pressure_6_conflict_max_forced_d2_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.047977081 6976850219589437917
+",,passed,0.047977081,6976850219589437917
+pressure_14_conflict_sum_forced_d1_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.045277980 9578767056421388368
+",,passed,0.04527798,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.045512484 8682044018417374672
+",,passed,0.045512484,8682044018417374672
+pressure_28_conflict_max_forced_d2_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.048035067 8682044018417374672
+",,passed,0.048035067,8682044018417374672
+pressure_6_conflict_max_forced_d3_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.049373198 6976850219589437917
+",,passed,0.049373198,6976850219589437917
+pressure_28_conflict_max_forced_d3_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.048656518 8682044018417374672
+",,passed,0.048656518,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.047661443 8682044018417374672
+",,passed,0.047661443,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.047956692 6976850219589437917
+",,passed,0.047956692,6976850219589437917
+pressure_28_conflict_max_forced_d2_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.046889146 8682044018417374672
+",,passed,0.046889146,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.049411834 6976850219589437917
+",,passed,0.049411834,6976850219589437917
+pressure_14_greedy,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.049346586 9578767056421388368
+",,passed,0.049346586,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.045730115 9578767056421388368
+",,passed,0.045730115,9578767056421388368
+pressure_6_conflict_max_forced_d2_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.047617113 6976850219589437917
+",,passed,0.047617113,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.045506426 9578767056421388368
+",,passed,0.045506426,9578767056421388368
+pressure_14_conflict_max_forced_d3_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.042817511 9578767056421388368
+",,passed,0.042817511,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.054623557 9578767056421388368
+",,passed,0.054623557,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.045616088 9578767056421388368
+",,passed,0.045616088,9578767056421388368
+pressure_28_conflict_max_forced_d1_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.049079754 8682044018417374672
+",,passed,0.049079754,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.046997538 8682044018417374672
+",,passed,0.046997538,8682044018417374672
+pressure_14_conflict_max_forced_d2_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.047867615 9578767056421388368
+",,passed,0.047867615,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.048481962 6976850219589437917
+",,passed,0.048481962,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.049311910 6976850219589437917
+",,passed,0.04931191,6976850219589437917
+pressure_6_conflict_max_forced_d2_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.048287824 6976850219589437917
+",,passed,0.048287824,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.045807258 9578767056421388368
+",,passed,0.045807258,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.046119094 8682044018417374672
+",,passed,0.046119094,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.045934139 9578767056421388368
+",,passed,0.045934139,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.046066042 9578767056421388368
+",,passed,0.046066042,9578767056421388368
+pressure_28_conflict_max_forced_d1_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.049197893 8682044018417374672
+",,passed,0.049197893,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.045227888 9578767056421388368
+",,passed,0.045227888,9578767056421388368
+pressure_6_conflict_max_forced_d1_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.050362978 6976850219589437917
+",,passed,0.050362978,6976850219589437917
+pressure_28_conflict_max_forced_d3_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.047903180 8682044018417374672
+",,passed,0.04790318,8682044018417374672
+pressure_6_conflict_max_forced_d3_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.048234896 6976850219589437917
+",,passed,0.048234896,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.046015911 8682044018417374672
+",,passed,0.046015911,8682044018417374672
+pressure_14_conflict_max_forced_d2_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.045765431 9578767056421388368
+",,passed,0.045765431,9578767056421388368
+pressure_6_conflict_max_forced_d1_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.049939808 6976850219589437917
+",,passed,0.049939808,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.049288881 6976850219589437917
+",,passed,0.049288881,6976850219589437917
+pressure_14_conflict_max_forced_d1_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.046410719 9578767056421388368
+",,passed,0.046410719,9578767056421388368
+pressure_6_conflict_max_forced_d1_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.049333564 6976850219589437917
+",,passed,0.049333564,6976850219589437917
+pressure_14_conflict_max_forced_d1_w5_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.046096437 9578767056421388368
+",,passed,0.046096437,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.046279377 8682044018417374672
+",,passed,0.046279377,8682044018417374672
+pressure_14_conflict_max_forced_d1_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.043945847 9578767056421388368
+",,passed,0.043945847,9578767056421388368
+pressure_28_conflict_max_forced_d3_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.047464770 8682044018417374672
+",,passed,0.04746477,8682044018417374672
+pressure_28_conflict_max_forced_d2_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.047209256 8682044018417374672
+",,passed,0.047209256,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.049468568 6976850219589437917
+",,passed,0.049468568,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.047456217 8682044018417374672
+",,passed,0.047456217,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.048752891 6976850219589437917
+",,passed,0.048752891,6976850219589437917
+pressure_6_conflict_max_forced_d3_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.051344511 6976850219589437917
+",,passed,0.051344511,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.046223349 9578767056421388368
+",,passed,0.046223349,9578767056421388368
+pressure_14_conflict_max_forced_d3_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.046215724 9578767056421388368
+",,passed,0.046215724,9578767056421388368
+pressure_28_conflict_sum_forced_d2_w5_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.046910045 8682044018417374672
+",,passed,0.046910045,8682044018417374672
+pressure_6_greedy,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.050338274 6976850219589437917
+",,passed,0.050338274,6976850219589437917
+pressure_28_conflict_max_forced_d2_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.047599431 8682044018417374672
+",,passed,0.047599431,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.048410751 6976850219589437917
+",,passed,0.048410751,6976850219589437917
+pressure_6_conflict_sum_forced_d3_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.048787523 6976850219589437917
+",,passed,0.048787523,6976850219589437917
+pressure_14_conflict_max_forced_d2_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.044833289 9578767056421388368
+",,passed,0.044833289,9578767056421388368
+pressure_28_conflict_sum_forced_d1_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.046854752 8682044018417374672
+",,passed,0.046854752,8682044018417374672
+pressure_28_greedy,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.048441886 8682044018417374672
+",,passed,0.048441886,8682044018417374672
+pressure_14_conflict_max_forced_d3_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.044318066 9578767056421388368
+",,passed,0.044318066,9578767056421388368
+pressure_6_conflict_max_forced_d1_w3_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.049625523 6976850219589437917
+",,passed,0.049625523,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w3_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.047138856 8682044018417374672
+",,passed,0.047138856,8682044018417374672
+pressure_6_conflict_max_forced_d3_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.048301108 6976850219589437917
+",,passed,0.048301108,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w1_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.049105894 6976850219589437917
+",,passed,0.049105894,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w2_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.047504530 6976850219589437917
+",,passed,0.04750453,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.047057682 8682044018417374672
+",,passed,0.047057682,8682044018417374672
+pressure_14_conflict_max_forced_d1_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.044617958 9578767056421388368
+",,passed,0.044617958,9578767056421388368
+pressure_14_conflict_max_forced_d3_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.043692468 9578767056421388368
+",,passed,0.043692468,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.046945078 8682044018417374672
+",,passed,0.046945078,8682044018417374672
+pressure_28_conflict_max_forced_d3_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.047773285 8682044018417374672
+",,passed,0.047773285,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.048861692 6976850219589437917
+",,passed,0.048861692,6976850219589437917
+pressure_14_conflict_max_forced_d2_w1_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.045200699 9578767056421388368
+",,passed,0.045200699,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w3_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.045824190 9578767056421388368
+",,passed,0.04582419,9578767056421388368
+pressure_6_conflict_max_forced_d2_w5_q2,2,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.049645092 6976850219589437917
+",,passed,0.049645092,6976850219589437917
+pressure_28_conflict_max_forced_d1_w1_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.048337026 8682044018417374672
+",,passed,0.048337026,8682044018417374672
+pressure_28_conflict_max_forced_d1_w2_q2,2,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.048742958 8682044018417374672
+",,passed,0.048742958,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w2_q2,2,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.046005692 9578767056421388368
+",,passed,0.046005692,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w3_q2/program', '32', '598864']","0.048089042 6976850219589437917
+",,passed,0.048089042,6976850219589437917
+pressure_6_conflict_max_forced_d1_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w1_q2/program', '32', '598864']","0.048184789 6976850219589437917
+",,passed,0.048184789,6976850219589437917
+pressure_6_conflict_max_forced_d1_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w2_q2/program', '32', '598864']","0.048242552 6976850219589437917
+",,passed,0.048242552,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w1_q2/program', '32', '598864']","0.048117391 6976850219589437917
+",,passed,0.048117391,6976850219589437917
+pressure_28_conflict_max_forced_d3_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w3_q2/program', '32', '155856']","0.047220823 8682044018417374672
+",,passed,0.047220823,8682044018417374672
+pressure_28_conflict_max_forced_d2_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w3_q2/program', '32', '155856']","0.047876380 8682044018417374672
+",,passed,0.04787638,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w1_q2/program', '32', '155856']","0.046880387 8682044018417374672
+",,passed,0.046880387,8682044018417374672
+pressure_6_conflict_max_forced_d2_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w1_q2/program', '32', '598864']","0.047853384 6976850219589437917
+",,passed,0.047853384,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w3_q2/program', '32', '155856']","0.046637886 8682044018417374672
+",,passed,0.046637886,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w2_q2/program', '32', '155856']","0.045520084 8682044018417374672
+",,passed,0.045520084,8682044018417374672
+pressure_28_conflict_max_forced_d3_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w2_q2/program', '32', '155856']","0.048656405 8682044018417374672
+",,passed,0.048656405,8682044018417374672
+pressure_6_conflict_max_forced_d1_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w5_q2/program', '32', '598864']","0.051737554 6976850219589437917
+",,passed,0.051737554,6976850219589437917
+pressure_6_conflict_max_forced_d3_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w5_q2/program', '32', '598864']","0.052545753 6976850219589437917
+",,passed,0.052545753,6976850219589437917
+pressure_14_conflict_max_forced_d1_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w1_q2/program', '32', '335104']","0.051911116 9578767056421388368
+",,passed,0.051911116,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w3_q2/program', '32', '335104']","0.046273245 9578767056421388368
+",,passed,0.046273245,9578767056421388368
+pressure_6_conflict_max_forced_d1_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d1_w3_q2/program', '32', '598864']","0.050737539 6976850219589437917
+",,passed,0.050737539,6976850219589437917
+pressure_28_conflict_sum_forced_d3_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w1_q2/program', '32', '155856']","0.046872377 8682044018417374672
+",,passed,0.046872377,8682044018417374672
+pressure_28_conflict_max_forced_d1_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w5_q2/program', '32', '155856']","0.048450302 8682044018417374672
+",,passed,0.048450302,8682044018417374672
+pressure_14_conflict_sum_forced_d2_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w5_q2/program', '32', '335104']","0.052211447 9578767056421388368
+",,passed,0.052211447,9578767056421388368
+pressure_28_conflict_max_forced_d2_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w1_q2/program', '32', '155856']","0.047241416 8682044018417374672
+",,passed,0.047241416,8682044018417374672
+pressure_6_conflict_sum_forced_d2_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w3_q2/program', '32', '598864']","0.047821139 6976850219589437917
+",,passed,0.047821139,6976850219589437917
+pressure_14_conflict_max_forced_d1_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w3_q2/program', '32', '335104']","0.044196315 9578767056421388368
+",,passed,0.044196315,9578767056421388368
+pressure_28_conflict_sum_forced_d3_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w5_q2/program', '32', '155856']","0.047118534 8682044018417374672
+",,passed,0.047118534,8682044018417374672
+pressure_28_conflict_sum_forced_d3_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d3_w2_q2/program', '32', '155856']","0.046472046 8682044018417374672
+",,passed,0.046472046,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w5_q2/program', '32', '598864']","0.049383553 6976850219589437917
+",,passed,0.049383553,6976850219589437917
+pressure_14_conflict_max_forced_d2_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w1_q2/program', '32', '335104']","0.048845495 9578767056421388368
+",,passed,0.048845495,9578767056421388368
+pressure_6_conflict_max_forced_d3_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w2_q2/program', '32', '598864']","0.049672721 6976850219589437917
+",,passed,0.049672721,6976850219589437917
+pressure_14_conflict_max_forced_d3_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w3_q2/program', '32', '335104']","0.044421272 9578767056421388368
+",,passed,0.044421272,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w1_q2/program', '32', '598864']","0.048934721 6976850219589437917
+",,passed,0.048934721,6976850219589437917
+pressure_14_conflict_max_forced_d1_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w2_q2/program', '32', '335104']","0.042907135 9578767056421388368
+",,passed,0.042907135,9578767056421388368
+pressure_28_conflict_sum_forced_d1_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w2_q2/program', '32', '155856']","0.047230312 8682044018417374672
+",,passed,0.047230312,8682044018417374672
+pressure_14_conflict_sum_forced_d3_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w5_q2/program', '32', '335104']","0.046273524 9578767056421388368
+",,passed,0.046273524,9578767056421388368
+pressure_14_conflict_sum_forced_d2_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w1_q2/program', '32', '335104']","0.045759262 9578767056421388368
+",,passed,0.045759262,9578767056421388368
+pressure_14_conflict_max_forced_d3_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w2_q2/program', '32', '335104']","0.043595668 9578767056421388368
+",,passed,0.043595668,9578767056421388368
+pressure_6_conflict_max_forced_d2_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w2_q2/program', '32', '598864']","0.048311975 6976850219589437917
+",,passed,0.048311975,6976850219589437917
+pressure_28_conflict_max_forced_d1_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w3_q2/program', '32', '155856']","0.047244820 8682044018417374672
+",,passed,0.04724482,8682044018417374672
+pressure_6_conflict_max_forced_d3_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w1_q2/program', '32', '598864']","0.048125366 6976850219589437917
+",,passed,0.048125366,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w3_q2/program', '32', '335104']","0.045087133 9578767056421388368
+",,passed,0.045087133,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w1_q2/program', '32', '335104']","0.045423898 9578767056421388368
+",,passed,0.045423898,9578767056421388368
+pressure_14_conflict_max_forced_d2_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w2_q2/program', '32', '335104']","0.045406519 9578767056421388368
+",,passed,0.045406519,9578767056421388368
+pressure_14_conflict_max_forced_d3_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w1_q2/program', '32', '335104']","0.045041792 9578767056421388368
+",,passed,0.045041792,9578767056421388368
+pressure_6_conflict_sum_forced_d2_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w5_q2/program', '32', '598864']","0.048262765 6976850219589437917
+",,passed,0.048262765,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w1_q2/program', '32', '155856']","0.045931777 8682044018417374672
+",,passed,0.045931777,8682044018417374672
+pressure_28_conflict_max_forced_d3_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w1_q2/program', '32', '155856']","0.046455213 8682044018417374672
+",,passed,0.046455213,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w3_q2/program', '32', '598864']","0.049048346 6976850219589437917
+",,passed,0.049048346,6976850219589437917
+pressure_6_conflict_sum_forced_d1_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w5_q2/program', '32', '598864']","0.047265095 6976850219589437917
+",,passed,0.047265095,6976850219589437917
+pressure_6_conflict_sum_forced_d2_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d2_w2_q2/program', '32', '598864']","0.048264829 6976850219589437917
+",,passed,0.048264829,6976850219589437917
+pressure_14_conflict_sum_forced_d2_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d2_w2_q2/program', '32', '335104']","0.045698681 9578767056421388368
+",,passed,0.045698681,9578767056421388368
+pressure_28_conflict_max_forced_d2_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w2_q2/program', '32', '155856']","0.047938449 8682044018417374672
+",,passed,0.047938449,8682044018417374672
+pressure_28_conflict_max_forced_d1_w2_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w2_q2/program', '32', '155856']","0.047043337 8682044018417374672
+",,passed,0.047043337,8682044018417374672
+pressure_14_conflict_max_forced_d3_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d3_w5_q2/program', '32', '335104']","0.043452269 9578767056421388368
+",,passed,0.043452269,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w3_q2/program', '32', '335104']","0.044929431 9578767056421388368
+",,passed,0.044929431,9578767056421388368
+pressure_14_conflict_sum_forced_d3_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w2_q2/program', '32', '335104']","0.045083002 9578767056421388368
+",,passed,0.045083002,9578767056421388368
+pressure_14_conflict_max_forced_d1_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d1_w5_q2/program', '32', '335104']","0.044475833 9578767056421388368
+",,passed,0.044475833,9578767056421388368
+pressure_6_conflict_max_forced_d2_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w3_q2/program', '32', '598864']","0.048490358 6976850219589437917
+",,passed,0.048490358,6976850219589437917
+pressure_6_conflict_max_forced_d2_w5_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d2_w5_q2/program', '32', '598864']","0.047712251 6976850219589437917
+",,passed,0.047712251,6976850219589437917
+pressure_14_conflict_sum_forced_d3_w1_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d3_w1_q2/program', '32', '335104']","0.044887761 9578767056421388368
+",,passed,0.044887761,9578767056421388368
+pressure_6_conflict_sum_forced_d3_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w2_q2/program', '32', '598864']","0.048012011 6976850219589437917
+",,passed,0.048012011,6976850219589437917
+pressure_6_greedy,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_greedy/program', '32', '598864']","0.049040003 6976850219589437917
+",,passed,0.049040003,6976850219589437917
+pressure_28_conflict_sum_forced_d1_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w5_q2/program', '32', '155856']","0.045774098 8682044018417374672
+",,passed,0.045774098,8682044018417374672
+pressure_6_conflict_sum_forced_d3_w1_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d3_w1_q2/program', '32', '598864']","0.048623414 6976850219589437917
+",,passed,0.048623414,6976850219589437917
+pressure_28_conflict_max_forced_d1_w1_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d1_w1_q2/program', '32', '155856']","0.049442040 8682044018417374672
+",,passed,0.04944204,8682044018417374672
+pressure_28_conflict_sum_forced_d1_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d1_w3_q2/program', '32', '155856']","0.046886552 8682044018417374672
+",,passed,0.046886552,8682044018417374672
+pressure_14_conflict_sum_forced_d1_w2_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w2_q2/program', '32', '335104']","0.044444227 9578767056421388368
+",,passed,0.044444227,9578767056421388368
+pressure_14_conflict_sum_forced_d1_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_sum_forced_d1_w5_q2/program', '32', '335104']","0.044639466 9578767056421388368
+",,passed,0.044639466,9578767056421388368
+pressure_28_greedy,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_greedy/program', '32', '155856']","0.047903574 8682044018417374672
+",,passed,0.047903574,8682044018417374672
+pressure_14_greedy,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_greedy/program', '32', '335104']","0.047986543 9578767056421388368
+",,passed,0.047986543,9578767056421388368
+pressure_14_conflict_max_forced_d2_w3_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w3_q2/program', '32', '335104']","0.045395613 9578767056421388368
+",,passed,0.045395613,9578767056421388368
+pressure_6_conflict_max_forced_d3_w3_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_max_forced_d3_w3_q2/program', '32', '598864']","0.048713824 6976850219589437917
+",,passed,0.048713824,6976850219589437917
+pressure_28_conflict_sum_forced_d2_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w5_q2/program', '32', '155856']","0.046549475 8682044018417374672
+",,passed,0.046549475,8682044018417374672
+pressure_6_conflict_sum_forced_d1_w2_q2,3,0,598864,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_6_conflict_sum_forced_d1_w2_q2/program', '32', '598864']","0.048076352 6976850219589437917
+",,passed,0.048076352,6976850219589437917
+pressure_28_conflict_max_forced_d3_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d3_w5_q2/program', '32', '155856']","0.046949715 8682044018417374672
+",,passed,0.046949715,8682044018417374672
+pressure_28_conflict_max_forced_d2_w5_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_max_forced_d2_w5_q2/program', '32', '155856']","0.047037729 8682044018417374672
+",,passed,0.047037729,8682044018417374672
+pressure_28_conflict_sum_forced_d2_w3_q2,3,0,155856,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_28_conflict_sum_forced_d2_w3_q2/program', '32', '155856']","0.047040728 8682044018417374672
+",,passed,0.047040728,8682044018417374672
+pressure_14_conflict_max_forced_d2_w5_q2,3,0,335104,"['/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-runs/1795271426022590712/pressure_14_conflict_max_forced_d2_w5_q2/program', '32', '335104']","0.046856200 9578767056421388368
+",,passed,0.0468562,9578767056421388368

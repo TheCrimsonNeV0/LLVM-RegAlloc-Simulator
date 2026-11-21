@@ -1,0 +1,9 @@
+{
+  "hybrid_configurations": 72,
+  "traced_decisions": 22412,
+  "free_decisions": 9579,
+  "free_decision_search_eviction_or_spill_violations": [],
+  "greedy_decisions": 0,
+  "whole_function_fallbacks": 0,
+  "budget_fallbacks": 0
+}

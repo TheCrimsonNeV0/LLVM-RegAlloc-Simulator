@@ -1,0 +1,28 @@
+{
+  "tag": "llvmorg-21.1.0",
+  "archive_sha256": "fba0618cf8de48ec05880c446edd756a2669157eab9d29949e971c77da10275f",
+  "config": [
+    "-G",
+    "Ninja",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DLLVM_ENABLE_ASSERTIONS=ON",
+    "-DLLVM_TARGETS_TO_BUILD=X86",
+    "-DLLVM_ENABLE_PROJECTS=clang",
+    "-DLLVM_PARALLEL_COMPILE_JOBS=4",
+    "-DLLVM_PARALLEL_LINK_JOBS=1",
+    "-DLLVM_USE_LINKER=lld",
+    "-DLLVM_INCLUDE_TESTS=ON",
+    "-DLLVM_INCLUDE_BENCHMARKS=OFF",
+    "-DLLVM_BUILD_EXAMPLES=OFF",
+    "-DLLVM_ENABLE_ZSTD=OFF",
+    "-DLLVM_ENABLE_ZLIB=OFF"
+  ],
+  "sha256": {
+    "clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+    "llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2",
+    "llvm-size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+    "llvm-as": "c631f3e9cf3b0dc172066faa6082e00e3b9212d4d9a0088cbf9133310116319d",
+    "llvm-dis": "056b7e3eb603661fe04f162773655ca2400a9afff643ccc709c643f404bd1ea3",
+    "FileCheck": "c944b9dfdb8806a142f2825b1725e8ea32c5762781bfe71b8403ff18d0c90477"
+  }
+}

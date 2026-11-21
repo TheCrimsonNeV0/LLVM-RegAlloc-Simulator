@@ -1,0 +1,11 @@
+{
+  "branch": "codex/chess-depth-width-ablation",
+  "allocator_base": "c55ae94a07ddb2023d61735e27a61a6186a67416",
+  "inherited_methodology": "8b6223fb9dbdc8b5b0b756e3ca1cabc30c93f5e6",
+  "measured_runner": "37272cacfb4765ceb40ec7d1edd9ad0d36952002",
+  "changes_outside_experiment3": [],
+  "allocator_changes_from_experiment2": [],
+  "historical_experiment_and_test_changes": [],
+  "all_preserved": true,
+  "audited_reporting_revision": "01eb0b58ae7e2cc2476dd8b0facaa8ac2f25e433"
+}

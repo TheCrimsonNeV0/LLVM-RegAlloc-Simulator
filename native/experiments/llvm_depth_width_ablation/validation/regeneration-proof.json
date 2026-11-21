@@ -1,0 +1,27 @@
+{
+  "command": [
+    "/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/build/depth-width-python/bin/python",
+    "-B",
+    "native/experiments/llvm_depth_width_ablation/tools/run.py",
+    "--analyze-only",
+    "native/experiments/llvm_depth_width_ablation/runs/full_1795272226374717872"
+  ],
+  "returncode": 0,
+  "analyzer_sha256": "228ea3a0ab9902d03f67ff180ed1244171d41da13d54be4ec279345327d5d6c2",
+  "raw_hashes_before": {
+    "configuration.json": "a246ea60b2a8a2816dd6039fe329ed8b9c69332aa178037576b694d2266021c0",
+    "models.json": "df612bc0020948e9cf59f32964d4bb50acd9a409c2ea84a63bdae9cb370ef108",
+    "preflight.jsonl": "b35438efb2bd647765c73d78fcdc01aa099330a821717bc633abad15e2e3c95b",
+    "compilation.jsonl": "bfbeddfc14632f32a2b6d28cac39ee44075cbf48f7942a2f9978e9464347e83e",
+    "runtime.jsonl": "d0f1c0ce940a93a2e1282c890e2effea1aaea63260e8dd62fc0735fc8e9dac1f"
+  },
+  "raw_hashes_after": {
+    "configuration.json": "a246ea60b2a8a2816dd6039fe329ed8b9c69332aa178037576b694d2266021c0",
+    "models.json": "df612bc0020948e9cf59f32964d4bb50acd9a409c2ea84a63bdae9cb370ef108",
+    "preflight.jsonl": "b35438efb2bd647765c73d78fcdc01aa099330a821717bc633abad15e2e3c95b",
+    "compilation.jsonl": "bfbeddfc14632f32a2b6d28cac39ee44075cbf48f7942a2f9978e9464347e83e",
+    "runtime.jsonl": "d0f1c0ce940a93a2e1282c890e2effea1aaea63260e8dd62fc0735fc8e9dac1f"
+  },
+  "raw_unchanged": true,
+  "summary_csv_identical": true
+}

@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "fba0618cf8de48ec05880c446edd756a2669157eab9d29949e971c77da10275f",
+  "patch_sha256": "1dca0de56423c6f767983beb5b412d1814ca934b2dc4c975042d5e722f8bc496",
+  "patch_returncode": 0,
+  "patch_stdout": "patching file llvm/lib/CodeGen/RegAllocGreedy.h\npatching file llvm/lib/CodeGen/RegAllocGreedy.cpp\npatching file llvm/lib/CodeGen/CMakeLists.txt\npatching file llvm/lib/CodeGen/ChessRA.h\npatching file llvm/lib/CodeGen/ChessRA.cpp\npatching file llvm/lib/CodeGen/ChessAuto.h\npatching file llvm/lib/CodeGen/ChessAuto.cpp\npatching file llvm/lib/CodeGen/ChessPolicy.h\npatching file llvm/lib/CodeGen/ChessPolicy.cpp\npatching file llvm/lib/CodeGen/ChessHybrid.h\npatching file llvm/lib/CodeGen/ChessHybrid.inc\npatching file llvm/lib/CodeGen/ChessHybridSearch.h\npatching file llvm/lib/CodeGen/ChessHybridSearch.cpp\n",
+  "patch_stderr": "",
+  "source_sha256": {
+    "llvm/lib/CodeGen/RegAllocGreedy.h": "8d6003030267657d0b9c64a568546df37969292b28a6795bee33d263f1f7557f",
+    "llvm/lib/CodeGen/RegAllocGreedy.cpp": "5ee8652c71ffa093db6c85dd973ac83f97b3c442f2eff4053e5cdf790442a600",
+    "llvm/lib/CodeGen/CMakeLists.txt": "b27bdedbc39b0ee7215843acf85b84153a47c40e75d6edee697f09fb3db1ce9a",
+    "llvm/lib/CodeGen/ChessRA.h": "0b60228fa26d82b9d0e9acd0364d4162b6054d6be8b7fe39a297eebfe22e26fd",
+    "llvm/lib/CodeGen/ChessRA.cpp": "4de072d4b9244b1fe54458c31167436d747e635ed36a70328eee131e9e389d45",
+    "llvm/lib/CodeGen/ChessAuto.h": "eb9aaf72bb83be06f6f658081a03d5455a7b252e9318a242c27831fc03ea6276",
+    "llvm/lib/CodeGen/ChessAuto.cpp": "e9994edfef1a43b3837c6d560959f9d49dca0380dc60f1fd88b5c2256bb160e7",
+    "llvm/lib/CodeGen/ChessPolicy.h": "9411289cf6e2c075bbd0db7cd9962acf039f9d3b85940cf0d3c85d87b896f70d",
+    "llvm/lib/CodeGen/ChessPolicy.cpp": "d389962ad4136b0de5085882e35f1170ecfc7be1906c0cb0bd2d9013566dc9a6",
+    "llvm/lib/CodeGen/ChessHybrid.h": "5b6c6c40b632bb98e9542ee307159677cbb3188720935ccd6160cb3a19c74dc9",
+    "llvm/lib/CodeGen/ChessHybrid.inc": "3048ed744b3ecd17f92649eccc295c2adac6eddff1194835265ba6f867f45a8c",
+    "llvm/lib/CodeGen/ChessHybridSearch.h": "49f49f268511d460c968d134e6555a9379112f7f2cabd52717922d79386e5552",
+    "llvm/lib/CodeGen/ChessHybridSearch.cpp": "de5997efbd559d91a15904603a01e572d772c1c9050715c0792e97e8335fd427"
+  },
+  "all_source_hashes_match": true,
+  "scope": "Isolated upstream source files plus added files; no complete LLVM rebuild or independent clone."
+}

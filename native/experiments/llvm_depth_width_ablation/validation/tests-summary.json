@@ -1,0 +1,30 @@
+[
+  {
+    "description": "Existing Python unittest tests",
+    "passed": 102,
+    "failed": 0,
+    "log": "python-tests.txt",
+    "sha256": "1948a8b7f5ef295b515658eb6ac030921d78569c493499ac3727f2b1be10cd99"
+  },
+  {
+    "description": "Native CTest groups",
+    "passed": 5,
+    "failed": 0,
+    "log": "native-tests.txt",
+    "sha256": "fd499cec1455b55d0e402a494d4ac2e3b7d56cb5f973fb44070c44c19405bcfe"
+  },
+  {
+    "description": "Hybrid CTest group",
+    "passed": 1,
+    "failed": 0,
+    "log": "hybrid-tests.txt",
+    "sha256": "44e596ae9857f3a80556217c04f8a3f17ab8ff9f6422b02a8873361054f3fb7e"
+  },
+  {
+    "description": "Experiment 3 tooling unittest tests",
+    "passed": 16,
+    "failed": 0,
+    "log": "tools-tests-16.txt",
+    "sha256": "8ad0baa8ab48e6202193c06269c54caeb1f368b8f5ed76c3785b4cf7912d792a"
+  }
+]

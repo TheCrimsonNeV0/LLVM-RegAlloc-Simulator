@@ -1,0 +1,40 @@
+test_cli (test_tools.Tools.test_cli) ... /home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/workloads/pressure_6.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/workloads/pressure_14.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/tools/common.py:7: ResourceWarning: unclosed file <_io.BufferedReader name='/home/nevzat/Documents/GitHub/LLVM-RegAlloc-Simulator/native/experiments/llvm_hybrid_search/workloads/pressure_28.c'>
+  def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+usage: python3 -m unittest [-h] [--preset {smoke,pilot,full}]
+                           [--manifest MANIFEST] [--cpu CPU]
+                           [--process-limit PROCESS_LIMIT] [--fresh-stock]
+                           [--build-only] [--jobs {1,2,4}] [--dry-run]
+                           [--reuse-preflight REUSE_PREFLIGHT]
+                           [--analyze-only ANALYZE_ONLY] [--no-analysis]
+python3 -m unittest: error: argument --preset: invalid choice: 'unknown' (choose from smoke, pilot, full)
+usage: python3 -m unittest [-h] [--preset {smoke,pilot,full}]
+                           [--manifest MANIFEST] [--cpu CPU]
+                           [--process-limit PROCESS_LIMIT] [--fresh-stock]
+                           [--build-only] [--jobs {1,2,4}] [--dry-run]
+                           [--reuse-preflight REUSE_PREFLIGHT]
+                           [--analyze-only ANALYZE_ONLY] [--no-analysis]
+python3 -m unittest: error: --process-limit must be positive
+ok
+test_control_added_to_alternate_grid (test_tools.Tools.test_control_added_to_alternate_grid) ... ok
+test_default_matrix (test_tools.Tools.test_default_matrix) ... ok
+test_dependencies (test_tools.Tools.test_dependencies) ... ok
+test_forced_telemetry_guard (test_tools.Tools.test_forced_telemetry_guard) ... ok
+test_invalid_cpu (test_tools.Tools.test_invalid_cpu) ... ok
+test_invalid_manifest (test_tools.Tools.test_invalid_manifest) ... ok
+test_mean_based_paired_ci (test_tools.Tools.test_mean_based_paired_ci) ... ok
+test_missing_and_failed_results (test_tools.Tools.test_missing_and_failed_results) ... ok
+test_missing_values_and_single_sample (test_tools.Tools.test_missing_values_and_single_sample) ... ok
+test_smoke_and_explicit_options (test_tools.Tools.test_smoke_and_explicit_options) ... ok
+test_timeout_and_verifier_classification (test_tools.Tools.test_timeout_and_verifier_classification) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.088s
+
+OK
