@@ -38,6 +38,7 @@ def summarize(path):
 
 def analyze(path):
     path=Path(path);cfg,rows=summarize(path);dest=path/'analysis';dest.mkdir(exist_ok=True);write(dest/'summary.json',rows)
+    write(dest/'code-equivalence-groups.json',code_groups(rows))
     fields=list(dict.fromkeys(k for r in rows for k in r))
     with (dest/'summary.csv').open('w') as f:
         w=csv.DictWriter(f,fields);w.writeheader();w.writerows(rows)
@@ -75,6 +76,12 @@ def hot_functions(path,dest,cfg,rows):
         else:entry['reason']=profile.get('reason')
         result.append(entry)
     write(dest/'hot-function-analysis.json',result)
+
+def code_groups(rows):
+    groups=collections.defaultdict(list)
+    for r in rows:
+        if r.get('executable_code_sha256'):groups[(r['workload'],r['executable_code_sha256'])].append(r['policy'])
+    return [dict(workload=w,code_sha256=h,policies=ps) for (w,h),ps in sorted(groups.items()) if len(ps)>1]
 
 def function_comparisons(path,dest,rows):
     out=[]

@@ -1,0 +1,34 @@
+Clean temporary clone audit (same host)
+Commit cloned: 37f9625
+Command: git clone --quiet --no-hardlinks --branch codex/llvm-realworld-hot-functions <local-repository> <temporary-clone>
+No ignored LLVM source/build directories, suite checkout or compilers were cloned.
+Saved-data checks and analysis ran BEFORE supplying toolchain metadata.
+Python/plotting packages came from the existing external virtual environment.
+
+Commands executed in clean clone:
+python -B native/experiments/llvm_realworld_benchmarks/tools/check_data.py
+python -B native/experiments/llvm_realworld_benchmarks/tools/run.py --analyze-only native/experiments/llvm_realworld_benchmarks/runs/pilot_1795302207480760156
+python -B -m unittest discover -s native/experiments/llvm_realworld_benchmarks/tests -v
+git status --short
+
+Outcome: dataset hashes passed; 34 tests passed at that commit; regenerated
+analysis/figures left NO tracked-file changes. Later code-group reporting adds
+one further unit test (35 passing in current source); measurements are unchanged.
+
+Then supplied an ignored build/realworld-llvm/toolchain.json pointing to the
+original, hash-verified stock/hybrid compilers and resource directory outside
+the clean clone. No compiler binaries were copied into the repository.
+Command: python -B native/experiments/llvm_realworld_benchmarks/tools/run.py --preset smoke --preflight-only --no-profile
+Outcome: all four standalone C/C++ compiler/verifier/output cases passed.
+No runtime/build performance rounds were run in this audit.
+This tests source relocation and clean application builds, NOT a clean LLVM
+build, a dependency installation, a new public-suite download, a perf success,
+or second-machine reproduction.
+
+Smoke transcript:
+PREFLIGHT example_c_greedy passed {'status': 'stock', 'functions': 0, 'searching_functions': 0}
+PREFLIGHT example_c_conflict_max_d1_w2 passed {'status': 'hybrid', 'functions': 2, 'eligible_functions': 2, 'searching_functions': 0}
+PREFLIGHT example_cpp_greedy passed {'status': 'stock', 'functions': 0, 'searching_functions': 0}
+PREFLIGHT example_cpp_conflict_max_d1_w2 passed {'status': 'hybrid', 'functions': 1, 'eligible_functions': 1, 'searching_functions': 1}
+RUN ${CLEAN_CLONE}/native/experiments/llvm_realworld_benchmarks/runs/smoke_1795303299706188090
+ANALYSIS ${CLEAN_CLONE}/native/experiments/llvm_realworld_benchmarks/runs/smoke_1795303299706188090/analysis

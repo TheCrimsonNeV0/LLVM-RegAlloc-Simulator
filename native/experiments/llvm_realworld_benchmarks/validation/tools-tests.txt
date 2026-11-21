@@ -1,5 +1,6 @@
 test_builder_reuse_does_not_edit_history (test_tools.Tools.test_builder_reuse_does_not_edit_history) ... ok
 test_cli (test_tools.Tools.test_cli) ... ok
+test_code_identical_between_chess_policies (test_tools.Tools.test_code_identical_between_chess_policies) ... ok
 test_compilation_failure_classification (test_tools.Tools.test_compilation_failure_classification) ... ok
 test_compiler_selection (test_tools.Tools.test_compiler_selection) ... ok
 test_coverage_absent (test_tools.Tools.test_coverage_absent) ... ok
@@ -34,6 +35,6 @@ test_stdout_digest (test_tools.Tools.test_stdout_digest) ... ok
 test_timeout (test_tools.Tools.test_timeout) ... ok
 
 ----------------------------------------------------------------------
-Ran 34 tests in 0.645s
+Ran 35 tests in 0.637s
 
 OK

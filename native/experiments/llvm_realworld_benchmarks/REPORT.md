@@ -97,7 +97,7 @@ These low-count, single-session comparisons have no multiple-testing correction.
   **no comparative timing samples**. Its `full_` directory name reflects the
   selected preset, not completion of the full 32-case performance study.
 - Python regression tests: 102 passed. Existing Experiment 3 tooling/publication
-  tests: 25 passed. New tool tests: 34 passed. Native CTest: 5/5 passed (including
+  tests: 25 passed. New tool tests: 35 passed. Native CTest: 5/5 passed (including
   historical differential/candidate checks); hybrid CTest: 1/1 passed.
 - ASan/UBSan hybrid test: 1/1 passed with `ASAN_OPTIONS=detect_leaks=0`.
   Initial LeakSanitizer execution failed because LSan does not work under this
@@ -119,6 +119,11 @@ instrumented means. Whole-executable instruction-section bytes differ from
 Greedy for all nine public hybrid cases, so none is labeled identical code.
 Different bytes can include register choices and relocation/layout effects;
 function byte comparisons do not isolate causality.
+
+All three chess policies produce byte-identical executable instruction sections
+for stepanov. Uuencode Max d1/w2 and Sum d2/w3 also produce identical code. Timing
+differences within these groups are variation, not search-quality improvements.
+`analysis/code-equivalence-groups.json` records these groups automatically.
 
 |Workload|Configuration|Status|Build mean (s)|RA mean (s)|Search mean (s)|Runtime mean (s)|Runtime SD (s)|Runtime vs Greedy (%)|Build vs Greedy (%)|Code equal|
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|

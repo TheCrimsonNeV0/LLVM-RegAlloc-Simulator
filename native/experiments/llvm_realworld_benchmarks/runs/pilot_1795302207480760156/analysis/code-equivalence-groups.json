@@ -1,0 +1,19 @@
+[
+  {
+    "code_sha256": "4e0c78d7bac013bf3b70a5144b808b6e25f6a5fdff1f482d71863b9800b3e2dc",
+    "policies": [
+      "conflict_max_d1_w2",
+      "conflict_max_d2_w3",
+      "conflict_sum_d2_w3"
+    ],
+    "workload": "llvm_stepanov"
+  },
+  {
+    "code_sha256": "92058c6d8359a0e3b5ad6aa8b0c5acd95281e262d73326aa61a91f166ad96362",
+    "policies": [
+      "conflict_max_d1_w2",
+      "conflict_sum_d2_w3"
+    ],
+    "workload": "llvm_uuencode"
+  }
+]

@@ -7,7 +7,7 @@ from manifest import load,choose
 from execution import execute
 from profiling import parse_report,profile
 from build_app import prepare,cmake_literal
-from analysis import summarize
+from analysis import summarize,code_groups
 from run import parser
 
 class Tools(unittest.TestCase):
@@ -95,6 +95,9 @@ class Tools(unittest.TestCase):
     def test_failed_analysis(self):
         write(self.root/'configuration.json',dict(parameters=dict(compile_samples=1,runtime_samples=2)));write(self.root/'models.json',[dict(id='x',workload='x',policy='greedy',status='timeout')]);_,r=summarize(self.root);self.assertEqual(r[0]['status'],'timeout');self.assertIsNone(r[0]['runtime_seconds_mean']);self.assertEqual(r[0]['runtime_seconds_n'],0)
     def test_paired_mean_convention(self):self.assertEqual(paired({0:2,1:4},{0:4,1:4})['mean_delta_percent'],-25)
+    def test_code_identical_between_chess_policies(self):
+        rows=[dict(workload='w',policy=p,executable_code_sha256='same') for p in ['max','sum']]
+        self.assertEqual(code_groups(rows)[0]['policies'],['max','sum'])
     def test_incomplete_samples_not_complete(self):
         write(self.root/'configuration.json',dict(parameters=dict(compile_samples=1,runtime_samples=2)));write(self.root/'models.json',[dict(id='x',workload='x',policy='greedy',status='complete')]);_,r=summarize(self.root);self.assertEqual(r[0]['status'],'incomplete_samples');self.assertFalse(r[0]['comparable_to_greedy'])
     def test_builder_reuse_does_not_edit_history(self):

@@ -1,0 +1,10 @@
+[
+  {
+    "code_sha256": "e19067a2a440a36b83a7059a6cf2e62dad46bc1c1bfb0463beddd3bd9ad7e502",
+    "policies": [
+      "greedy",
+      "conflict_max_d1_w2"
+    ],
+    "workload": "example_c"
+  }
+]
