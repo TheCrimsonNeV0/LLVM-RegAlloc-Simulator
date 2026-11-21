@@ -24,5 +24,14 @@ int main(){try{
   check(victims && s.locations[1]==0,"eviction action missing or parent mutated");
   m.values[1].stage=5;m.values[2].stage=5;Search progress(m,c,e);check(progress.actions(s,0).size()==2,"spill product eviction bypassed termination guard");
  }
+ {
+  auto m=fixture();auto s=state();s.locations={Pending,0,Pending};s.queue={0,2};m.values[0].weight=10;
+  Config c;Ledger l;Search a(m,c,l);auto moves=a.actions(s,0);bool free=false,evict=false;
+  for(auto x:moves)if(x.physical>=0){free|=x.victims.empty();evict|=!x.victims.empty();}
+  check(free&&evict,"free position lost meaningful voluntary eviction alternative");
+  m.aliases={{1,1},{1,1}};Search alias(m,c,l);check(alias.freeChoice(s,0)<0,"distinct overlapping register colors treated as free");
+  m.laneConflict=[](int,int,int,int){return false;};Search lanes(m,c,l);
+  check(lanes.freeChoice(s,0)>=0,"exact nonoverlapping lane ranges falsely occupied");
+ }
  std::cout<<"hybrid search tests passed: forced/budget parity, budget exhaustion, hints, voluntary actions, requeue, progress, isolation\n";
 }catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}

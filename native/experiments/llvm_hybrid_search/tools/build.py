@@ -27,7 +27,8 @@ def prepare():
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--fresh-stock',action='store_true');ap.add_argument('--prepare-only',action='store_true');args=ap.parse_args()
     if args.fresh_stock:
-        restore();run(['python3','-B',ROOT/'native/tools/build_llvm.py','--jobs','2'])
+        if SOURCE.exists():restore()
+        run(['python3','-B',ROOT/'native/tools/build_llvm.py','--jobs','2'])
     manifest=json.loads((ROOT/'build/stock-bin/manifest.json').read_text())
     for n,h in manifest['sha256'].items():assert hashlib.file_digest((ROOT/'build/stock-bin'/n).open('rb'),'sha256').hexdigest()==h
     prepare()
