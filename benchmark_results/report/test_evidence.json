@@ -1,0 +1,36 @@
+{
+  "tests_run": 102,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "command": "python -B -m unittest discover -s tests -v",
+  "implementation_sha256": {
+    "allocator.py": "b8f6389b11fbbbc3a2d031893e5085a7c9395eaa6f4151d51eba0cde935f8c8f",
+    "benchmark.py": "8161b4bd492536ec6b38536ec9a097c9fd5e9957ab454cf7031b21f3326d5827",
+    "benchmark_workloads.py": "1a5215a53c3918fa1858399af215aceca995bba8197ffa06d4c277b4671f1d28",
+    "cost_model.py": "baf8278bd7cee6b2295999bbfc211d059d9cef6ef9040b037162586fff434129",
+    "diagnostic_benchmark.py": "b5fe115da5fd01734b300005bc645ee7f52e0b41ad1d31c59a63ecf3cddda8de",
+    "diagnostic_workloads.py": "2ee2933ed161131371ab211e1b7645d92c6fe4413b682758e18a0e139fd2fb7f",
+    "instruction.py": "cfc9acc744b85f73ed2de77f0a00b77f6e2f5393580118c218aa5beb710cfa21",
+    "interference.py": "b335edefd1d6e43e4b3078f53c694d7e69f165281fcbe6d360f3765b3042ebd0",
+    "interval_model.py": "38bc9c451f905f5282616d9951d063490751b7fde7d5622f60290f1f6350f8e5",
+    "liveness.py": "c08918de00492807d7ee43f6f3016ae3c438a76fd5cf24ea00d87e8a60e11237",
+    "main.py": "b914efd58dc6fa4ca71d9f6535123a0cff754b0dd95495786938111b3d989ed6",
+    "optimality_oracle.py": "11f2169369e3dd46d28f30117905f78abfef8923ff7c1c51463f1ff03a01bd0e",
+    "parser.py": "39c83a208e7d06657ddbbb55c0ea6702c0c03cc49b2fc678db5471a979e06c8d",
+    "search_allocator.py": "39da945e872706ab00a1cd13c9e1f06e62895b896a2bcddc5ec80805ae4e4f12",
+    "timing_model.py": "53dda373c576614499b1392fef94246413f99f37c505a30012f7214259ca4237"
+  },
+  "test_source_sha256": {
+    "test_allocator.py": "e9f429af378eeb3db1a5ddb1ca76cbd9784e03cba562df52a7dc3fc967a96fd3",
+    "test_benchmark.py": "b302fbb19a0bacbf3341f53637200ef80a1ac41421b9738fe3257793640f9a67",
+    "test_cost_model.py": "e6e84c7a1d06ebb7802c874f4d8b7fa90a5a7af70ff95b1962703b0d907cc459",
+    "test_diagnostic_benchmark.py": "ccfb53d9504b5589537729d5b81a1ac106d287669855cfaf6a72549bcc0ab4ed",
+    "test_interference.py": "3be5fe478c27cc98c64fde4a841a872b23dce8ee0067f124a97d60b85dfcf42e",
+    "test_interval_oracle.py": "bd7f3a4528d86ee2e84432ad8562b3c084e332da538c7724d2157aefa3b8ff97",
+    "test_liveness.py": "6a22ebcb02f06b6fcff158c3646b38e019f66ba1da84351843c2b7fd8cc5e0fd",
+    "test_performance_integration.py": "ca0e820ade2790097024f871cc5f9ad082964b39c6d88f606c93a16797c8e8f3",
+    "test_search_allocator.py": "1f61f4a01d7c95ca7245e04087fae36be86d78946a45bea15585a472338368ad",
+    "test_timing_model.py": "3cbd78e664bf9918160977fe344022045b6c9f8bd87f75f656485c36424f9634"
+  }
+}

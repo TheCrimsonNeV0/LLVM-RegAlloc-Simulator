@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "diagnostic_policy_rows": 435,
+    "oracle_witnesses": 186,
+    "default_policy_rows": 925
+  },
+  "source_mismatches": [
+    {
+      "suite": "default",
+      "path": "benchmark.py",
+      "recorded_sha256": "7a416c38cc6e6cf1f1f5a55b97a3c3b49fe6982fded5c5c7e21da8546791debb",
+      "current_sha256": "8161b4bd492536ec6b38536ec9a097c9fd5e9957ab454cf7031b21f3326d5827",
+      "matches": false
+    }
+  ],
+  "tests_inventory_count": 102,
+  "no_benchmark_policy_or_oracle_reruns": true
+}
