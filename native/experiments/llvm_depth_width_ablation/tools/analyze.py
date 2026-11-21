@@ -106,6 +106,12 @@ def f(x,n=3):return 'NA' if x is None else f'{x:.{n}f}' if isinstance(x,(int,flo
 def table(head,rows):return '\n'.join(['| '+' | '.join(head)+' |','|'+'|'.join('---' for _ in head)+'|',*['| '+' | '.join(str(x) for x in r)+' |' for r in rows]])+'\n'
 def analyze(path):
     path=Path(path).resolve();cfg,rows,cs,rs=summarize(path);dest=path/'analysis';dest.mkdir(exist_ok=True)
+    import sys,importlib.metadata
+    provenance=dict(script_sha256=sha(Path(__file__)),support_sha256=sha(Path(__file__).with_name('support.py')),python=sys.version,bootstrap_seed=611213,bootstrap_resamples=10000,packages={})
+    for name in ('matplotlib','numpy'):
+        try:provenance['packages'][name]=importlib.metadata.version(name)
+        except importlib.metadata.PackageNotFoundError:provenance['packages'][name]=None
+    (dest/'provenance.json').write_text(json.dumps(provenance,indent=2)+'\n')
     write_csv(dest/'summary.csv',rows);write_csv(dest/'compilation-raw.csv',[{k:json.dumps(v) if isinstance(v,(dict,list)) else v for k,v in r.items()} for r in cs]);write_csv(dest/'runtime-raw.csv',rs)
     (dest/'summary.json').write_text(json.dumps(rows,indent=2)+'\n');figs=plot(path,cfg,rows)
     complete=[r for r in rows if r['completion_status']=='complete'];bad=[r for r in rows if r['completion_status']!='complete'];winners=[r for r in complete if r.get('greedy_saving_screen')]
