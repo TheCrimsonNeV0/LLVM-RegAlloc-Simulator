@@ -5,6 +5,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
 from support import *
 from run import parse_args,phase_failure
 from analyze import stats,paired,summarize
+from check_results import check
+from report import report,loop_sites
 class Tools(unittest.TestCase):
  def setUp(self):self.study=load_study(EXP/'study.json')
  def test_default_matrix(self):
@@ -50,4 +52,24 @@ class Tools(unittest.TestCase):
    p=Path(tmp);cases=matrix(self.study,'smoke');(p/'configuration.json').write_text(json.dumps(dict(matrix=cases,parameters=dict(compile_samples=5,runtime_samples=12))))
    (p/'models.json').write_text(json.dumps([dict(cases[1],preflight_status='timeout',measurement_status='not_measured_preflight_failed')]))
    _,rows,_,_=summarize(p);self.assertEqual(rows[0]['preflight_status'],'missing');self.assertEqual(rows[1]['preflight_status'],'timeout');self.assertIsNone(rows[1]['compile_seconds_mean'])
+ def test_saved_audit_retains_failed_case(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp);case=matrix(self.study,'smoke')[0]
+   (p/'configuration.json').write_text(json.dumps(dict(matrix=[case],parameters=dict(compile_samples=1,runtime_samples=2,warmups=2))))
+   (p/'models.json').write_text(json.dumps([dict(case,preflight_status='passed',measurement_status='timeout')]))
+   append(p/'compilation.jsonl',dict(id=case['id'],sample=0,status='timeout',returncode=124,observed_wall_seconds=180))
+   r=check(p);self.assertTrue(r['raw_accounting_valid']);self.assertFalse(r['all_cases_completed']);self.assertEqual(r['observations']['compilation_timeout'],1)
+ def test_report_rejects_diagnostic_as_full(self):
+  with tempfile.TemporaryDirectory(dir=EXP) as tmp:
+   p=Path(tmp);(p/'configuration.json').write_text(json.dumps(dict(preset='pilot')))
+   with self.assertRaisesRegex(StudyError,'requires a full session'):report(p)
+ def test_loop_annotation_parser(self):
+  asm='.LBB0_2:\n # =>This Inner Loop Header: Depth=1\n\tmovq %rax,-8(%rsp) # Spill\n\tmovq -8(%rsp),%rax # Reload\n\tjne .LBB0_2\n'
+  self.assertEqual(loop_sites(asm),[dict(label='.LBB0_2',instructions=3,spill_sites=1,reload_sites=1)])
+ def test_stock_unknown_allocation_counters_are_na(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp);c=matrix(self.study,'smoke')[0]
+   (p/'configuration.json').write_text(json.dumps(dict(matrix=[c],parameters=dict(compile_samples=1,runtime_samples=1))))
+   (p/'models.json').write_text(json.dumps([dict(c,preflight_status='passed',measurement_status='pending')]))
+   _,rows,_,_=summarize(p);self.assertIsNone(rows[0]['assignments']);self.assertEqual(rows[0]['searches'],0)
 if __name__=='__main__':unittest.main()

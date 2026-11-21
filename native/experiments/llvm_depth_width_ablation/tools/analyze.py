@@ -46,7 +46,8 @@ def summarize(path):
             else:values=[x[metric] for x in c]
             row.update({metric+'_'+k:v for k,v in stats(values).items()})
         rec=m.get('records',[]);a=rec[0] if rec else {}
-        for k in TELEMETRY:row[k]=a.get(k,0) if m else None
+        search_only={'searches','completed_searches','budget_exhaustions','budget_fallbacks','nodes','pruned','logical_work'}
+        for k in TELEMETRY:row[k]=(a.get(k,0) if case['trigger'] or k in search_only else None) if m else None
         for k in ('code_sha256','instruction_count','asm_spill_markers','asm_reload_markers','object_bytes','text_bytes','executable_bytes'):row[k]=m.get(k)
         row['experiment2_control_code_equal']=m.get('experiment2_control_reproduction',{}).get('code_identical');row['experiment2_control_behavior_equal']=m.get('experiment2_control_reproduction',{}).get('behavior_equal')
         out.append(row)

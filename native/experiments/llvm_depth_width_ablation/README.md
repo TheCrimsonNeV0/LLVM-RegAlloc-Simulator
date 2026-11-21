@@ -202,6 +202,10 @@ is interrupted, retain that run and start a new run; partial data remain analyza
 ```bash
 # CSVs, JSON summaries, confidence intervals, heatmaps and tradeoff plot only:
 python native/experiments/llvm_depth_width_ablation/tools/run.py --analyze-only native/experiments/llvm_depth_width_ablation/runs/full_TIMESTAMP
+# Audit raw accounting, deterministic code/counters, and expected sample counts:
+python native/experiments/llvm_depth_width_ablation/tools/check_results.py native/experiments/llvm_depth_width_ablation/runs/full_TIMESTAMP
+# Select an analyzed/audited full session for the experiment-level report:
+python native/experiments/llvm_depth_width_ablation/tools/report.py native/experiments/llvm_depth_width_ablation/runs/full_TIMESTAMP
 ```
 
 Analysis invokes no compiler or executable. Saved raw data are sufficient even
@@ -210,6 +214,19 @@ are inside each run; `REPORT.md` at this experiment root identifies selected run
 and observations. Heatmaps show all cells, marking failures/missing values.
 The clock-dependent results must not be transplanted as absolute timing claims
 to another computer.
+`integrity.json` distinguishes a valid accounting of failures from a completed
+experiment. `analysis/provenance.json` identifies the analyzer and plotting
+versions; the raw-file hashes let researchers check that regeneration did not
+alter observations. Compilation and RA paired-mean intervals are also included
+in the machine-readable summary.
+
+Repeat `--preset full` for new independent sessions: each gets a unique directory
+and new measurements/controls. For confirmation with different ordering, copy
+the manifest in this directory and change its `random_seed`; keep workload seeds,
+flags and target fixed. Source paths resolve relative to the manifest, so adjust
+them if moving the copied manifest elsewhere. The committed standalone validation
+logs describe the original implementation session; run the documented correctness
+commands again on a new machine and retain those logs separately.
 
 ## Future C/C++ program inputs
 
