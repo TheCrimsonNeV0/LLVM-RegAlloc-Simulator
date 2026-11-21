@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "depth": 1,
+  "top_level_cases": 476,
+  "program_fixtures": 63,
+  "python": "3.14.4",
+  "revision": "516862d9f9610f2ea648452bdf049eb41c75ff68"
+}

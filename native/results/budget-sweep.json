@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "cases": 2056,
+  "exhaustive_budgets": [
+    0,
+    250
+  ],
+  "extra_budgets": [
+    999,
+    1000,
+    1001,
+    9999,
+    10000,
+    10001
+  ],
+  "scope": "Global and per-decision limits varied independently; full traces and ledgers compared"
+}

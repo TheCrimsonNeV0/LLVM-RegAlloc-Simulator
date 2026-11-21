@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "scope": "Independent policy core; LLVM integration gate recorded separately",
+  "python_suite": {
+    "revision": "516862d9f9610f2ea648452bdf049eb41c75ff68",
+    "passed": 102
+  },
+  "depth1": {
+    "status": "passed",
+    "depth": 1,
+    "top_level_cases": 476,
+    "program_fixtures": 63,
+    "python": "3.14.4",
+    "revision": "516862d9f9610f2ea648452bdf049eb41c75ff68"
+  },
+  "depth2": {
+    "status": "passed",
+    "depth": 2,
+    "top_level_cases": 856,
+    "program_fixtures": 158,
+    "python": "3.14.4",
+    "revision": "516862d9f9610f2ea648452bdf049eb41c75ff68"
+  },
+  "budget_sweep": {
+    "status": "passed",
+    "cases": 2056,
+    "exhaustive_budgets": [
+      0,
+      250
+    ],
+    "extra_budgets": [
+      999,
+      1000,
+      1001,
+      9999,
+      10000,
+      10001
+    ],
+    "scope": "Global and per-decision limits varied independently; full traces and ledgers compared"
+  },
+  "state_fuzz": {
+    "status": "passed",
+    "cases": 400,
+    "seeds": 100,
+    "seed_offset": 932148,
+    "scope": "Actions, order, evaluator, select, valid/invalid/interrupted transactions, branch isolation and ledgers on legal abstract states"
+  },
+  "frozen_fixtures": 32,
+  "numeric_cases": 110,
+  "numeric_overflow_cases": 2,
+  "source_sha256": {
+    "native/core/policy.cpp": "63df13939769a973ba616de87a5b6007b4bde8f317e51f02e34b5b95d1d619fe",
+    "native/core/policy.h": "915497f23f175dd60effccd3f52240856bf6d015b43d0a7f1059fbed3c05389f",
+    "native/tests/runner.cpp": "4cef4985cd675da3794935ac6a86e49ee374ce2f72dcd95833cdf1bcaa43c7ac",
+    "native/CMakeLists.txt": "aaea16a6f5cbbd9bb08e6e9b3323256beefa629f73f219bbd59de2fe57102370"
+  },
+  "test_commands": [
+    [
+      "ctest",
+      "--test-dir",
+      "build/native",
+      "--output-on-failure"
+    ],
+    [
+      "python3",
+      "-B",
+      "native/tools/budget_sweep.py"
+    ],
+    [
+      "python3",
+      "-B",
+      "native/tools/state_fuzz.py"
+    ]
+  ],
+  "sanitizers": {
+    "status": "passed",
+    "checks": 4,
+    "seconds": 67.97,
+    "enabled": [
+      "AddressSanitizer",
+      "UndefinedBehaviorSanitizer",
+      "LeakSanitizer"
+    ],
+    "command": [
+      "ctest",
+      "--test-dir",
+      "build/native-sanitize",
+      "--output-on-failure"
+    ],
+    "execution": "Outside sandbox because LeakSanitizer needs process inspection"
+  },
+  "llvm_frozen_sanitizer_replay": {
+    "status": "passed",
+    "seconds": 0.74,
+    "fixtures_in_frozen_reference": 32
+  }
+}

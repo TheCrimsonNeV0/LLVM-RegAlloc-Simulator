@@ -1,0 +1,128 @@
+[
+  {
+    "name": "linear",
+    "source": "workloads/linear.c",
+    "seed": 611213,
+    "kind": "low",
+    "rounds": 1,
+    "repetitions": 3000000,
+    "sha256": "64432f8996857ee3c326986088d0adb864cc78b8ea097f3ef3d337de4b94849c"
+  },
+  {
+    "name": "chain",
+    "source": "workloads/chain.c",
+    "seed": 611213,
+    "kind": "low",
+    "rounds": 1,
+    "repetitions": 2000000,
+    "sha256": "bdc0a7c86c01185782c1eed56d58ed66c13739e3ecaee0580d34e5a2be200055"
+  },
+  {
+    "name": "repeated",
+    "source": "workloads/repeated.c",
+    "seed": 611213,
+    "kind": "low",
+    "rounds": 1,
+    "repetitions": 3000000,
+    "sha256": "0d85c8baeaf46117d3001d1b3677172c9f26a998c6503eb60c4690e5a661d3e6"
+  },
+  {
+    "name": "memory",
+    "source": "workloads/memory.c",
+    "seed": 611213,
+    "kind": "memory",
+    "rounds": 1,
+    "repetitions": 1500000,
+    "sha256": "c7ae164e22209e31502f565d07da023622b83b49290acdb18a4da8e49a8b2341"
+  },
+  {
+    "name": "pressure_6",
+    "source": "workloads/pressure_6.c",
+    "seed": 611213,
+    "kind": "moderate",
+    "rounds": 32,
+    "repetitions": 10000,
+    "sha256": "8b5783cfe9f6f5883885ff0c74351009dc5e0b04e8e575a366dfcca3d2e74bcb"
+  },
+  {
+    "name": "pressure_14",
+    "source": "workloads/pressure_14.c",
+    "seed": 611213,
+    "kind": "high",
+    "rounds": 32,
+    "repetitions": 10000,
+    "sha256": "fa8cd3b88a73bcbf3f96e4f09ed2b2e5c8f797a70a35568e6e14c9284da40a44"
+  },
+  {
+    "name": "pressure_28",
+    "source": "workloads/pressure_28.c",
+    "seed": 611213,
+    "kind": "high",
+    "rounds": 32,
+    "repetitions": 10000,
+    "sha256": "d704a65d87c9f87c5cf15abc12551502b55b33c061a324aad83c9be935579688"
+  },
+  {
+    "name": "staggered",
+    "source": "workloads/staggered.c",
+    "seed": 611213,
+    "kind": "staggered",
+    "rounds": 256,
+    "repetitions": 20000,
+    "sha256": "8661884ad1e256f21cd9570c20df97c31e93f9105fdfd127f4a0e09f41d5b432"
+  },
+  {
+    "name": "nested",
+    "source": "workloads/nested.c",
+    "seed": 611213,
+    "kind": "nested",
+    "rounds": 64,
+    "repetitions": 10000,
+    "sha256": "301a33dc39ef3a58f2b6fb5d2e7a527de611a61741471bae71546a98b79ba0b6"
+  },
+  {
+    "name": "branches",
+    "source": "workloads/branches.c",
+    "seed": 611213,
+    "kind": "blocks",
+    "rounds": 256,
+    "repetitions": 15000,
+    "sha256": "5d41632ff4b7f6494358c8c7f00647e932f3e55d37955506b9c8b553133e50db"
+  },
+  {
+    "name": "mixed_classes",
+    "source": "workloads/mixed_classes.c",
+    "seed": 611213,
+    "kind": "mixed",
+    "rounds": 128,
+    "repetitions": 20000,
+    "sha256": "b1d133d3fc81286d93bc896802d4b55a7f93047796883550670ef4ddd78d175a"
+  },
+  {
+    "name": "calls",
+    "source": "workloads/calls.c",
+    "seed": 611213,
+    "kind": "calls",
+    "rounds": 64,
+    "repetitions": 15000,
+    "sha256": "3dfc3bedb33b925b3c6cb5b82ca54e58ea03c0ada92c6f6763f94bd7b7013948"
+  },
+  {
+    "name": "call_live_8",
+    "source": "workloads/call_live_8.c",
+    "seed": 611213,
+    "kind": "long ranges across call",
+    "rounds": 1,
+    "repetitions": 1000000,
+    "sha256": "e78dd46b03bd9d48f9838d18845406f0a9c150d4e7d27bd35255dba4ad6f0265"
+  },
+  {
+    "name": "call_live_12",
+    "source": "workloads/call_live_12.c",
+    "seed": 611213,
+    "kind": "long ranges across call",
+    "rounds": 1,
+    "repetitions": 1000000,
+    "sha256": "0afb3a3a6723046baed1d0a2ca83ada0f6a57c7bd6829adf0519d75956eb29b3"
+  }
+]

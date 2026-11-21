@@ -1,0 +1,212 @@
+{
+  "decision_spent": 0,
+  "events": [
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          -2,
+          0,
+          -2
+        ],
+        "attempted": [
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          1
+        ],
+        "queue": [
+          0,
+          2
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          1,
+          0
+        ],
+        "queue": [
+          2
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          1,
+          0,
+          2
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    }
+  ],
+  "search_spent": 0,
+  "state": {
+    "allocation_attempts": 3,
+    "assignments": [
+      1,
+      0,
+      0
+    ],
+    "attempted": [
+      0,
+      1,
+      2
+    ],
+    "eviction_counts": [
+      0,
+      0,
+      0
+    ],
+    "evictions": 0,
+    "insertion_order": [
+      1,
+      0,
+      2
+    ],
+    "queue": [],
+    "retries": 0,
+    "unresolved": []
+  },
+  "stats": {
+    "budget_exhaustions": 0,
+    "discarded_nodes": 0,
+    "fallback_decisions": 0,
+    "quiescence_expansions": 0,
+    "search_invocations": 0,
+    "speculative_evictions": 0,
+    "speculative_nodes": 0,
+    "speculative_retries": 0,
+    "symmetry_reductions": 0
+  },
+  "trace": [
+    {
+      "action": "assign",
+      "move": {
+        "physical": 0,
+        "victims": []
+      },
+      "reg": 1
+    },
+    {
+      "action": "assign",
+      "move": {
+        "physical": 1,
+        "victims": []
+      },
+      "reg": 0
+    },
+    {
+      "action": "assign",
+      "move": {
+        "physical": 0,
+        "victims": []
+      },
+      "reg": 2
+    }
+  ],
+  "work": {
+    "assignment_status_checks": 3,
+    "assignment_writes": 3,
+    "attempt_marks": 3,
+    "bookkeeping_initializations": 3,
+    "commit_operations": 3,
+    "conflict_queries": 10,
+    "conflict_sort_units": 0,
+    "conflicts_collected": 1,
+    "free_register_probes": 4,
+    "heap_build_calls": 1,
+    "heap_build_items": 3,
+    "heap_pop_units": 6,
+    "heap_pops": 3,
+    "interval_spans": 3,
+    "neighbor_inspections": 7,
+    "neighbor_order_units": 0,
+    "obligation_updates": 3,
+    "physical_register_comparisons": 8,
+    "physical_register_creations": 14,
+    "priority_calculations": 3,
+    "retry_checks": 3,
+    "spill_penalty_features": 8,
+    "spill_weight_calculations": 3,
+    "state_clone_calls": 3,
+    "state_clone_entries": 45,
+    "trigger_checks": 3,
+    "use_entries": 3
+  }
+}

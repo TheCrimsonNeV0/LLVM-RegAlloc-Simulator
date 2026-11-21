@@ -1,0 +1,4293 @@
+{
+  "decision_spent": 141,
+  "events": [
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          -1,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        3
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          -1,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [
+        3,
+        5
+      ],
+      "serials": [
+        2,
+        1
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          -1,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          -1,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          0,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            1
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          0,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            1
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          0,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          0,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        6
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          -1,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        6,
+        7
+      ],
+      "serials": [
+        5,
+        4,
+        3
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "select",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 1,
+        "assignments": [
+          0,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0
+        ],
+        "queue": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5
+      ],
+      "serials": [
+        1
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        6
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        6
+      ],
+      "serials": [
+        3,
+        2
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          -1,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2,
+          0
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        6
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          -1,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2,
+          0
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        6
+      ],
+      "serials": [
+        3,
+        4
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "select",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 2,
+        "assignments": [
+          0,
+          -1,
+          -2,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1
+        ],
+        "queue": [
+          2,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        6
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        }
+      ],
+      "scores": [
+        5,
+        6
+      ],
+      "serials": [
+        2,
+        1
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          -2,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2
+        ],
+        "queue": [
+          0,
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": [
+          0
+        ]
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          -1,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2,
+          0
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        6
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          -1,
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 1,
+        "insertion_order": [
+          1,
+          2,
+          0
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        },
+        {
+          "physical": 0,
+          "victims": [
+            0
+          ]
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        6,
+        7
+      ],
+      "serials": [
+        3,
+        5,
+        4
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "select",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 3,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2
+        ],
+        "queue": [
+          3,
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        7
+      ],
+      "serials": [
+        1,
+        2
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        9
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        7,
+        7
+      ],
+      "serials": [
+        3,
+        4,
+        5
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "select",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "actions",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "ordered",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 4,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "queue": [
+          4
+        ],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        5
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "transaction",
+      "moves": [
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "evaluate",
+      "moves": [],
+      "scores": [
+        7
+      ],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        7
+      ],
+      "serials": [
+        1,
+        2
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "retain",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        },
+        {
+          "physical": -1,
+          "victims": []
+        }
+      ],
+      "scores": [
+        5,
+        7
+      ],
+      "serials": [
+        1,
+        2
+      ],
+      "state": {
+        "allocation_attempts": 0,
+        "assignments": [],
+        "attempted": [],
+        "eviction_counts": [],
+        "evictions": 0,
+        "insertion_order": [],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "kind": "select",
+      "moves": [
+        {
+          "physical": 0,
+          "victims": []
+        }
+      ],
+      "scores": [],
+      "serials": [],
+      "state": {
+        "allocation_attempts": 5,
+        "assignments": [
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "attempted": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eviction_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evictions": 0,
+        "insertion_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "queue": [],
+        "retries": 0,
+        "unresolved": []
+      }
+    }
+  ],
+  "search_spent": 1782,
+  "state": {
+    "allocation_attempts": 5,
+    "assignments": [
+      0,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "attempted": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "eviction_counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "evictions": 0,
+    "insertion_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "queue": [],
+    "retries": 0,
+    "unresolved": []
+  },
+  "stats": {
+    "budget_exhaustions": 0,
+    "discarded_nodes": 1,
+    "fallback_decisions": 0,
+    "quiescence_expansions": 1,
+    "search_invocations": 5,
+    "speculative_evictions": 2,
+    "speculative_nodes": 22,
+    "speculative_retries": 2,
+    "symmetry_reductions": 0
+  },
+  "trace": [
+    {
+      "action": "assign",
+      "move": {
+        "physical": 0,
+        "victims": []
+      },
+      "reg": 0
+    },
+    {
+      "action": "spill",
+      "move": {
+        "physical": -1,
+        "victims": []
+      },
+      "reg": 1
+    },
+    {
+      "action": "spill",
+      "move": {
+        "physical": -1,
+        "victims": []
+      },
+      "reg": 2
+    },
+    {
+      "action": "assign",
+      "move": {
+        "physical": 0,
+        "victims": []
+      },
+      "reg": 3
+    },
+    {
+      "action": "assign",
+      "move": {
+        "physical": 0,
+        "victims": []
+      },
+      "reg": 4
+    }
+  ],
+  "work": {
+    "action_candidates": 42,
+    "assignment_deletions": 2,
+    "assignment_status_checks": 22,
+    "assignment_writes": 22,
+    "attempt_marks": 22,
+    "beam_sort_units": 34,
+    "bookkeeping_initializations": 5,
+    "budget_checks": 18,
+    "candidate_evaluations": 16,
+    "candidate_selection_comparisons": 8,
+    "commit_operations": 5,
+    "conflict_queries": 84,
+    "conflict_sort_units": 0,
+    "conflicts_collected": 24,
+    "evaluation_features": 117,
+    "evaluation_order_units": 60,
+    "eviction_count_updates": 2,
+    "eviction_decisions": 2,
+    "eviction_limit_checks": 9,
+    "eviction_status_checks": 2,
+    "free_register_probes": 38,
+    "heap_build_calls": 1,
+    "heap_build_items": 5,
+    "heap_pop_units": 52,
+    "heap_pops": 22,
+    "heap_push_units": 6,
+    "heap_pushes": 2,
+    "interval_spans": 5,
+    "move_order_features": 22,
+    "move_order_units": 18,
+    "neighbor_inspections": 108,
+    "neighbor_order_units": 10,
+    "obligation_updates": 24,
+    "physical_register_comparisons": 18,
+    "physical_register_creations": 1,
+    "priority_calculations": 7,
+    "pruning_tests": 25,
+    "quiescence_checks": 15,
+    "quiescence_expansions": 1,
+    "retries": 2,
+    "retry_checks": 22,
+    "search_expansions": 13,
+    "spill_penalty_features": 13,
+    "spill_weight_calculations": 5,
+    "state_clone_calls": 22,
+    "state_clone_entries": 452,
+    "symmetry_checks": 7,
+    "symmetry_entries": 29,
+    "trigger_checks": 5,
+    "use_entries": 7,
+    "victim_weight_reads": 16
+  }
+}

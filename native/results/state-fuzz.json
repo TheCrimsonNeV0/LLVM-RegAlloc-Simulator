@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "cases": 400,
+  "seeds": 100,
+  "seed_offset": 932148,
+  "scope": "Actions, order, evaluator, select, valid/invalid/interrupted transactions, branch isolation and ledgers on legal abstract states"
+}

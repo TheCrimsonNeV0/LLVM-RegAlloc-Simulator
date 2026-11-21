@@ -1,0 +1,905 @@
+--- a/llvm/lib/CodeGen/CMakeLists.txt
++++ b/llvm/lib/CodeGen/CMakeLists.txt
+@@ -185,6 +185,8 @@
+   RegAllocEvictionAdvisor.cpp
+   RegAllocFast.cpp
+   RegAllocGreedy.cpp
++  ChessRA.cpp
++  ChessPolicy.cpp
+   RegAllocPBQP.cpp
+   RegAllocPriorityAdvisor.cpp
+   RegAllocScore.cpp
+@@ -291,3 +293,6 @@
+ add_subdirectory(AsmPrinter)
+ add_subdirectory(MIRParser)
+ add_subdirectory(GlobalISel)
++
++# The standalone policy uses exceptions for transactional budget interruption.
++set_source_files_properties(ChessPolicy.cpp PROPERTIES COMPILE_FLAGS "-fexceptions -fno-fast-math -ffp-contract=off")
+--- a/llvm/lib/CodeGen/RegAllocGreedy.cpp
++++ b/llvm/lib/CodeGen/RegAllocGreedy.cpp
+@@ -12,6 +12,7 @@
+ //===----------------------------------------------------------------------===//
+ 
+ #include "RegAllocGreedy.h"
++#include "ChessRA.h"
+ #include "AllocationOrder.h"
+ #include "InterferenceCache.h"
+ #include "RegAllocBase.h"
+@@ -2856,6 +2857,12 @@
+   if (!hasVirtRegAlloc())
+     return false;
+ 
++  if (tryChessRA(*MF, *MRI, *LIS, *Matrix, *VRM, *LSS, *TRI, RegClassInfo,
++                 [&](Register R) { return shouldAllocateRegister(R); })) {
++    if (VerifyEnabled) MF->verify(LIS, Indexes, "After ChessRA", &errs());
++    return true;
++  }
++
+   // Renumber to get accurate and consistent results from
+   // SlotIndexes::getApproxInstrDistance.
+   Indexes->packIndexes();
+--- /dev/null
++++ b/llvm/lib/CodeGen/ChessRA.h
+@@ -0,0 +1,18 @@
++#pragma once
++#include "llvm/ADT/STLFunctionalExtras.h"
++#include "llvm/CodeGen/Register.h"
++namespace llvm {
++class MachineFunction;
++class MachineRegisterInfo;
++class LiveIntervals;
++class LiveRegMatrix;
++class TargetRegisterInfo;
++class VirtRegMap;
++class LiveStacks;
++class RegisterClassInfo;
++// Returns true only after the experimental engine has committed an entire
++// supported function. False leaves all allocation assignments untouched.
++bool tryChessRA(MachineFunction &, MachineRegisterInfo &, LiveIntervals &,
++                LiveRegMatrix &, VirtRegMap &, LiveStacks &, const TargetRegisterInfo &, RegisterClassInfo &,
++                function_ref<bool(Register)> ShouldAllocate);
++}
+--- /dev/null
++++ b/llvm/lib/CodeGen/ChessRA.cpp
+@@ -0,0 +1,279 @@
++// LLVM 21.1.0 adapter. Policy choices live exclusively in ChessPolicy.cpp.
++#include "ChessRA.h"
++#include "ChessPolicy.h"
++#include "llvm/ADT/DenseMap.h"
++#include "llvm/CodeGen/LiveIntervals.h"
++#include "llvm/CodeGen/LiveRegMatrix.h"
++#include "llvm/CodeGen/MachineFunction.h"
++#include "llvm/CodeGen/MachineInstr.h"
++#include "llvm/CodeGen/MachineRegisterInfo.h"
++#include "llvm/CodeGen/MachineFrameInfo.h"
++#include "llvm/CodeGen/TargetInstrInfo.h"
++#include "llvm/CodeGen/TargetSubtargetInfo.h"
++#include "llvm/CodeGen/VirtRegMap.h"
++#include "llvm/CodeGen/SlotIndexes.h"
++#include "llvm/CodeGen/LiveStacks.h"
++#include "llvm/CodeGen/TargetFrameLowering.h"
++#include "llvm/CodeGen/RegisterClassInfo.h"
++#include "llvm/CodeGen/TargetRegisterInfo.h"
++#include "llvm/Support/CommandLine.h"
++#include "llvm/Support/ErrorHandling.h"
++#include "llvm/Support/Timer.h"
++#include "llvm/Pass.h"
++#include "llvm/Support/raw_ostream.h"
++#include <chrono>
++#include <algorithm>
++#include <fstream>
++#include <cctype>
++#include <iterator>
++#include <map>
++#include <set>
++using namespace llvm;
++static cl::opt<bool> Enable("chessra-enable", cl::init(false));
++static cl::opt<std::string> Trigger("chessra-trigger", cl::init("conflict_triggered"));
++static cl::opt<std::string> Risk("chessra-risk", cl::init("sum"));
++static cl::opt<int> Depth("chessra-depth", cl::init(2));
++static cl::opt<int> Width("chessra-width", cl::init(3));
++static cl::opt<int> Quiescence("chessra-quiescence-depth", cl::init(2));
++static cl::opt<unsigned long long> GlobalBudget("chessra-global-budget", cl::init(100000));
++static cl::opt<unsigned long long> DecisionBudget("chessra-decision-budget", cl::init(10000));
++static cl::opt<int> Cap("chessra-eviction-cap", cl::init(2));
++static cl::opt<unsigned> Registers("chessra-registers", cl::init(0),
++    cl::desc("Limit uniform physical pool (0 uses all common legal candidates)"));
++static cl::opt<unsigned> ScratchCount("chessra-spill-scratch", cl::init(0),
++    cl::desc("Reserve a fixed common scratch pool outside K for whole-range spill lowering"));
++static cl::opt<bool> Report("chessra-report", cl::init(false));
++static cl::opt<bool> Trace("chessra-trace", cl::init(false));
++static cl::opt<std::string> DumpPrefix("chessra-dump-prefix", cl::init(""));
++static cl::opt<bool> Require("chessra-require", cl::init(false),
++    cl::desc("Fail instead of delegating an unsupported function to Greedy"));
++
++bool llvm::tryChessRA(MachineFunction &MF, MachineRegisterInfo &MRI,
++    LiveIntervals &LIS, LiveRegMatrix &Matrix, VirtRegMap &VRM, LiveStacks &LSS, const TargetRegisterInfo &TRI,
++    RegisterClassInfo &RCI, function_ref<bool(Register)> ShouldAllocate) {
++  if (!Enable) return false;
++  auto Started = std::chrono::steady_clock::now();
++  NamedRegionTimer Timer("chessra", "ChessRA preflight, policy and assignment",
++                         "regalloc", "Register Allocation", TimePassesIsEnabled);
++  auto fallback = [&](StringRef Reason) {
++    if (Report) errs() << "CHESSRA function=" << MF.getName()
++                       << " status=llvm_fallback reason=" << Reason << '\n';
++    if (Require) report_fatal_error(Twine("ChessRA unsupported: ")+Reason);
++    return false;
++  };
++  if (Depth<1 || Width<1 || Quiescence<0 || Cap<0 ||
++      (Trigger!="all_decisions" && Trigger!="conflict_triggered") ||
++      (Risk!="sum" && Risk!="max")) report_fatal_error("invalid ChessRA configuration");
++  if (MF.size()!=1) return fallback("multiple_blocks");
++  chessra::Problem P;
++  P.config.trigger=Trigger; P.config.risk=Risk;
++  P.config.depth=Depth; P.config.width=Width; P.config.quiescence_depth=Quiescence;
++  P.config.global_work_budget=GlobalBudget; P.config.decision_work_budget=DecisionBudget;
++  // Target equivalence has not been proven. No physical assignments are merged.
++  P.config.symmetry_reduction=false; P.cap=Cap;
++  DenseMap<Register,int> IDs;
++  SmallVector<Register,32> VRegs;
++  SmallVector<const TargetRegisterClass *,8> Classes;
++  for (unsigned I=0;I<MRI.getNumVirtRegs();++I) {
++    Register R=Register::index2VirtReg(I);
++    if (MRI.reg_nodbg_empty(R)) continue;
++    if (!ShouldAllocate(R)) return fallback("filtered_register_allocation");
++    if (!MRI.hasOneDef(R)) return fallback("multiple_or_missing_definitions");
++    auto &LI=LIS.getInterval(R);
++    if (LI.empty() || LI.hasSubRanges() || !LI.isSpillable()) return fallback("empty_subrange_or_unspillable");
++    auto *ThisRC=MRI.getRegClass(R);
++    if (llvm::find(Classes,ThisRC)==Classes.end()) Classes.push_back(ThisRC);
++    IDs[R]=VRegs.size(); VRegs.push_back(R);
++    chessra::Value V; V.name="v"+std::to_string(I); P.values.push_back(std::move(V));
++  }
++  if (VRegs.empty()) return fallback("no_virtual_registers");
++  SmallVector<MachineInstr *,32> OriginalInstructions;
++  std::vector<bool> Defined(VRegs.size(),false);
++  int Index=0;
++  for (auto &MI:MF.front()) {
++    if (MI.isDebugInstr()) continue;
++    if (MI.isMetaInstruction()) return fallback("non_debug_meta_instruction");
++    if (MI.isInlineAsm() || MI.isCall() || MI.isPHI() || MI.isBundled()) return fallback("asm_call_phi_or_bundle");
++    chessra::Instruction Ins;
++    for (auto &MO:MI.operands()) {
++      if (!MO.isReg() || !MO.getReg().isVirtual()) continue;
++      if (MO.getSubReg() || MO.isEarlyClobber() || MO.isTied() || MO.isUndef() || MO.isInternalRead())
++        return fallback("constrained_virtual_operand");
++      auto It=IDs.find(MO.getReg());
++      if (It==IDs.end()) return fallback("unmapped_virtual_operand");
++      int ID=It->second;
++      if (MO.isDef()) {
++        if (Ins.dest>=0 || Defined[ID]) return fallback("non_single_definition_instruction");
++        Ins.dest=ID;
++      }
++      if (MO.readsReg()) {
++        if (!Defined[ID]) return fallback("use_before_definition");
++        Ins.sources.push_back(ID); P.values[ID].uses.push_back(Index); P.values[ID].end=Index;
++      }
++    }
++    if (Ins.dest>=0) {
++      Defined[Ins.dest]=true; P.values[Ins.dest].start=P.values[Ins.dest].end=Index;
++    }
++    OriginalInstructions.push_back(&MI);
++    P.program.push_back(std::move(Ins)); ++Index;
++  }
++  for (bool D:Defined) if (!D) return fallback("missing_definition");
++  SmallVector<MCPhysReg,32> Physical;
++  for (MCPhysReg R:RCI.getOrder(Classes.front())) {
++    bool Legal=true;
++    for (auto *Class:Classes) if (!Class->contains(R)) { Legal=false; break; }
++    if (!Legal) continue;
++    for (Register V:VRegs) if (Matrix.checkInterference(LIS.getInterval(V),R)!=LiveRegMatrix::IK_Free) { Legal=false; break; }
++    if (!Legal) continue;
++    for (MCPhysReg Previous:Physical) if (TRI.regsOverlap(R,Previous)) return fallback("aliasing_candidate_pool");
++    Physical.push_back(R);
++  }
++  SmallVector<MCPhysReg,8> Scratch;
++  if (ScratchCount) {
++    if (ScratchCount>=Physical.size()) return fallback("insufficient_common_scratch_pool");
++    Scratch.append(Physical.end()-ScratchCount,Physical.end());
++    Physical.resize(Physical.size()-ScratchCount);
++  }
++  if (Registers && Physical.size()>Registers) Physical.resize(Registers);
++  if (Physical.empty()) return fallback("no_common_legal_candidates");
++  P.k=Physical.size();
++  // Exact target liveness determines edges. Instruction spans remain original
++  // definition/last-use indices, not SlotIndex distances or spill weights.
++  for (unsigned I=0;I<VRegs.size();++I) for (unsigned J=I+1;J<VRegs.size();++J)
++    if (LIS.getInterval(VRegs[I]).overlaps(LIS.getInterval(VRegs[J]))) {
++      P.values[I].neighbors.push_back(J); P.values[J].neighbors.push_back(I);
++    }
++  if (!DumpPrefix.empty()) {
++    std::string Name=MF.getName().str();
++    for (char &C:Name) if (!std::isalnum(static_cast<unsigned char>(C)) && C!='_') C='_';
++    std::string Path=DumpPrefix+"."+Name;
++    std::ofstream Frozen(Path+".input");
++    if (!Frozen) report_fatal_error("cannot open ChessRA input dump");
++    chessra::write_problem(Frozen,P);
++    std::ofstream Mapping(Path+".mapping.txt");
++    if (!Mapping) report_fatal_error("cannot open ChessRA physical mapping dump");
++    for (MCPhysReg R:Physical) Mapping<<TRI.getName(R)<<'\n';
++    std::ofstream ScratchMap(Path+".scratch.txt");
++    if (!ScratchMap) report_fatal_error("cannot open ChessRA scratch mapping dump");
++    for (MCPhysReg R:Scratch) ScratchMap<<TRI.getName(R)<<'\n';
++  }
++  chessra::Engine Engine(std::move(P));
++  auto Result=Engine.run();
++  unsigned SpillCount=0;
++  for (int A:Result.state.assignments) if (A<0) ++SpillCount;
++  if (SpillCount && Scratch.empty()) {
++    if (Report) errs()<<"CHESSRA policy_executed function="<<MF.getName()
++                     <<" speculative_nodes="<<Result.stats.at("speculative_nodes")<<'\n';
++    return fallback("whole_range_spill_requires_lowering");
++  }
++  if (SpillCount) for (unsigned I=0;I<VRegs.size();++I) if (Result.state.assignments[I]<0) {
++    auto *RC=MRI.getRegClass(VRegs[I]);
++    if (!TRI.getSpillSize(*RC) || TRI.getSpillAlign(*RC)>MF.getSubtarget().getFrameLowering()->getStackAlign())
++      return fallback("spill_alignment_requires_frame_extension");
++  }
++  // Mechanically plan instruction-local temporaries, independent of the search.
++  // One scratch per distinct spilled source and a distinct scratch for a spilled
++  // destination. All are outside the original-value pool. No new virtual ranges.
++  struct SpillPlan { MachineInstr *MI; std::vector<int> sources; int dest=-1; std::map<int,MCPhysReg> temps; };
++  std::vector<SpillPlan> Plans;
++  unsigned Reloads=0,Stores=0;
++  for (unsigned I=0;I<OriginalInstructions.size();++I) {
++    auto *MI=OriginalInstructions[I]; const auto &Ins=Engine.problem.program[I];
++    SpillPlan Plan; Plan.MI=MI;
++    std::set<int> seen;
++    for (int S:Ins.sources) if (Result.state.assignments[S]<0 && seen.insert(S).second) Plan.sources.push_back(S);
++    if (Ins.dest>=0 && Result.state.assignments[Ins.dest]<0) Plan.dest=Ins.dest;
++    std::vector<int> Needed=Plan.sources;
++    if (Plan.dest>=0) Needed.push_back(Plan.dest);
++    if (Needed.empty()) continue;
++    // A spill store cannot follow a terminator, and physical operands must not
++    // be clobbered by a reload immediately before the original instruction.
++    if (Plan.dest>=0 && MI->isTerminator()) return fallback("terminator_spill_definition");
++    std::set<MCPhysReg> Used;
++    for (int V:Needed) {
++      MCPhysReg Chosen=0;
++      for (MCPhysReg R:Scratch) {
++        if (Used.count(R)) continue;
++        bool Blocked=false;
++        for (auto &MO:MI->operands()) if (MO.isReg() && MO.getReg().isPhysical() && MO.getReg() &&
++            TRI.regsOverlap(R,MO.getReg())) { Blocked=true; break; }
++        if (!Blocked) { Chosen=R; break; }
++      }
++      if (!Chosen) return fallback("insufficient_instruction_scratch");
++      Used.insert(Chosen); Plan.temps[V]=Chosen;
++    }
++    Reloads+=Plan.sources.size(); Stores+=Plan.dest>=0;
++    Plans.push_back(std::move(Plan));
++  }
++  if (SpillCount) for (auto &MI:MF.front()) if (MI.isDebugInstr())
++    for (auto &MO:MI.operands()) if (MO.isReg() && MO.getReg().isVirtual()) {
++      auto It=IDs.find(MO.getReg());
++      if (It!=IDs.end() && Result.state.assignments[It->second]<0) return fallback("unlowered_debug_spill");
++    }
++  // Validate every assignment before the first mutation, including conflicts
++  // between distinct physical registers through target aliases.
++  for (unsigned I=0;I<VRegs.size();++I) {
++    if (Result.state.assignments[I]<0) continue;
++    MCPhysReg R=Physical[Result.state.assignments[I]];
++    if (Matrix.checkInterference(LIS.getInterval(VRegs[I]),R)!=LiveRegMatrix::IK_Free)
++      return fallback("precommit_legality");
++    for (unsigned J=0;J<I;++J)
++      if (Result.state.assignments[J]>=0 && TRI.regsOverlap(R,Physical[Result.state.assignments[J]]) &&
++          LIS.getInterval(VRegs[I]).overlaps(LIS.getInterval(VRegs[J])))
++        return fallback("precommit_alias_conflict");
++  }
++  // No target or allocation mutation precedes this point.
++  std::vector<int> Slots(VRegs.size(),-1);
++  for (unsigned I=0;I<VRegs.size();++I) {
++    if (Result.state.assignments[I]<0) Slots[I]=VRM.assignVirt2StackSlot(VRegs[I]);
++    else Matrix.assign(LIS.getInterval(VRegs[I]),Physical[Result.state.assignments[I]]);
++  }
++  auto *TII=MF.getSubtarget().getInstrInfo();
++  for (auto &Plan:Plans) {
++    auto &MBB=*Plan.MI->getParent();
++    for (int S:Plan.sources)
++      TII->loadRegFromStackSlot(MBB,Plan.MI->getIterator(),Plan.temps.at(S),Slots[S],MRI.getRegClass(VRegs[S]),&TRI,Register());
++    for (auto &MO:Plan.MI->operands()) if (MO.isReg() && MO.getReg().isVirtual()) {
++      auto It=IDs.find(MO.getReg());
++      if (It==IDs.end() || Result.state.assignments[It->second]>=0) continue;
++      MO.setReg(Plan.temps.at(It->second));
++      if (MO.isUse()) MO.setIsKill(false);
++      if (MO.isDef()) MO.setIsDead(false);
++    }
++    if (Plan.dest>=0)
++      TII->storeRegToStackSlot(MBB,std::next(Plan.MI->getIterator()),Plan.temps.at(Plan.dest),true,
++          Slots[Plan.dest],MRI.getRegClass(VRegs[Plan.dest]),&TRI,Register());
++  }
++  if (SpillCount) {
++    Matrix.invalidateVirtRegs();
++    for (auto &MI:MF.front()) if (!MI.isMetaInstruction() && !LIS.getSlotIndexes()->hasIndex(MI)) LIS.InsertMachineInstrInMaps(MI);
++    for (unsigned I=0;I<VRegs.size();++I) if (Result.state.assignments[I]<0) {
++      // Keep each whole-range memory location distinct. Conservative whole-block
++      // stack liveness covers dead-definition stores as well as final reloads.
++      auto &Stack=LSS.getOrCreateInterval(Slots[I],MRI.getRegClass(VRegs[I]));
++      auto *Value=Stack.getNextValue(SlotIndex(),LSS.getVNInfoAllocator());
++      Stack.addSegment(LiveRange::Segment(LIS.getMBBStartIdx(&MF.front()),LIS.getMBBEndIdx(&MF.front()),Value));
++      LIS.removeInterval(VRegs[I]);
++    }
++    for (MCPhysReg R:Scratch) LIS.removeAllRegUnitsForPhysReg(R);
++  }
++  if (Trace) for (auto &D:Result.trace) {
++    errs()<<"CHESSRA_TRACE function="<<MF.getName()<<" action="<<D.action
++          <<" value="<<Engine.problem.values[D.reg].name<<" physical=";
++    if (D.move.physical>=0) errs()<<TRI.getName(Physical[D.move.physical]); else errs()<<"none";
++    errs()<<" victims=";
++    for (int V:D.move.victims) errs()<<Engine.problem.values[V].name<<',';
++    errs()<<'\n';
++  }
++  auto Elapsed=std::chrono::duration<double>(std::chrono::steady_clock::now()-Started).count();
++  if (Report) errs()<<"CHESSRA function="<<MF.getName()<<" status=experimental"
++      <<" trigger="<<Trigger<<" risk="<<Risk<<" k="<<Physical.size()
++      <<" scratch="<<Scratch.size()<<" spills="<<SpillCount<<" spill_stores="<<Stores<<" spill_reloads="<<Reloads
++      <<" classes="<<Classes.size()<<" values="<<VRegs.size()<<" search_invocations="<<Result.stats.at("search_invocations")
++      <<" speculative_nodes="<<Result.stats.at("speculative_nodes")
++      <<" budget_exhaustions="<<Result.stats.at("budget_exhaustions")
++      <<" algorithmic_fallbacks="<<Result.stats.at("fallback_decisions")
++      <<" evictions="<<Result.state.evictions<<" retries="<<Result.state.retries
++      <<" search_awu="<<Result.work.search_spent<<" seconds="<<Elapsed<<'\n';
++  return true;
++}
+--- /dev/null
++++ b/llvm/lib/CodeGen/ChessPolicy.h
+@@ -0,0 +1,107 @@
++// Native transcription of search_allocator.py at 516862d9f9610f2ea648452bdf049eb41c75ff68.
++#pragma once
++#include <cstdint>
++#include <map>
++#include <set>
++#include <string>
++#include <vector>
++#include <stdexcept>
++#include <utility>
++#include <functional>
++#include <iosfwd>
++
++namespace chessra {
++using Counts = std::map<std::string, std::uint64_t>;
++struct Config {
++  std::string trigger = "conflict_triggered", risk = "sum";
++  int depth = 2, width = 3, quiescence_depth = 2;
++  std::uint64_t global_work_budget = 100000, decision_work_budget = 10000;
++  bool symmetry_reduction = true;
++};
++struct Value {
++  std::string name;
++  int start = 0, end = 0;
++  std::vector<int> uses, neighbors, ordered_neighbors;
++  double weight = 0, penalty = 0;
++};
++struct Instruction {
++  int dest = -1;
++  std::vector<int> sources;
++  double frequency = 1;
++};
++struct Problem {
++  std::vector<Value> values; // Original Python insertion order, never identifier order.
++  std::vector<Instruction> program;
++  int k = 2, cap = 2;
++  double store = 1, reload = 1;
++  Config config;
++};
++struct BudgetExhausted {};
++struct Work {
++  Counts counts;
++  double search_spent = 0, decision_spent = 0;
++  bool active = false;
++  std::uint64_t global_limit = 0, decision_limit = 0;
++  void add(const std::string &op, std::uint64_t n = 1);
++  void heap(const std::string &op, std::size_t size);
++  void begin(const Config &config);
++};
++// -2: pending; -1: whole-range spill; nonnegative: physical-register index.
++struct State {
++  std::vector<int> assignments, insertion_order, queue, eviction_counts;
++  std::set<int> attempted, unresolved;
++  std::uint64_t allocation_attempts = 0, evictions = 0, retries = 0;
++};
++struct Move {
++  int physical = -1;
++  std::vector<int> victims;
++  bool operator==(const Move &b) const { return physical == b.physical && victims == b.victims; }
++};
++struct Event {
++  std::string kind;
++  State state;
++  std::vector<Move> moves;
++  std::vector<double> scores;
++  std::vector<std::uint64_t> serials;
++};
++struct Decision { std::string action; int reg; Move move; };
++struct Result {
++  State state;
++  std::vector<Decision> trace;
++  Counts stats;
++  Work work;
++};
++class Engine {
++public:
++  Problem problem;
++  Work work;
++  Counts stats;
++  std::function<void(const Event &)> observer; // Diagnostics only; never charged.
++  explicit Engine(Problem p, bool prepare = true);
++  State initial();
++  bool before(int a, int b) const;
++  std::vector<int> conflicts(const State &, int reg, int physical);
++  std::pair<bool, double> eligible(const State &, int reg, const std::vector<int> &);
++  int free_register(const State &, int reg);
++  std::vector<Move> actions(const State &, int reg, bool symmetry = true);
++  double displacement(const State &, int reg, const Move &);
++  double evaluate(const State &);
++  std::vector<Move> ordered_moves(const State &);
++  State transaction(const State &, const Move &, bool speculative = false);
++  Move greedy_move(const State &);
++  std::pair<State, Move> select(const State &);
++  Result run();
++private:
++  int priority(int reg);
++  void assign(State &, int reg, int physical);
++  void spill(State &, int reg);
++  void evict(State &, int reg);
++  void physical_check(int physical);
++  void push(State &, int reg);
++};
++// CPython math.fsum semantics for finite nonnegative costs and signed ordering costs.
++double accurate_sum(const std::vector<double> &values);
++double python_sum(const std::vector<double> &values);
++const std::map<std::string, double> &coefficients();
++void write_problem(std::ostream &, const Problem &, const std::string &operation = "run");
++}
+--- /dev/null
++++ b/llvm/lib/CodeGen/ChessPolicy.cpp
+@@ -0,0 +1,448 @@
++#include "ChessPolicy.h"
++#include <algorithm>
++#include <cmath>
++#include <tuple>
++#include <limits>
++#include <ostream>
++#include <iomanip>
++
++namespace chessra {
++namespace {
++std::uint64_t bits(std::uint64_t n) { std::uint64_t b=0; while(n) { ++b; n >>= 1; } return b; }
++std::uint64_t sort_units(std::size_t n) { return n ? n * bits(n-1) : 0; }
++}
++const std::map<std::string,double> &coefficients() {
++  static const std::map<std::string,double> c = {
++    {"interval_spans", 1.0},
++    {"use_entries", 1.0},
++    {"spill_weight_calculations", 1.0},
++    {"priority_calculations", 1.0},
++    {"physical_register_creations", 1.0},
++    {"bookkeeping_initializations", 1.0},
++    {"heap_build_calls", 0.0},
++    {"heap_build_items", 1.0},
++    {"heap_pushes", 0.0},
++    {"heap_push_units", 1.0},
++    {"heap_pops", 0.0},
++    {"heap_pop_units", 1.0},
++    {"retry_checks", 1.0},
++    {"retries", 0.0},
++    {"attempt_marks", 1.0},
++    {"free_register_probes", 0.0},
++    {"conflict_queries", 1.0},
++    {"neighbor_inspections", 1.0},
++    {"conflicts_collected", 1.0},
++    {"conflict_sort_units", 1.0},
++    {"candidate_evaluations", 1.0},
++    {"victim_weight_reads", 1.0},
++    {"eviction_limit_checks", 1.0},
++    {"candidate_records", 1.0},
++    {"candidate_selection_comparisons", 1.0},
++    {"eviction_decisions", 0.0},
++    {"eviction_status_checks", 1.0},
++    {"assignment_deletions", 1.0},
++    {"eviction_count_updates", 1.0},
++    {"assignment_status_checks", 1.0},
++    {"physical_register_comparisons", 1.0},
++    {"assignment_writes", 1.0},
++    {"spill_penalty_features", 1.0},
++    {"trigger_checks", 1.0},
++    {"budget_checks", 1.0},
++    {"state_clone_calls", 1.0},
++    {"state_clone_entries", 2.0},
++    {"search_expansions", 1.0},
++    {"evaluation_features", 1.0},
++    {"pruning_tests", 1.0},
++    {"action_candidates", 1.0},
++    {"move_order_features", 1.0},
++    {"move_order_units", 1.0},
++    {"beam_sort_units", 1.0},
++    {"symmetry_entries", 1.0},
++    {"symmetry_checks", 1.0},
++    {"obligation_updates", 1.0},
++    {"quiescence_checks", 1.0},
++    {"quiescence_expansions", 0.0},
++    {"commit_operations", 1.0},
++    {"neighbor_order_units", 1.0},
++    {"evaluation_order_units", 1.0},
++  }; return c;
++}
++void Work::add(const std::string &op, std::uint64_t n) {
++  double charge = coefficients().at(op)*n;
++  if(active) {
++    if(static_cast<long double>(search_spent+charge)>global_limit ||
++       static_cast<long double>(decision_spent+charge)>decision_limit) throw BudgetExhausted{};
++    search_spent += charge; decision_spent += charge;
++  }
++  counts[op] += n;
++}
++void Work::heap(const std::string &op, std::size_t n) {
++  if(!n || (op!="push" && op!="pop")) throw std::invalid_argument("invalid heap charge");
++  add(op=="push" ? "heap_pushes" : "heap_pops");
++  add("heap_"+op+"_units", 1+bits(n-1));
++}
++void Work::begin(const Config &c) {
++  add("budget_checks"); decision_spent=0;
++  global_limit=c.global_work_budget; decision_limit=c.decision_work_budget;
++  if(static_cast<long double>(search_spent)>=global_limit || !decision_limit) throw BudgetExhausted{};
++  active=true;
++}
++// Expansion partials and final half-even correction follow CPython math.fsum.
++// Compiler builds prohibit fast-math/contraction; intermediates are binary64.
++double accurate_sum(const std::vector<double> &values) {
++  std::vector<double> partials;
++  for(double x:values) {
++    std::size_t i=0;
++    for(double y:partials) {
++      if(std::abs(x)<std::abs(y)) std::swap(x,y);
++      double hi=x+y;
++      if(!std::isfinite(hi)) throw std::overflow_error("fsum intermediate overflow");
++      double yr=hi-x, lo=y-yr;
++      if(lo!=0) partials[i++]=lo;
++      x=hi;
++    }
++    partials.resize(i);
++    if(x!=0) partials.push_back(x);
++  }
++  if(partials.empty()) return 0;
++  std::size_t n=partials.size(); double hi=partials[--n], lo=0;
++  while(n) {
++    double x=hi, y=partials[--n]; hi=x+y;
++    double yr=hi-x; lo=y-yr;
++    if(lo!=0) break;
++  }
++  if(n && ((lo<0 && partials[n-1]<0) || (lo>0 && partials[n-1]>0))) {
++    double y=lo*2, x=hi+y, yr=x-hi;
++    if(y==yr) hi=x;
++  }
++  return hi;
++}
++// Python >=3.12 float sum uses compensated summation (Neumaier).
++double python_sum(const std::vector<double> &values) {
++  double hi=0, lo=0;
++  for(double x:values) {
++    double t=hi+x;
++    lo += std::abs(hi)>=std::abs(x) ? (hi-t)+x : (x-t)+hi;
++    hi=t;
++  }
++  return lo && std::isfinite(lo) ? hi+lo : hi;
++}
++Engine::Engine(Problem p, bool prepare): problem(std::move(p)) {
++  const auto &c=problem.config;
++  if(!std::isfinite(problem.store) || !std::isfinite(problem.reload) || problem.store<0 || problem.reload<0)
++    throw std::invalid_argument("invalid execution cost");
++  if(problem.k<1 || problem.cap<0 || c.depth<1 || c.width<1 || c.quiescence_depth<0 ||
++     (c.trigger!="all_decisions" && c.trigger!="conflict_triggered") || (c.risk!="sum" && c.risk!="max"))
++    throw std::invalid_argument("invalid configuration");
++  std::set<std::string> names;
++  for(std::size_t i=0;i<problem.values.size();++i) {
++    auto &v=problem.values[i];
++    if(!names.insert(v.name).second || v.start<0 || v.end<v.start) throw std::invalid_argument("invalid value");
++    std::set<int> unique;
++    for(int n:v.neighbors) {
++      if(n<0 || n>=int(problem.values.size()) || n==int(i) || !unique.insert(n).second)
++        throw std::invalid_argument("invalid graph");
++      const auto &other=problem.values[n].neighbors;
++      if(std::find(other.begin(),other.end(),i)==other.end()) throw std::invalid_argument("asymmetric graph");
++    }
++    v.ordered_neighbors=v.neighbors;
++    std::sort(v.ordered_neighbors.begin(),v.ordered_neighbors.end(),[&](int a,int b){return problem.values[a].name<problem.values[b].name;});
++  }
++  if(prepare) {
++    std::set<int> defined;
++    for(const auto &ins:problem.program) {
++      work.add("spill_penalty_features",1+ins.sources.size());
++      if(!std::isfinite(ins.frequency) || ins.frequency<0) throw std::invalid_argument("invalid frequency");
++      if(ins.dest>=0) {
++        if(ins.dest>=int(problem.values.size()) || !defined.insert(ins.dest).second) throw std::invalid_argument("invalid definition");
++        problem.values[ins.dest].penalty=ins.frequency*problem.store;
++      }
++      std::set<int> sources(ins.sources.begin(),ins.sources.end());
++      for(int s:sources) {
++        if(!defined.count(s)) throw std::invalid_argument("use before definition");
++        problem.values[s].penalty += ins.frequency*problem.reload;
++      }
++    }
++    if(defined.size()!=problem.values.size()) throw std::invalid_argument("missing definitions");
++    work.add("interval_spans",problem.values.size());
++    for(auto &v:problem.values) {
++      work.add("use_entries",v.uses.size()); work.add("spill_weight_calculations");
++      std::set<int> unique(v.uses.begin(),v.uses.end());
++      v.weight=double(1+unique.size())/(std::int64_t(v.end)-v.start+1);
++      if(!std::isfinite(v.penalty) || v.penalty<0) throw std::invalid_argument("invalid penalty");
++    }
++    work.add("physical_register_creations",problem.k);
++  }
++  for(const auto &v:problem.values) work.add("neighbor_order_units",sort_units(v.neighbors.size()));
++  for(const auto &name:{"search_invocations","speculative_nodes","speculative_evictions","speculative_retries",
++      "quiescence_expansions","discarded_nodes","symmetry_reductions","budget_exhaustions","fallback_decisions"}) stats[name]=0;
++}
++bool Engine::before(int a,int b) const {
++  const auto &x=problem.values[a], &y=problem.values[b];
++  std::int64_t lx=std::int64_t(x.end)-x.start+1, ly=std::int64_t(y.end)-y.start+1;
++  return std::make_tuple(lx>2LL*problem.k?0:1,lx>2LL*problem.k?-lx:x.start,x.name)<
++         std::make_tuple(ly>2LL*problem.k?0:1,ly>2LL*problem.k?-ly:y.start,y.name);
++}
++int Engine::priority(int r) { work.add("priority_calculations"); return r; }
++State Engine::initial() {
++  State s; auto n=problem.values.size(); s.assignments.assign(n,-2); s.eviction_counts.assign(n,0);
++  for(std::size_t r=0;r<n;++r) s.queue.push_back(priority(r));
++  std::sort(s.queue.begin(),s.queue.end(),[&](int a,int b){return before(a,b);});
++  work.add("heap_build_calls"); work.add("heap_build_items",n); work.add("bookkeeping_initializations",n);
++  return s;
++}
++std::vector<int> Engine::conflicts(const State &s,int r,int p) {
++  work.add("conflict_queries"); std::vector<int> out;
++  for(int n:problem.values[r].neighbors) {
++    work.add("neighbor_inspections");
++    if(s.assignments[n]==p) { work.add("conflicts_collected"); out.push_back(n); }
++  }
++  work.add("conflict_sort_units",sort_units(out.size()));
++  std::sort(out.begin(),out.end(),[&](int a,int b){return problem.values[a].name<problem.values[b].name;});
++  return out;
++}
++void Engine::physical_check(int p) {
++  for(int i=0;i<problem.k;++i) { work.add("physical_register_comparisons"); if(i==p) return; }
++  throw std::invalid_argument("unknown physical register");
++}
++void Engine::assign(State &s,int r,int p) {
++  work.add("assignment_status_checks");
++  if(s.assignments[r]!=-2) throw std::invalid_argument("already processed");
++  physical_check(p);
++  if(!conflicts(s,r,p).empty()) throw std::invalid_argument("illegal assignment");
++  work.add("assignment_writes"); s.assignments[r]=p; s.insertion_order.push_back(r);
++}
++void Engine::spill(State &s,int r) {
++  work.add("assignment_status_checks");
++  if(s.assignments[r]!=-2) throw std::invalid_argument("already processed");
++  work.add("assignment_writes"); s.assignments[r]=-1; s.insertion_order.push_back(r);
++}
++void Engine::evict(State &s,int r) {
++  work.add("eviction_status_checks");
++  if(s.assignments[r]<0) throw std::invalid_argument("not allocated");
++  work.add("assignment_deletions"); s.assignments[r]=-2;
++  s.insertion_order.erase(std::find(s.insertion_order.begin(),s.insertion_order.end(),r));
++}
++std::pair<bool,double> Engine::eligible(const State &s,int r,const std::vector<int> &victims) {
++  work.add("candidate_evaluations"); std::vector<double> ws;
++  for(int v:victims) { work.add("victim_weight_reads"); ws.push_back(problem.values[v].weight); }
++  double cost=python_sum(ws);
++  if(problem.values[r].weight<=cost) return {false,cost};
++  for(int v:victims) { work.add("eviction_limit_checks"); if(s.eviction_counts[v]>=problem.cap) return {false,cost}; }
++  return {true,cost};
++}
++int Engine::free_register(const State &s,int r) {
++  for(int p=0;p<problem.k;++p) { work.add("free_register_probes"); if(conflicts(s,r,p).empty()) return p; }
++  return -1;
++}
++std::vector<Move> Engine::actions(const State &s,int r,bool symmetry) {
++  std::set<int> occupied;
++  if(symmetry && problem.config.symmetry_reduction) for(int a:s.insertion_order) {
++    work.add("symmetry_entries"); if(s.assignments[a]>=0) occupied.insert(s.assignments[a]);
++  }
++  bool used_empty=false; std::vector<Move> moves;
++  for(int p=0;p<problem.k;++p) {
++    work.add("action_candidates"); auto victims=conflicts(s,r,p);
++    if(!victims.empty()) { if(!eligible(s,r,victims).first) continue; }
++    else if(symmetry && problem.config.symmetry_reduction) {
++      work.add("symmetry_checks");
++      if(!occupied.count(p)) {
++        if(used_empty) { ++stats["symmetry_reductions"]; continue; }
++        used_empty=true;
++      }
++    }
++    moves.push_back({p,victims});
++  }
++  work.add("action_candidates"); moves.push_back({-1,{}});
++  if(observer) observer({"actions",s,moves,{},{}});
++  return moves;
++}
++double Engine::displacement(const State &s,int r,const Move &m) {
++  std::vector<double> risks; std::set<int> removed(m.victims.begin(),m.victims.end());
++  work.add("evaluation_features",m.victims.size());
++  for(int v:m.victims) {
++    bool recoverable=false;
++    for(int p=0;p<problem.k;++p) {
++      work.add("conflict_queries"); bool blocked=false;
++      for(int n:problem.values[v].ordered_neighbors) {
++        work.add("neighbor_inspections");
++        int a=n==r ? m.physical : removed.count(n) ? -1 : s.assignments[n];
++        if(a==p) { blocked=true; break; }
++      }
++      if(!blocked) { recoverable=true; break; }
++    }
++    if(!recoverable) risks.push_back(problem.values[v].penalty);
++  }
++  return accurate_sum(risks);
++}
++double Engine::evaluate(const State &s) {
++  std::vector<double> committed, risks;
++  for(int r:s.insertion_order) {
++    work.add("evaluation_features"); if(s.assignments[r]==-1) committed.push_back(problem.values[r].penalty);
++  }
++  work.add("evaluation_order_units",sort_units(s.queue.size()));
++  for(int r:s.queue) {
++    work.add("evaluation_features");
++    if(free_register(s,r)>=0) { risks.push_back(0); continue; }
++    double risk=problem.values[r].penalty;
++    for(const auto &m:actions(s,r,false)) if(m.physical>=0) risk=std::min(risk,displacement(s,r,m));
++    risks.push_back(risk);
++  }
++  double score=accurate_sum(committed)+(problem.config.risk=="sum" ? accurate_sum(risks) : risks.empty()?0:*std::max_element(risks.begin(),risks.end()));
++  if(observer) observer({"evaluate",s,{}, {score},{}});
++  return score;
++}
++std::vector<Move> Engine::ordered_moves(const State &s) {
++  int r=s.queue.at(0); std::vector<std::pair<double,Move>> ranked;
++  for(const auto &m:actions(s,r)) {
++    work.add("move_order_features");
++    double cost=m.physical<0 ? problem.values[r].penalty : displacement(s,r,m)-problem.values[r].penalty;
++    ranked.push_back({cost,m});
++  }
++  work.add("move_order_units",sort_units(ranked.size()));
++  std::stable_sort(ranked.begin(),ranked.end(),[](const auto &a,const auto &b){return a.first<b.first;});
++  std::vector<Move> moves; for(auto &e:ranked) moves.push_back(e.second);
++  if(observer) observer({"ordered",s,moves,{},{}});
++  return moves;
++}
++void Engine::push(State &s,int r) {
++  s.queue.insert(std::lower_bound(s.queue.begin(),s.queue.end(),r,[&](int a,int b){return before(a,b);}),r);
++}
++State Engine::transaction(const State &parent,const Move &m,bool speculative) {
++  int r=parent.queue.at(0);
++  if(m.physical<0) { if(m.physical!=-1 || !m.victims.empty()) throw std::invalid_argument("spill cannot evict"); }
++  else {
++    physical_check(m.physical); auto victims=conflicts(parent,r,m.physical);
++    if(victims!=m.victims || (!victims.empty() && !eligible(parent,r,victims).first))
++      throw std::invalid_argument("stale or illegal transaction");
++  }
++  work.add("state_clone_calls");
++  work.add("state_clone_entries",parent.insertion_order.size()+parent.queue.size()+parent.eviction_counts.size()+parent.attempted.size()+parent.unresolved.size()+8);
++  State child=parent;
++  work.heap("pop",child.queue.size()); child.queue.erase(child.queue.begin()); ++child.allocation_attempts;
++  work.add("retry_checks");
++  if(child.attempted.count(r)) {
++    ++child.retries; work.add("retries"); if(speculative) ++stats["speculative_retries"];
++  }
++  work.add("attempt_marks"); child.attempted.insert(r);
++  work.add("obligation_updates"); child.unresolved.erase(r);
++  if(m.physical<0) spill(child,r);
++  else {
++    if(!m.victims.empty()) work.add("eviction_decisions");
++    for(int v:m.victims) {
++      evict(child,v); work.add("eviction_count_updates"); ++child.eviction_counts[v]; ++child.evictions;
++      if(speculative) ++stats["speculative_evictions"];
++      int item=priority(v); work.heap("push",child.queue.size()+1); push(child,item);
++      work.add("obligation_updates"); child.unresolved.insert(v);
++    }
++    assign(child,r,m.physical);
++  }
++  if(speculative) ++stats["speculative_nodes"];
++  if(observer) observer({"transaction",child,{m},{},{}});
++  return child;
++}
++Move Engine::greedy_move(const State &s) {
++  int r=s.queue.at(0), free=free_register(s,r);
++  if(free>=0) return {free,{}};
++  std::vector<std::pair<double,Move>> candidates;
++  for(int p=0;p<problem.k;++p) {
++    auto victims=conflicts(s,r,p); auto e=eligible(s,r,victims);
++    if(e.first) { work.add("candidate_records"); candidates.push_back({e.second,{p,victims}}); }
++  }
++  if(candidates.empty()) return {-1,{}};
++  work.add("candidate_selection_comparisons",candidates.size()-1);
++  return std::min_element(candidates.begin(),candidates.end(),[](const auto &a,const auto &b){return a.first<b.first;})->second;
++}
++std::pair<State,Move> Engine::select(const State &s) {
++  ++stats["search_invocations"];
++  struct Entry { double score=0; std::uint64_t serial=0; State leaf,root; Move move; bool has_root=false; };
++  try {
++    work.begin(problem.config); std::uint64_t serial=0;
++    std::vector<Entry> beam(1); beam[0].leaf=s;
++    auto retain=[&](std::vector<Entry> entries) {
++      auto n=entries.size(); work.add("beam_sort_units",sort_units(n)); work.add("pruning_tests",n);
++      std::sort(entries.begin(),entries.end(),[](const auto &a,const auto &b){return std::tie(a.score,a.serial)<std::tie(b.score,b.serial);});
++      if(n>std::size_t(problem.config.width)) {
++        stats["discarded_nodes"]+=n-problem.config.width; entries.resize(problem.config.width);
++      }
++      if(observer) {
++        Event event; event.kind="retain";
++        for(const auto &e:entries) { event.scores.push_back(e.score); event.serials.push_back(e.serial); event.moves.push_back(e.move); }
++        observer(event);
++      }
++      return entries;
++    };
++    auto expand=[&](const Entry &entry,bool quiescence,std::vector<Entry> &children) {
++      work.add("budget_checks"); work.add("search_expansions");
++      if(quiescence) { work.add("quiescence_expansions"); ++stats["quiescence_expansions"]; }
++      for(const auto &m:ordered_moves(entry.leaf)) {
++        State child=transaction(entry.leaf,m,true); double score=evaluate(child); ++serial;
++        Entry e; e.score=score; e.serial=serial; e.leaf=child;
++        e.root=entry.has_root ? entry.root : child; e.move=entry.has_root ? entry.move : m; e.has_root=true;
++        children.push_back(std::move(e));
++      }
++    };
++    for(int d=0;d<problem.config.depth;++d) {
++      std::vector<Entry> children;
++      for(const auto &e:beam) { if(e.leaf.queue.empty()) children.push_back(e); else expand(e,false,children); }
++      beam=retain(std::move(children));
++    }
++    for(int d=0;d<problem.config.quiescence_depth;++d) {
++      std::vector<Entry> children; bool active=false;
++      for(const auto &e:beam) {
++        work.add("quiescence_checks");
++        if(!e.leaf.queue.empty() && e.leaf.unresolved.count(e.leaf.queue[0])) { active=true; expand(e,true,children); }
++        else children.push_back(e);
++      }
++      if(!active) break;
++      beam=retain(std::move(children));
++    }
++    work.add("candidate_selection_comparisons",beam.size()-1);
++    auto best=std::min_element(beam.begin(),beam.end(),[](const auto &a,const auto &b){return std::tie(a.score,a.serial)<std::tie(b.score,b.serial);});
++    work.active=false;
++    if(observer) observer({"select",best->root,{best->move},{},{}});
++    return {best->root,best->move};
++  } catch(const BudgetExhausted &) { ++stats["budget_exhaustions"]; work.active=false; }
++  catch(...) { work.active=false; throw; }
++  ++stats["fallback_decisions"]; auto m=greedy_move(s); auto child=transaction(s,m);
++  if(observer) observer({"select",child,{m},{},{}});
++  return {child,m};
++}
++Result Engine::run() {
++  State s=initial(); std::vector<Decision> trace;
++  while(!s.queue.empty()) {
++    int r=s.queue[0]; bool retry=s.attempted.count(r); work.add("trigger_checks");
++    int free=problem.config.trigger=="conflict_triggered" ? free_register(s,r) : -1;
++    std::pair<State,Move> selected;
++    if(free>=0) { Move m{free,{}}; selected={transaction(s,m),m}; }
++    else selected=select(s);
++    work.add("commit_operations");
++    if(retry) trace.push_back({"retry",r,{-1,{}}});
++    auto &m=selected.second;
++    trace.push_back({m.physical<0?"spill":m.victims.empty()?"assign":"evict_assign",r,m});
++    s=std::move(selected.first);
++  }
++  for(std::size_t r=0;r<problem.values.size();++r) {
++    if(s.assignments[r]==-2) throw std::logic_error("incomplete result");
++    for(int n:problem.values[r].neighbors)
++      if(s.assignments[r]>=0 && s.assignments[r]==s.assignments[n]) throw std::logic_error("interference violation");
++  }
++  return {s,trace,stats,work};
++}
++}
++
++namespace chessra {
++void write_problem(std::ostream &out,const Problem &p,const std::string &operation) {
++  const auto &c=p.config;
++  out<<std::setprecision(17)<<"CHESSRA1 "<<operation<<'\n'<<p.values.size()<<' '<<p.k<<' '<<p.cap<<' '
++     <<c.trigger<<' '<<c.risk<<' '<<c.depth<<' '<<c.width<<' '<<c.quiescence_depth<<' '
++     <<c.global_work_budget<<' '<<c.decision_work_budget<<' '<<int(c.symmetry_reduction)<<'\n';
++  auto vector=[&](const std::vector<int> &values){out<<values.size(); for(int v:values) out<<' '<<v;};
++  for(const auto &v:p.values) {
++    out<<std::quoted(v.name)<<' '<<v.start<<' '<<v.end<<' '; vector(v.uses); out<<' '; vector(v.neighbors);
++    out<<' '<<v.weight<<' '<<v.penalty<<'\n';
++  }
++  out<<p.store<<' '<<p.reload<<' '<<p.program.size()<<'\n';
++  for(const auto &i:p.program) {out<<i.dest<<' '<<i.frequency<<' '; vector(i.sources); out<<'\n';}
++}
++}
