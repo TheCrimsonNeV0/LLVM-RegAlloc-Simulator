@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/realworld-runs/1795302542235723866/llvm_siod_greedy/verify/lit.json",
+    "${CHECKOUT}/build/realworld-runs/1795302542235723866/llvm_siod_greedy/build/MultiSource/Applications/siod/siod.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 0.5774,
+        "hash": "b84d7a5070ccfc781916131aaf0e767a"
+      },
+      "name": "test-suite :: MultiSource/Applications/siod/siod.test"
+    }
+  ],
+  "output_sha256": {
+    "siod.test.out": "41336e854744121923bc0b68b857c870fe12adbeeb1bd6fc7f7befe6823858b9"
+  },
+  "returncode": 0,
+  "runtime_seconds": 0.5797,
+  "status": "passed",
+  "system_seconds": 0.0021,
+  "test_definition": "RUN: cd %S ; %S/siod -v1 test.scm\nVERIFY: %b/fpcmp-target %o %S/siod.reference_output\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/realworld-runs/1795302542235723866/llvm_siod_greedy/build/MultiSource/Applications/siod/Output/siod.test.time",
+      "real": 0.5797,
+      "sys": 0.0021,
+      "user": 0.5774
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 0.5774,
+  "verification_wall_seconds": 0.6890441569994437
+}

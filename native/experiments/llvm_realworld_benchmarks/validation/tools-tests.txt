@@ -1,0 +1,39 @@
+test_builder_reuse_does_not_edit_history (test_tools.Tools.test_builder_reuse_does_not_edit_history) ... ok
+test_cli (test_tools.Tools.test_cli) ... ok
+test_compilation_failure_classification (test_tools.Tools.test_compilation_failure_classification) ... ok
+test_compiler_selection (test_tools.Tools.test_compiler_selection) ... ok
+test_coverage_absent (test_tools.Tools.test_coverage_absent) ... ok
+test_coverage_rejects_fallback (test_tools.Tools.test_coverage_rejects_fallback) ... ok
+test_crash (test_tools.Tools.test_crash) ... ok
+test_exit_failure (test_tools.Tools.test_exit_failure) ... ok
+test_failed_analysis (test_tools.Tools.test_failed_analysis) ... ok
+test_forced_flags (test_tools.Tools.test_forced_flags) ... ok
+test_incomplete_samples_not_complete (test_tools.Tools.test_incomplete_samples_not_complete) ... ok
+test_manifest_disabled_external (test_tools.Tools.test_manifest_disabled_external) ... ok
+test_manifest_duplicate (test_tools.Tools.test_manifest_duplicate) ... ok
+test_manifest_executable_escape (test_tools.Tools.test_manifest_executable_escape) ... ok
+test_manifest_flags (test_tools.Tools.test_manifest_flags) ... ok
+test_manifest_input_hash (test_tools.Tools.test_manifest_input_hash) ... ok
+test_manifest_missing_expected (test_tools.Tools.test_manifest_missing_expected) ... ok
+test_manifest_missing_source (test_tools.Tools.test_manifest_missing_source) ... ok
+test_manifest_shell_string (test_tools.Tools.test_manifest_shell_string) ... ok
+test_manifest_smoke_does_not_require_suite (test_tools.Tools.test_manifest_smoke_does_not_require_suite) ... ok
+test_manifest_timeout (test_tools.Tools.test_manifest_timeout) ... ok
+test_manifest_unknown_verification (test_tools.Tools.test_manifest_unknown_verification) ... ok
+test_manifest_untrusted (test_tools.Tools.test_manifest_untrusted) ... ok
+test_manifest_valid (test_tools.Tools.test_manifest_valid) ... ok
+test_output_mismatch (test_tools.Tools.test_output_mismatch) ... ok
+test_output_pass (test_tools.Tools.test_output_pass) ... ok
+test_paired_mean_convention (test_tools.Tools.test_paired_mean_convention) ... ok
+test_perf_parser (test_tools.Tools.test_perf_parser) ... ok
+test_perf_unavailable (test_tools.Tools.test_perf_unavailable) ... ok
+test_process_group_timeout (test_tools.Tools.test_process_group_timeout) ... ok
+test_quoting (test_tools.Tools.test_quoting) ... ok
+test_stdin (test_tools.Tools.test_stdin) ... ok
+test_stdout_digest (test_tools.Tools.test_stdout_digest) ... ok
+test_timeout (test_tools.Tools.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.645s
+
+OK

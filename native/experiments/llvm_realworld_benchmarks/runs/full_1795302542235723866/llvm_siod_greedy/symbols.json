@@ -1,0 +1,3850 @@
+[
+  {
+    "address": 29584,
+    "bytes": 307,
+    "code_sha256": "929220bf3d3bb5c96a08f3095d60d76562412f7c37ea66c0000906ac07bdcdfc",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:785",
+    "symbol": "Quotient"
+  },
+  {
+    "address": 14416,
+    "bytes": 38,
+    "code_sha256": "3ccd199a79c32a4f8ebe05e703dc75c648355f8e6ac89715612c1f904475be4d",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 87040,
+    "bytes": 8,
+    "code_sha256": "734f9cb91da945b1e37bbf0c5196cecc806598399b1508d2f293b263826ffffb",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2511",
+    "symbol": "a_true_value"
+  },
+  {
+    "address": 40608,
+    "bytes": 374,
+    "code_sha256": "c151d383cc6243bb99251fefe1aef2b02a1138e2fa4cb2662151d3bd7fc57ba5",
+    "instructions": 89,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1218",
+    "symbol": "allocate_aheap"
+  },
+  {
+    "address": 39984,
+    "bytes": 53,
+    "code_sha256": "a32326c9d59ed9f9859f9815091a78b46ac53b3398ca597d48a6263c5a3d4b48",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1081",
+    "symbol": "allocate_user_tc"
+  },
+  {
+    "address": 117344,
+    "bytes": 145,
+    "code_sha256": "d251eb85bed73417f6d2946f036f93608e942e4c88188a67f55442512d224ab4",
+    "instructions": 48,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1594",
+    "symbol": "append"
+  },
+  {
+    "address": 117120,
+    "bytes": 221,
+    "code_sha256": "f9ec9cd6b6e2ad4e38339c814df103e6cdfd8a5194d549d72ac6ed18eb8c3430",
+    "instructions": 72,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1585",
+    "symbol": "append2"
+  },
+  {
+    "address": 63344,
+    "bytes": 415,
+    "code_sha256": "6d54a92c228daa82520ffa8257b8abcc9f49cd238f09647fb161933a7b7a2548",
+    "instructions": 104,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2191",
+    "symbol": "apropos"
+  },
+  {
+    "address": 92928,
+    "bytes": 1214,
+    "code_sha256": "8b396d310a108a01e74f86dc1a2ca1958615954dd0f985d9b7cb168e129d9b04",
+    "instructions": 270,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:286",
+    "symbol": "arcons"
+  },
+  {
+    "address": 92160,
+    "bytes": 332,
+    "code_sha256": "ba66dc5a28d9921404385b2ea12163d6f666bb0516098e3bf79258cf54cc2e8c",
+    "instructions": 94,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:227",
+    "symbol": "aref1"
+  },
+  {
+    "address": 52544,
+    "bytes": 4,
+    "code_sha256": "f84e915a39a42129d4d8c8f1c771b4a320ba7b1ab0c17754721be4ff7b835a21",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2369",
+    "symbol": "arglchk"
+  },
+  {
+    "address": 89872,
+    "bytes": 284,
+    "code_sha256": "ccfb0164de94d676995dbc09c0752f0d18cf5953e99b3e82f37c307ad868ad56",
+    "instructions": 88,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:620",
+    "symbol": "array_equal"
+  },
+  {
+    "address": 88992,
+    "bytes": 282,
+    "code_sha256": "c9328878d6873f5dcd10c21e0cd3049646028d615e55261d607ad55581cc638e",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:889",
+    "symbol": "array_fast_print"
+  },
+  {
+    "address": 89280,
+    "bytes": 588,
+    "code_sha256": "292469755a45e2632cb3be97628aba227f084c958e06ca7b7f22edb85b87ad87",
+    "instructions": 150,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:923",
+    "symbol": "array_fast_read"
+  },
+  {
+    "address": 88144,
+    "bytes": 27,
+    "code_sha256": "0388ea1ceceeb8cd4487d7d852d6e1cf6d7d29b1e92c4f38b4afa536c97aa0fe",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:78",
+    "symbol": "array_gc_free"
+  },
+  {
+    "address": 88000,
+    "bytes": 64,
+    "code_sha256": "637e7bc5b3b3887d4cb04886ead51e0a84c09a5e8bf61f02e99be8a7aaa4749c",
+    "instructions": 23,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:72",
+    "symbol": "array_gc_mark"
+  },
+  {
+    "address": 87920,
+    "bytes": 68,
+    "code_sha256": "3badb4ef53995d98e3920351c9cbbca887a2a15162869ef2f20ca4137e15248d",
+    "instructions": 22,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:57",
+    "symbol": "array_gc_relocate"
+  },
+  {
+    "address": 88064,
+    "bytes": 70,
+    "code_sha256": "bdb62adfe8fcf31d56c532e43be005eab5503c01c4b248b0d355ff0cd1fdc023",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:65",
+    "symbol": "array_gc_scan"
+  },
+  {
+    "address": 88176,
+    "bytes": 807,
+    "code_sha256": "10286c906d1b22f74814d5215d175bff96315304c7797be407d657dbc76f9ec8",
+    "instructions": 210,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:94",
+    "symbol": "array_prin1"
+  },
+  {
+    "address": 90160,
+    "bytes": 929,
+    "code_sha256": "3f7d60922d0b802d8f14c1787f01c4b200535d3fa8546848a4f758ebf537796c",
+    "instructions": 274,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:659",
+    "symbol": "array_sxhash"
+  },
+  {
+    "address": 92528,
+    "bytes": 391,
+    "code_sha256": "a7b0f15c13e6f6dbc92923b26a05367cc6a5095fef477fdf6d633bcad5bcc4bf",
+    "instructions": 108,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:257",
+    "symbol": "aset1"
+  },
+  {
+    "address": 121568,
+    "bytes": 130,
+    "code_sha256": "2f6c07685b1839337d972a3bde54f6e1d74a898aae839a4c6eb10457911fb05e",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1866",
+    "symbol": "ash"
+  },
+  {
+    "address": 116784,
+    "bytes": 331,
+    "code_sha256": "c3ec7c63b7a97fb874d4cf07ab70f4a0f5559d7339dd7bf58dc6c59a02c032aa",
+    "instructions": 100,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1576",
+    "symbol": "ass"
+  },
+  {
+    "address": 129600,
+    "bytes": 504,
+    "code_sha256": "d47b27b8b9dcf17e4b6cb5fb15f16236bda7642a43235fc5f53130a8ef405959",
+    "instructions": 126,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:452",
+    "symbol": "assemble_options"
+  },
+  {
+    "address": 100176,
+    "bytes": 132,
+    "code_sha256": "86a7f860528af565b5bc41dda36b5a91a3849cc9d3e8fa4a3b7cfc194ee6988c",
+    "instructions": 45,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:723",
+    "symbol": "assoc"
+  },
+  {
+    "address": 39744,
+    "bytes": 81,
+    "code_sha256": "1698c7f9888d41e0e294a8f2e1ef6ca719fa09eaa46edb5b6f59c33cb933d84a",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1060",
+    "symbol": "assq"
+  },
+  {
+    "address": 100592,
+    "bytes": 132,
+    "code_sha256": "23ccf8908847567d1709973e7c46fe3b43b35b386af59f6a5323390d31196d8b",
+    "instructions": 45,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:732",
+    "symbol": "assv"
+  },
+  {
+    "address": 111792,
+    "bytes": 620,
+    "code_sha256": "63668d8f4b78a0dfbeea8e31ed39293d7784acfe96eebf029a304716979494ed",
+    "instructions": 165,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1279",
+    "symbol": "base64decode"
+  },
+  {
+    "address": 105808,
+    "bytes": 5984,
+    "code_sha256": "92805594f52189b54c9ab214b6bd6ca065f8d60fdd39d8902f5d6dfe258eba21",
+    "instructions": 1095,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1244",
+    "symbol": "base64encode"
+  },
+  {
+    "address": 115552,
+    "bytes": 94,
+    "code_sha256": "74fa101dfe9662ff29d85dbda2919138fd2da9e18b76e57222a5783074ce5d47",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1530",
+    "symbol": "benchmark_eval"
+  },
+  {
+    "address": 115104,
+    "bytes": 94,
+    "code_sha256": "c26e1e90a5ae97ec308e1a2fbf2ee4b17af679e62d98d21b68c63a552428c41e",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1512",
+    "symbol": "benchmark_funcall1"
+  },
+  {
+    "address": 115200,
+    "bytes": 343,
+    "code_sha256": "1f35323222a6cc5dfe2d4cf7f8b5079ed723f829de4bd578a03b19767a913b2a",
+    "instructions": 101,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1520",
+    "symbol": "benchmark_funcall2"
+  },
+  {
+    "address": 121712,
+    "bytes": 112,
+    "code_sha256": "7d3eb3e0b95b246b0115f26833319fee12696435203d61ecc6a7ddeb5184d6bd",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1876",
+    "symbol": "bitand"
+  },
+  {
+    "address": 122048,
+    "bytes": 51,
+    "code_sha256": "ed08a72d286f019751a1870119f76ab2a98aea852374319b19025bd9db523d13",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1885",
+    "symbol": "bitnot"
+  },
+  {
+    "address": 121824,
+    "bytes": 112,
+    "code_sha256": "0f205d8badc90148e0ef1a31d810d3b1c92fbcb5a9468ae309d37a5c8ad3931b",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1879",
+    "symbol": "bitor"
+  },
+  {
+    "address": 121936,
+    "bytes": 112,
+    "code_sha256": "0b13d63af8273447c4a7a0ed756f76362ce9591f6fa2880f8e7891583d14aaa4",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1882",
+    "symbol": "bitxor"
+  },
+  {
+    "address": 113744,
+    "bytes": 150,
+    "code_sha256": "8f0fff1aa39ce0f981f3108490ce903965e9f8ef542d20805249f04f9bfc3b1d",
+    "instructions": 45,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1441",
+    "symbol": "butlast"
+  },
+  {
+    "address": 95824,
+    "bytes": 234,
+    "code_sha256": "bd5244d041f48d3f5d1f77e442265a20f0656518d580e7b3d5c53367d3af5e85",
+    "instructions": 67,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:393",
+    "symbol": "bytes_append"
+  },
+  {
+    "address": 99072,
+    "bytes": 462,
+    "code_sha256": "c5a781d38ac6199faab6fd51a7b87aa7e7b19b60e921cdb8020b05da2587354f",
+    "instructions": 134,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:550",
+    "symbol": "c_sxhash"
+  },
+  {
+    "address": 121312,
+    "bytes": 23,
+    "code_sha256": "74999e20af0016553b8682d1b1fa4fd3ec681d6f4110d982a72b24724cdaa98f",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1842",
+    "symbol": "caaar"
+  },
+  {
+    "address": 121344,
+    "bytes": 23,
+    "code_sha256": "19d439cc913a543e9a2b76600a743b1463eab5c93b79401f8ed82fbc219276d3",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1845",
+    "symbol": "caadr"
+  },
+  {
+    "address": 56544,
+    "bytes": 66,
+    "code_sha256": "51382c87ec68aa49008344fcf9c059a3b8728077f921755ed9fb7d7d2947ea67",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2487",
+    "symbol": "caar"
+  },
+  {
+    "address": 121376,
+    "bytes": 23,
+    "code_sha256": "d2694e9e9e68e5871cc7eae2e2cff63ace2e5bee774093be0e45cf89c79582ae",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1848",
+    "symbol": "cadar"
+  },
+  {
+    "address": 121408,
+    "bytes": 23,
+    "code_sha256": "1484c0944306ec8fb780a925290c26363fc1089423a90612109274cec6598347",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1851",
+    "symbol": "caddr"
+  },
+  {
+    "address": 55344,
+    "bytes": 75,
+    "code_sha256": "72fa71345225be67be4bb674e47abf15c3a9a5fc6b45d13995be145da71817de",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2490",
+    "symbol": "cadr"
+  },
+  {
+    "address": 27936,
+    "bytes": 49,
+    "code_sha256": "d3319bada3f824ef9b7ac4e32329f63089bbd2a201d4d94b1c1cb232ba55b1d0",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:722",
+    "symbol": "car"
+  },
+  {
+    "address": 138304,
+    "bytes": 107,
+    "code_sha256": "ccd0cfa7d81a145efc2e7400185ca58fbf20bf784290200f4be07215a19cf648",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1609",
+    "symbol": "ccall_catch"
+  },
+  {
+    "address": 138272,
+    "bytes": 31,
+    "code_sha256": "21a566b96c886a5c2e14d2ab7bf99f466cd8179e59b766515cecf414c0893655",
+    "instructions": 11,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1603",
+    "symbol": "ccall_catch_1"
+  },
+  {
+    "address": 121440,
+    "bytes": 23,
+    "code_sha256": "6e12beab4688f457f50127b563022c913236dc6c7badc14abfc1afc8cb72aef7",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1854",
+    "symbol": "cdaar"
+  },
+  {
+    "address": 121472,
+    "bytes": 23,
+    "code_sha256": "be701d2bb6c814f06b52e77bbdb4dc0010fac72b41038475f3f68c5f7b2350b3",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1857",
+    "symbol": "cdadr"
+  },
+  {
+    "address": 86448,
+    "bytes": 75,
+    "code_sha256": "dff89de744900f3ec68605a426faec202a2b7550bb021a7eeb8cf54bbbeec9bf",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2493",
+    "symbol": "cdar"
+  },
+  {
+    "address": 121504,
+    "bytes": 23,
+    "code_sha256": "c3651adde9c7bb5ea936bf026d3c33bb82813b85fa4c08fa4662e6b26dce1963",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1860",
+    "symbol": "cddar"
+  },
+  {
+    "address": 121536,
+    "bytes": 23,
+    "code_sha256": "7bc06b8227c90432e6ff651d3aa81b2050d6812f28db21d0847d96137f54de81",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1863",
+    "symbol": "cdddr"
+  },
+  {
+    "address": 55424,
+    "bytes": 66,
+    "code_sha256": "27f661b860480330ed88e46589192fcf0a30e20db7eca16a4e03f45327ca0a15",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2496",
+    "symbol": "cddr"
+  },
+  {
+    "address": 28000,
+    "bytes": 49,
+    "code_sha256": "8cef003604cae3b3997583aee6eca28034b6a88dc4fb0d902c874492414ce262",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:731",
+    "symbol": "cdr"
+  },
+  {
+    "address": 144624,
+    "bytes": 235,
+    "code_sha256": "71e7961ea7c718dd9a447ef455c566bb504037a9ef3292beff63036edfc51c6d",
+    "instructions": 53,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1916",
+    "symbol": "cgi_main"
+  },
+  {
+    "address": 104992,
+    "bytes": 45,
+    "code_sha256": "7200c5f46de1f426f85c74bb5fd3f854d9f4fa98a359df117422dcbd893ada94",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1166",
+    "symbol": "chk_string"
+  },
+  {
+    "address": 32784,
+    "bytes": 7,
+    "code_sha256": "efaf2f710f18e73fde221a61baa437639b58e313fbc4eaced5d53a0cf62dcada",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:917",
+    "symbol": "cintern"
+  },
+  {
+    "address": 33056,
+    "bytes": 132,
+    "code_sha256": "326f4fcc5e8a768dd36d570a1ac4368b7e58b37d7b2bd06e7e3906a87533f211",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:933",
+    "symbol": "closure"
+  },
+  {
+    "address": 84784,
+    "bytes": 5,
+    "code_sha256": "54fd6cfb47b3e150944357d067e1c7fcbe9bc8b8b20527db61840cc59da2b262",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2450",
+    "symbol": "closure_code"
+  },
+  {
+    "address": 84800,
+    "bytes": 5,
+    "code_sha256": "8e3eaf4f4b235f364076d47e3b5b95d9e60a71cf19dd62030d0fa20e80858d2e",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2453",
+    "symbol": "closure_env"
+  },
+  {
+    "address": 26400,
+    "bytes": 132,
+    "code_sha256": "00ec066b8b591854e462884490c9f276d60bd9b3746f63a047131cad90173d52",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:712",
+    "symbol": "cons"
+  },
+  {
+    "address": 94272,
+    "bytes": 1297,
+    "code_sha256": "1bd3b08c256bcc0ee40a6a1541440cd51f6958fe0660171326c1dcdc78252776",
+    "instructions": 283,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:338",
+    "symbol": "cons_array"
+  },
+  {
+    "address": 27904,
+    "bytes": 23,
+    "code_sha256": "5fa4c727a939137c2595aa1e035a2d4c30a30d08056289e6b3b8b1f6d051b0f0",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:719",
+    "symbol": "consp"
+  },
+  {
+    "address": 63056,
+    "bytes": 273,
+    "code_sha256": "2c06b0f82230ff98dadd3210a9fd8e6160e44f00c12abde210312bf760ce6a15",
+    "instructions": 73,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2186",
+    "symbol": "copy_list"
+  },
+  {
+    "address": 147136,
+    "bytes": 443,
+    "code_sha256": "be007c0f83d44f55c07c9f899061858c58645cf8de7bf3c07e2e367c96a3f1d9",
+    "instructions": 115,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:108",
+    "symbol": "ct_eval"
+  },
+  {
+    "address": 147840,
+    "bytes": 19,
+    "code_sha256": "b4f6ac02d59bbf36e298b98a393d6b246d8c8e39eb1e46c515d48fe05293747c",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:97",
+    "symbol": "ct_gc_mark"
+  },
+  {
+    "address": 147872,
+    "bytes": 32,
+    "code_sha256": "b8660793f98082c93547ef5f08f367ba53582f1815fab7ed9b1f9f47eced12d8",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:93",
+    "symbol": "ct_gc_scan"
+  },
+  {
+    "address": 147024,
+    "bytes": 102,
+    "code_sha256": "2627565eefaf1cc5e49cac70ccb1a9e14a25061431a2157f4299e4f7098e26b8",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:101",
+    "symbol": "ct_prin1"
+  },
+  {
+    "address": 140800,
+    "bytes": 160,
+    "code_sha256": "06d238878400e2705d247b292ef5063330e719a94ab16cc20b5a6c03b2218fda",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1888",
+    "symbol": "datlength"
+  },
+  {
+    "address": 140176,
+    "bytes": 523,
+    "code_sha256": "03e3c4ae77311ee34347643a3c0604e9f7c2bb6038e4ff15b609eff526a90f53",
+    "instructions": 123,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1841",
+    "symbol": "datref"
+  },
+  {
+    "address": 132864,
+    "bytes": 14,
+    "code_sha256": "6ff4630b29da0a6562e2927bfa87d2e84b89698a63c9efe7dac0b6889bedd33e",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:908",
+    "symbol": "decode_st_mode"
+  },
+  {
+    "address": 132112,
+    "bytes": 569,
+    "code_sha256": "859c816cb24b3211063e070a488e23d49a59ff240a6119d8ef063533d021d3f3",
+    "instructions": 140,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:850",
+    "symbol": "decode_st_moden"
+  },
+  {
+    "address": 132880,
+    "bytes": 500,
+    "code_sha256": "da5ba20bd55ffae1d60bb279858efaaff1206305b0af03bb6018ffc650f8965a",
+    "instructions": 114,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:911",
+    "symbol": "decode_stat"
+  },
+  {
+    "address": 138416,
+    "bytes": 269,
+    "code_sha256": "4f28e14cae2cae77dbaed567c7cd18c532d31d81e58e8e89fa3d5c48616c4e3c",
+    "instructions": 72,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1621",
+    "symbol": "decode_tm"
+  },
+  {
+    "address": 134752,
+    "bytes": 92,
+    "code_sha256": "08eafb7041c42e4cd6601e812d37f8ae859083ff56ddfe24cdc0b3cf1f81bec8",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1054",
+    "symbol": "delete_file"
+  },
+  {
+    "address": 64928,
+    "bytes": 222,
+    "code_sha256": "28bde6345a979f6210fb06b216fb52626de034c0f2c92a0b218df554e033d037",
+    "instructions": 70,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2226",
+    "symbol": "delq"
+  },
+  {
+    "address": 29072,
+    "bytes": 501,
+    "code_sha256": "bbad704efecd6c731f921b7eeaef627aef84f4c2e6751a4034c6c4425c1d747e",
+    "instructions": 118,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:777",
+    "symbol": "difference"
+  },
+  {
+    "address": 134192,
+    "bytes": 126,
+    "code_sha256": "77359d942179276ea15d616d56addc02e12d1bf5fbfdbf2db2ab371398e68bf0",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1006",
+    "symbol": "encode_open_flags"
+  },
+  {
+    "address": 132688,
+    "bytes": 176,
+    "code_sha256": "f8ced28c032d34966d53c3afc54190c46dc0546a5ad15632dd717d9afafcd757",
+    "instructions": 50,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:872",
+    "symbol": "encode_st_mode"
+  },
+  {
+    "address": 138688,
+    "bytes": 506,
+    "code_sha256": "20dbabe04dc729847e842eab6f6e12331d45b32b1b32bd17b4aee6e87a69b41e",
+    "instructions": 136,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1653",
+    "symbol": "encode_tm"
+  },
+  {
+    "address": 31504,
+    "bytes": 245,
+    "code_sha256": "dda93c6f6d56362a7602b52d77c51bd0e2a3cf977c6a52b68261561944a15916",
+    "instructions": 79,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1521",
+    "symbol": "envlookup"
+  },
+  {
+    "address": 31120,
+    "bytes": 16,
+    "code_sha256": "123d34125116a85b002c73ed6a777f3a31d87e65029c999cca4dff35630285eb",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:842",
+    "symbol": "eq"
+  },
+  {
+    "address": 31136,
+    "bytes": 56,
+    "code_sha256": "eab9290d8089a0394f5f33c66d416d7b9e64275467b43c92a35667905665ad10",
+    "instructions": 20,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:845",
+    "symbol": "eql"
+  },
+  {
+    "address": 99584,
+    "bytes": 288,
+    "code_sha256": "80961190ecf85dbc293b4086c9f4fc58b6e1c009b26cb7ac9d93aafbd890415c",
+    "instructions": 85,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:594",
+    "symbol": "equal"
+  },
+  {
+    "address": 15536,
+    "bytes": 647,
+    "code_sha256": "3e160da281b30330072e4b7b879faef43fabe563ea3f101666a58908176edc9d",
+    "instructions": 166,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:599",
+    "symbol": "err"
+  },
+  {
+    "address": 87408,
+    "bytes": 14,
+    "code_sha256": "a0c4f4d28b8317451fbab4f6b02894b52e8ebde50047c7d78cf5732a11c34fa2",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2683",
+    "symbol": "err0"
+  },
+  {
+    "address": 92496,
+    "bytes": 15,
+    "code_sha256": "ca6a81cea7d8a626da20b26b8b4a57f7a7846efe1b5e5963fe04bfcc0d3c9363",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:251",
+    "symbol": "err1_aset1"
+  },
+  {
+    "address": 92512,
+    "bytes": 15,
+    "code_sha256": "98047d6ffd3d34cd86daf557a7b5816c668b851bdeb6629fc2d45153aedd2c43",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:254",
+    "symbol": "err2_aset1"
+  },
+  {
+    "address": 46496,
+    "bytes": 20,
+    "code_sha256": "d434de9943e079282773aa5c2f908a305840ecebad381779bb08e7c14767bb70",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1543",
+    "symbol": "err_closure_code"
+  },
+  {
+    "address": 15472,
+    "bytes": 14,
+    "code_sha256": "f427cd8203091d98c5ec591bb9ad854d9f9badb57d76f253a5509451549a23f7",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:283",
+    "symbol": "err_ctrl_c"
+  },
+  {
+    "address": 140160,
+    "bytes": 15,
+    "code_sha256": "2061fa592365154b6ed668d45c934a0a6ecb7ad02ce56efa9c085151fdb50b7f",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1838",
+    "symbol": "err_large_index"
+  },
+  {
+    "address": 26576,
+    "bytes": 14,
+    "code_sha256": "815432790d8d19017ceb0b5532bcba52712cd9c1e04d645f47bd4a3f7db64bca",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:649",
+    "symbol": "err_stack"
+  },
+  {
+    "address": 31376,
+    "bytes": 20,
+    "code_sha256": "3649a56bda04d0460758e8e7a067f53d5f38177a580038799945996070aadaa8",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:862",
+    "symbol": "err_ubv"
+  },
+  {
+    "address": 92032,
+    "bytes": 15,
+    "code_sha256": "0e44541beab7d484a21b84a304796e121a91ba1c2b7f9ce950d78ec43a743a0e",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:213",
+    "symbol": "err_wta_str"
+  },
+  {
+    "address": 26544,
+    "bytes": 19,
+    "code_sha256": "9d095f0af75ffcd5e25eb3f478a8a67d7c37de20f2aa1a1176a9f9832e975c59",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:645",
+    "symbol": "errswitch"
+  },
+  {
+    "address": 45728,
+    "bytes": 643,
+    "code_sha256": "803ba6c700b1a323770d55764185aa5c3e81a0f745a96e944150a51699d0f46f",
+    "instructions": 133,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1514",
+    "symbol": "extend_env"
+  },
+  {
+    "address": 60704,
+    "bytes": 77,
+    "code_sha256": "875b12b0b08a6e49769f556402197dceb44ceeda23bc27775a4c9657adc3ec4a",
+    "instructions": 18,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2053",
+    "symbol": "f_getc"
+  },
+  {
+    "address": 60784,
+    "bytes": 5,
+    "code_sha256": "1caad774a7002bb0bfc7d6e50d3cc234850190c9383603586bff7f982487fa3c",
+    "instructions": 2,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2066",
+    "symbol": "f_ungetc"
+  },
+  {
+    "address": 117824,
+    "bytes": 337,
+    "code_sha256": "1466cf7f99c248922c28648d8628adeedf42d6c7a8e0c29b23a6cfe9e9d8f070",
+    "instructions": 93,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1618",
+    "symbol": "fast_load"
+  },
+  {
+    "address": 101184,
+    "bytes": 667,
+    "code_sha256": "b5661672f626f2a6e44d61ac8b51966453657ff3c14de3916c30823f96b9bf34",
+    "instructions": 171,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:769",
+    "symbol": "fast_print"
+  },
+  {
+    "address": 100800,
+    "bytes": 377,
+    "code_sha256": "85fe3b60d112db810588b493e53fa6ed7838491158959607f8255b998431cc16",
+    "instructions": 99,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:749",
+    "symbol": "fast_print_table"
+  },
+  {
+    "address": 101856,
+    "bytes": 849,
+    "code_sha256": "0cd8de2bd8efa84134fefd8aed98e7930594b26703e1841fd38b965e832094c1",
+    "instructions": 229,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:823",
+    "symbol": "fast_read"
+  },
+  {
+    "address": 118176,
+    "bytes": 768,
+    "code_sha256": "52d057b854d060045de2b09aeb792d98838a2e5d08a3dc3e5af07523ef984e67",
+    "instructions": 209,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1649",
+    "symbol": "fast_save"
+  },
+  {
+    "address": 65152,
+    "bytes": 153,
+    "code_sha256": "1108d39c9b442d7241fddab69de09ab5c2e8da3a854c91a0a3ca0e36b01a7f02",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2233",
+    "symbol": "fclose_l"
+  },
+  {
+    "address": 37328,
+    "bytes": 50,
+    "code_sha256": "1401e87c711d25d8d93e13259f3cf94b3eeb30f4e596f8425d55495efd4584a8",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2379",
+    "symbol": "file_gc_free"
+  },
+  {
+    "address": 37504,
+    "bytes": 119,
+    "code_sha256": "8ff73a39815034fde270f92fb111417316145d4e2986cdbc5a07ca8c827afb68",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2387",
+    "symbol": "file_prin1"
+  },
+  {
+    "address": 131968,
+    "bytes": 132,
+    "code_sha256": "d0956750e41a918a37075e6344ed49c480b1bdee44cac9f4afe7feecabb967d8",
+    "instructions": 37,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:835",
+    "symbol": "file_times"
+  },
+  {
+    "address": 26992,
+    "bytes": 216,
+    "code_sha256": "89c6415c36dc1bb8f88f9a5a70f7cfbef9a633f0c37fbefc92103fac40baf039",
+    "instructions": 51,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:750",
+    "symbol": "flocons"
+  },
+  {
+    "address": 60800,
+    "bytes": 224,
+    "code_sha256": "d23e71cac2dd19aabaf01b96c22e69fd99cd923f38361c9911eb3f2341150586",
+    "instructions": 74,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2069",
+    "symbol": "flush_ws"
+  },
+  {
+    "address": 64736,
+    "bytes": 18,
+    "code_sha256": "d846b6fcffe5142059bb40928c169c60ab2dcbe6c6018e056aa41913cede15fe",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2220",
+    "symbol": "fopen_c"
+  },
+  {
+    "address": 63760,
+    "bytes": 485,
+    "code_sha256": "7680218eb9b4c5c3303e4a21394351ad2b048a0586b8bf2e111c260322f66dd6",
+    "instructions": 118,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2203",
+    "symbol": "fopen_cg"
+  },
+  {
+    "address": 64768,
+    "bytes": 145,
+    "code_sha256": "81c97bfe30f546a866c0b88a876e675dd0d050e6d8861d56c7f6022eb2df13db",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2223",
+    "symbol": "fopen_l"
+  },
+  {
+    "address": 20080,
+    "bytes": 83,
+    "code_sha256": "e1cad834e291c1aa7560b2f345f20d6e2a0d4dd2b1c976c568b00e0cad096503",
+    "instructions": 20,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:520",
+    "symbol": "fput_st"
+  },
+  {
+    "address": 20176,
+    "bytes": 78,
+    "code_sha256": "bc6c3342b681c61b7dfe98b4c08c58af8a3552efc2b6844bf5f1925a25cfe3c7",
+    "instructions": 17,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:526",
+    "symbol": "fputs_fcn"
+  },
+  {
+    "address": 40400,
+    "bytes": 199,
+    "code_sha256": "be5dd6fa92d562365b7dddbd8eeac9a2771f94ea7e26f4fd646744754d867364",
+    "instructions": 58,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1178",
+    "symbol": "free_oldspace"
+  },
+  {
+    "address": 43952,
+    "bytes": 64,
+    "code_sha256": "cba3d30eb0e81ad699f1a0d8c80fbf3dd06d2f2bb6aa91627de95ce80122cb08",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1455",
+    "symbol": "freelist_length"
+  },
+  {
+    "address": 114032,
+    "bytes": 183,
+    "code_sha256": "d170f4dd370a70a8ce35c16176a29d42edbd2f412b56d23f941b2961b7548424",
+    "instructions": 54,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1458",
+    "symbol": "funcall1"
+  },
+  {
+    "address": 114224,
+    "bytes": 124,
+    "code_sha256": "61161712b6def7b949745d8c2e76caa0e919bac5563efbea008c3c7a2b29317b",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1473",
+    "symbol": "funcall2"
+  },
+  {
+    "address": 133392,
+    "bytes": 122,
+    "code_sha256": "e37ec323032f7173bd607eea3092b0119b7b1ab6f1bff4b29c676c358814afee",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:934",
+    "symbol": "g_stat"
+  },
+  {
+    "address": 27472,
+    "bytes": 14,
+    "code_sha256": "93e26588373eb6e636d96d5a01824dd65b3dbafe0f405790876276becefc988a",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:704",
+    "symbol": "gc_fatal_error"
+  },
+  {
+    "address": 27616,
+    "bytes": 275,
+    "code_sha256": "ae78bb5416cfedea67daa1c039739cea1922558fd72a4c1ce63636805353ec7b",
+    "instructions": 64,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1244",
+    "symbol": "gc_for_newcell"
+  },
+  {
+    "address": 44640,
+    "bytes": 650,
+    "code_sha256": "ece5408519f9fe581d7e4ddd3c30ec90004469bb6be2a7c0b3caf76a4437c296",
+    "instructions": 155,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1484",
+    "symbol": "gc_info"
+  },
+  {
+    "address": 40992,
+    "bytes": 25,
+    "code_sha256": "fcddd832539eec39f1be7aaa49044e4abf3ffb185fc2f6c0b485684c6e9141c6",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1429",
+    "symbol": "gc_kind_check"
+  },
+  {
+    "address": 43088,
+    "bytes": 224,
+    "code_sha256": "e70e1b35749bfdcd99699c617f42abca9456557b8304dcbadbf6484c819ccb90",
+    "instructions": 63,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1310",
+    "symbol": "gc_mark"
+  },
+  {
+    "address": 41024,
+    "bytes": 1152,
+    "code_sha256": "fdc94502e7717e919282bb1f6ec104494f4553dffdd70213bbb52c583d162726",
+    "instructions": 285,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1267",
+    "symbol": "gc_mark_and_sweep"
+  },
+  {
+    "address": 42960,
+    "bytes": 122,
+    "code_sha256": "cdc77e78b1775760aa344a0531828529902d0ebb5d7de69b18187f905adcb1d8",
+    "instructions": 23,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1302",
+    "symbol": "gc_ms_stats_end"
+  },
+  {
+    "address": 42176,
+    "bytes": 100,
+    "code_sha256": "2789b9f4c45750cd4a97415a73f26653f0f00618ea7d6f3fef66a8b80ecd0360",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1296",
+    "symbol": "gc_ms_stats_start"
+  },
+  {
+    "address": 33200,
+    "bytes": 76,
+    "code_sha256": "b6902e279c7f1482fbeb2fa303b91c6ad597199d01dffbdacdbf284b8c3243e6",
+    "instructions": 22,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:940",
+    "symbol": "gc_protect"
+  },
+  {
+    "address": 33280,
+    "bytes": 74,
+    "code_sha256": "977babdf734ee78b3ffcd38b02bb8817bea8eee672a2c79a92180862445a2d3b",
+    "instructions": 23,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:943",
+    "symbol": "gc_protect_n"
+  },
+  {
+    "address": 33360,
+    "bytes": 89,
+    "code_sha256": "243fdc63285a02c923854dc1e84e651f43b0b5f5bd3df473db38653cfd771164",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:951",
+    "symbol": "gc_protect_sym"
+  },
+  {
+    "address": 34144,
+    "bytes": 262,
+    "code_sha256": "86c310ff7f41b888ca0cd08d069e6db97c9d0da92562d0f1863ee34b2b689162",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1102",
+    "symbol": "gc_relocate"
+  },
+  {
+    "address": 44016,
+    "bytes": 620,
+    "code_sha256": "8134dd49de24d09da433d38703e707a9ba271ea4af4a944640bc92e0f1b18efc",
+    "instructions": 136,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1460",
+    "symbol": "gc_status"
+  },
+  {
+    "address": 20464,
+    "bytes": 399,
+    "code_sha256": "3caaddac86358122716e9e9e9cadd20e289ff4e2c3f17ad3c035471bcbb3e753",
+    "instructions": 102,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1203",
+    "symbol": "gc_stop_and_copy"
+  },
+  {
+    "address": 42624,
+    "bytes": 333,
+    "code_sha256": "fa05f46dff6502cbb973b5a3321915289f9e6e93ca11f8c19d04e3aae26967f9",
+    "instructions": 92,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1386",
+    "symbol": "gc_sweep"
+  },
+  {
+    "address": 31920,
+    "bytes": 849,
+    "code_sha256": "a707b6217d17705ba61a5b06b2b27991c6de8c4522229cf3a7b98a155b7866aa",
+    "instructions": 193,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:889",
+    "symbol": "gen_intern"
+  },
+  {
+    "address": 102832,
+    "bytes": 38,
+    "code_sha256": "ae18d23322e68eb9ea832cc95cc2270829cdd9c582cf6bf5d130b6d94b2ce436",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:979",
+    "symbol": "get_c_double"
+  },
+  {
+    "address": 60080,
+    "bytes": 80,
+    "code_sha256": "66be0ef82658a0669459d0aeec9dbba7b3918fd7c696c755d465623ee72fbfe7",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2398",
+    "symbol": "get_c_file"
+  },
+  {
+    "address": 96368,
+    "bytes": 39,
+    "code_sha256": "35e6b131a40e1ff93ebbb87729fbcb6f9e6155bf362f0748058f871d30325921",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:975",
+    "symbol": "get_c_long"
+  },
+  {
+    "address": 26208,
+    "bytes": 52,
+    "code_sha256": "e443c49084979397eb61f7f89fae0a2754dfa6cd437c639936dec23b2815f81d",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:672",
+    "symbol": "get_c_string"
+  },
+  {
+    "address": 27216,
+    "bytes": 121,
+    "code_sha256": "07cf9a68dce855c0c9cbbc80e94fa94d931f7fd054d9a073daad4c7ba6ef9506",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:681",
+    "symbol": "get_c_string_dim"
+  },
+  {
+    "address": 16256,
+    "bytes": 8,
+    "code_sha256": "2ca1d314055ecfb8fc7a6180d260d8933306c0a4e2d0a5ba3af9f53c521d8d52",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:286",
+    "symbol": "get_eof_val"
+  },
+  {
+    "address": 134320,
+    "bytes": 37,
+    "code_sha256": "7922200472dd354b40967cbea52fd6dcf73c6d810e4602d30517c9e12018b02f",
+    "instructions": 11,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1018",
+    "symbol": "get_fd"
+  },
+  {
+    "address": 100768,
+    "bytes": 28,
+    "code_sha256": "4d68b3ad5b82537794bbe1bacbbf26b7952ebb810a3b91467e3f70846192f162",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:744",
+    "symbol": "get_long"
+  },
+  {
+    "address": 40048,
+    "bytes": 60,
+    "code_sha256": "353d767afb81795082a293bb4a1334b0f6b6fed12e0e00b10c2bf22f523b8973",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1139",
+    "symbol": "get_newspace"
+  },
+  {
+    "address": 131328,
+    "bytes": 102,
+    "code_sha256": "388437e08c07d5b9c94f62791006e0a937298ef20e244d34a3268c71372aae6d",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:696",
+    "symbol": "get_opendir"
+  },
+  {
+    "address": 39840,
+    "bytes": 130,
+    "code_sha256": "cf2fe816a44db951988869a2f5f7a9352f770fdaccf6e33d353f79002472d75f",
+    "instructions": 39,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1069",
+    "symbol": "get_user_type_hooks"
+  },
+  {
+    "address": 120832,
+    "bytes": 83,
+    "code_sha256": "b3c075bc29168f7619c15927a16f8fe92fce0f9256b4cb115e08b31fb32f82e2",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1798",
+    "symbol": "getprop"
+  },
+  {
+    "address": 20064,
+    "bytes": 16,
+    "code_sha256": "15a360ec32ffd280a21b98fb4492137a326600606f1c7b33160ded36bcc073dd",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:517",
+    "symbol": "gput_st"
+  },
+  {
+    "address": 30704,
+    "bytes": 103,
+    "code_sha256": "1b35020fba5653d28517e4ec3af98abb6669f3b7f73dcd5b5aba8629553aa389",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:818",
+    "symbol": "greaterEp"
+  },
+  {
+    "address": 30480,
+    "bytes": 103,
+    "code_sha256": "e455e8a648af798744fb7dce34dcab84c9a03cded9ab6b1a2ec6e9c2670b9614",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:806",
+    "symbol": "greaterp"
+  },
+  {
+    "address": 20352,
+    "bytes": 106,
+    "code_sha256": "25827b906a5f1581d2faefc681355aed942fb44297a186173a1ef26949cddab8",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:533",
+    "symbol": "grepl_puts"
+  },
+  {
+    "address": 134368,
+    "bytes": 288,
+    "code_sha256": "f2ccd86b10f0667391ab5f34386d7e7173117e261659c7f15bb06865332ec11e",
+    "instructions": 91,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1024",
+    "symbol": "gsetlk"
+  },
+  {
+    "address": 131040,
+    "bytes": 51,
+    "code_sha256": "193960d8566bdae9ea103181bf1432897118ef0e78571ae7c23bec517d0c5f00",
+    "instructions": 12,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:616",
+    "symbol": "handle_sigalrm"
+  },
+  {
+    "address": 15488,
+    "bytes": 33,
+    "code_sha256": "baa97fe28f15b4bfbcf70cceca5755a06e174531cf2ed07e92b96d5adb4c9b3c",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:257",
+    "symbol": "handle_sigfpe"
+  },
+  {
+    "address": 16192,
+    "bytes": 56,
+    "code_sha256": "14706f4b5d055bbf698ce483647e4ec52b53ca1e1cd1d2c5ccfc94145f5ce932",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:265",
+    "symbol": "handle_sigint"
+  },
+  {
+    "address": 120304,
+    "bytes": 193,
+    "code_sha256": "3541895ffce28af7a9e2c576d21efddf3fa2323a251b62c220dbadff9ec362e7",
+    "instructions": 52,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1767",
+    "symbol": "hexstr"
+  },
+  {
+    "address": 120512,
+    "bytes": 312,
+    "code_sha256": "6d0c5851625a7150563d0b93f6eaeb69a6dc7e749d52e961048b96f403eb6360",
+    "instructions": 87,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1785",
+    "symbol": "hexstr2bytes"
+  },
+  {
+    "address": 99968,
+    "bytes": 194,
+    "code_sha256": "a1b17850ed017068ad42705fb83a406335ff6680ae2830b1b802def0c02103ea",
+    "instructions": 60,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:708",
+    "symbol": "href"
+  },
+  {
+    "address": 99872,
+    "bytes": 85,
+    "code_sha256": "fe786b3d68cd67a88666cc3162956eca06153727d0853ce193ce0dc030055748",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:698",
+    "symbol": "href_index"
+  },
+  {
+    "address": 100320,
+    "bytes": 265,
+    "code_sha256": "0cf1420651a2021c8301df5693cb8f74f2e14245905d549ac2c047cd5867e63b",
+    "instructions": 87,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:712",
+    "symbol": "hset"
+  },
+  {
+    "address": 136992,
+    "bytes": 4,
+    "code_sha256": "f84e915a39a42129d4d8c8f1c771b4a320ba7b1ab0c17754721be4ff7b835a21",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1393",
+    "symbol": "html_decode"
+  },
+  {
+    "address": 136176,
+    "bytes": 812,
+    "code_sha256": "0b2c15cf5f29e1b057e42176933ddbceac1fedbe1ffebd1540431db19152af57",
+    "instructions": 205,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1343",
+    "symbol": "html_encode"
+  },
+  {
+    "address": 144864,
+    "bytes": 242,
+    "code_sha256": "a5518aa1e64d30b014490bd057f1bac4ce879a67fc772a4296f66af85db8d23f",
+    "instructions": 66,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1934",
+    "symbol": "htqs_arg"
+  },
+  {
+    "address": 135200,
+    "bytes": 210,
+    "code_sha256": "4670cff777221dd0e6af19e2e24cd89d44b6d4f06ad5b39ff93d1daa89de3033",
+    "instructions": 54,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1199",
+    "symbol": "http_date"
+  },
+  {
+    "address": 19904,
+    "bytes": 8,
+    "code_sha256": "b086a8772cee0576839e253ee93b4e04f34c28f118d307e070cfa0972e1a342a",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:355",
+    "symbol": "ignore_print"
+  },
+  {
+    "address": 19664,
+    "bytes": 1,
+    "code_sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+    "instructions": 2,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:333",
+    "symbol": "ignore_puts"
+  },
+  {
+    "address": 39360,
+    "bytes": 182,
+    "code_sha256": "8a92babbf4e9058cc2f4dcaed04a26e6f44b67c3b009cb0c45843fb41a0106c5",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1053",
+    "symbol": "init_fsubr"
+  },
+  {
+    "address": 39168,
+    "bytes": 182,
+    "code_sha256": "c288b4fbd70ba35e49d9709acdb42e67acc4a1ed902cbb8ca48676e7c2b51868",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1050",
+    "symbol": "init_lsubr"
+  },
+  {
+    "address": 39552,
+    "bytes": 182,
+    "code_sha256": "2cc3bb2a9f831dc0c23237142b23695546dfedc598b5aff952f9367de85a75b3",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1056",
+    "symbol": "init_msubr"
+  },
+  {
+    "address": 141920,
+    "bytes": 2694,
+    "code_sha256": "b11c927fc0bdd552a789283d08d3c12f8babacd1810352fe581eb38b268c8073",
+    "instructions": 501,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:2107",
+    "symbol": "init_slibu"
+  },
+  {
+    "address": 34416,
+    "bytes": 150,
+    "code_sha256": "762e8beb0ac8d7f93ccddcb7d5fc8b2aaf5206876f82a77a6c9954c5b82e2c60",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:965",
+    "symbol": "init_storage"
+  },
+  {
+    "address": 34576,
+    "bytes": 2565,
+    "code_sha256": "f090433899eca7dbc984fbf157fbaf428c486a19ec92dcf41522b7b9a9f2fe4d",
+    "instructions": 554,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:975",
+    "symbol": "init_storage_1"
+  },
+  {
+    "address": 91104,
+    "bytes": 533,
+    "code_sha256": "ebcceb44d3986df4d6c9ebf9b864e5a33edc396d433c85ab594de122bcb99d91",
+    "instructions": 123,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:48",
+    "symbol": "init_storage_a"
+  },
+  {
+    "address": 87792,
+    "bytes": 119,
+    "code_sha256": "5be43cb3ea0e0f3854c74454a6e00d732186c91f37178a6ab6656da20a82dbf8",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:32",
+    "symbol": "init_storage_a1"
+  },
+  {
+    "address": 37632,
+    "bytes": 184,
+    "code_sha256": "964d5474abf1c14158c17ff4ba4facd12ecf4092332429ea65c298605f3c29fd",
+    "instructions": 49,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1026",
+    "symbol": "init_subr"
+  },
+  {
+    "address": 37824,
+    "bytes": 182,
+    "code_sha256": "5e2e945a42c53c42b6220a7bfa4789931b4a60eea18db7b085be2f4cc6d3d719",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1029",
+    "symbol": "init_subr_0"
+  },
+  {
+    "address": 38016,
+    "bytes": 182,
+    "code_sha256": "0f4c16b52ed25a14addd8a53c3768259f7194af62dd41d61ffe1b63521b3b63d",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1032",
+    "symbol": "init_subr_1"
+  },
+  {
+    "address": 38208,
+    "bytes": 182,
+    "code_sha256": "b78d04ec1e83b2932e107a52d4e66e4b84e2849ce34c5c03e6a4445fead8190f",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1035",
+    "symbol": "init_subr_2"
+  },
+  {
+    "address": 38400,
+    "bytes": 182,
+    "code_sha256": "762faaec2bab2fc8fd3b2f0eafb8ed07973dd67c314072f3c995f7054eb27ae9",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1038",
+    "symbol": "init_subr_2n"
+  },
+  {
+    "address": 38592,
+    "bytes": 182,
+    "code_sha256": "2bc08ea02ab47f9b26d8088310ef1b1bf98ffce925fd9e92f7de78018bebea2e",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1041",
+    "symbol": "init_subr_3"
+  },
+  {
+    "address": 38784,
+    "bytes": 182,
+    "code_sha256": "06cda3170ce4e282c5ed34a822d04df09dee980b63c8c0ec1597b8c112e82158",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1044",
+    "symbol": "init_subr_4"
+  },
+  {
+    "address": 38976,
+    "bytes": 182,
+    "code_sha256": "5dadb4c2ac0226428d304c94b4d39389911a5bf6a6bb3983a8a41344a2159d54",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1047",
+    "symbol": "init_subr_5"
+  },
+  {
+    "address": 68816,
+    "bytes": 12,
+    "code_sha256": "c972579a271b7ebd47dad4b0f3184bdaa8ef187e6005be5f90154244dfba9690",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2446",
+    "symbol": "init_subrs"
+  },
+  {
+    "address": 68832,
+    "bytes": 15938,
+    "code_sha256": "7c25577b168a16dc94461875f74d9a25b1f538403a69d21d4a8de37f1fb6bdce",
+    "instructions": 3423,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2582",
+    "symbol": "init_subrs_1"
+  },
+  {
+    "address": 123440,
+    "bytes": 2613,
+    "code_sha256": "1e18de38917c247757dd0408ce74bfe502fec1bff8e7a872f34f56151cdb4c2d",
+    "instructions": 439,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:2006",
+    "symbol": "init_subrs_a"
+  },
+  {
+    "address": 147584,
+    "bytes": 244,
+    "code_sha256": "1204b8b73ae4cedad63128bf4521bed4d019fb3c471fcecf4047f449cdf1434c",
+    "instructions": 49,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:130",
+    "symbol": "init_trace"
+  },
+  {
+    "address": 32816,
+    "bytes": 79,
+    "code_sha256": "c90119235a94065910247f1e450d87e1d38986d179e786e00a7e4e2a6e0c1d09",
+    "instructions": 22,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:923",
+    "symbol": "intern"
+  },
+  {
+    "address": 134720,
+    "bytes": 25,
+    "code_sha256": "e382108c7a431ce90592846d90df50840f3cd4884e1e50b6e12f874567a95a59",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1047",
+    "symbol": "lF_GETLK"
+  },
+  {
+    "address": 134656,
+    "bytes": 25,
+    "code_sha256": "fce2bcc85e53aa2adc1eeb114d51a47e9d47017756da4879232fd45778ef922b",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1041",
+    "symbol": "lF_SETLK"
+  },
+  {
+    "address": 134688,
+    "bytes": 25,
+    "code_sha256": "5ec9ad69348b8cdde448851e9d3781bdac9d49db9ec0885f639bfa1421e7c89a",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1044",
+    "symbol": "lF_SETLKW"
+  },
+  {
+    "address": 133888,
+    "bytes": 79,
+    "code_sha256": "d9ace8ae849ddd2e40ccda78ace27ebb314dd625e2d50d43d269289b1823b30c",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:979",
+    "symbol": "l_chmod"
+  },
+  {
+    "address": 137424,
+    "bytes": 134,
+    "code_sha256": "0f39054e93f640889c9fc5db0bcf1e8252583d622c0de47254d3ec890af79445",
+    "instructions": 43,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1434",
+    "symbol": "l_chown"
+  },
+  {
+    "address": 131440,
+    "bytes": 174,
+    "code_sha256": "a3fabacea760d9ad878eb027f41cdb382275017fa28a11197c579d364086fe8c",
+    "instructions": 54,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:703",
+    "symbol": "l_closedir"
+  },
+  {
+    "address": 133648,
+    "bytes": 105,
+    "code_sha256": "1f7dd5efcb8c9e5229eeaf3e2981a214ded2b24d585e0f73674327472fba79a8",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:949",
+    "symbol": "l_fstat"
+  },
+  {
+    "address": 133760,
+    "bytes": 127,
+    "code_sha256": "81398af59089172a089b2c6c8e435dc4494ae2b9a7b41ea7d61835a1abcb4d9d",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:961",
+    "symbol": "l_lstat"
+  },
+  {
+    "address": 131200,
+    "bytes": 117,
+    "code_sha256": "daddeb3ab1734b20435943fdc4a3da1f7fbdb82e8b4e80a74405fcca839a6174",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:683",
+    "symbol": "l_opendir"
+  },
+  {
+    "address": 131696,
+    "bytes": 159,
+    "code_sha256": "e048bfe7f695c3045728863f469605a96b1e259b6491b23320042a192936db24",
+    "instructions": 49,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:720",
+    "symbol": "l_readdir"
+  },
+  {
+    "address": 133520,
+    "bytes": 127,
+    "code_sha256": "fd9b0a4b3f89cbf5e97be28659a935d2d3393b87a9578655702b095b83195476",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:946",
+    "symbol": "l_stat"
+  },
+  {
+    "address": 127872,
+    "bytes": 195,
+    "code_sha256": "0e9cc856e5be0b7b4d4271d44e10ab38d264b319c62adb7784ff38eed145f735",
+    "instructions": 69,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:285",
+    "symbol": "laccess_problem"
+  },
+  {
+    "address": 120096,
+    "bytes": 47,
+    "code_sha256": "5e47ed484ac768db9945c12f7931bc20dd473ee4243f6f1d13cae3c2fcec1906",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1758",
+    "symbol": "lacos"
+  },
+  {
+    "address": 131104,
+    "bytes": 94,
+    "code_sha256": "008ecdb927a84034f0265500d8a80c8d0555ffadf59e2fb8d0580d3fc96969f3",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:627",
+    "symbol": "lalarm"
+  },
+  {
+    "address": 46528,
+    "bytes": 3040,
+    "code_sha256": "8bfbd9404c995de4fbe63dcb407acc6b5a0f0ab36ea07d75c3122f6a034fa2f9",
+    "instructions": 791,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1694",
+    "symbol": "lapply"
+  },
+  {
+    "address": 112944,
+    "bytes": 224,
+    "code_sha256": "c9016407cc301e263ebec5c3baee7a38de9baad233ecf9a68147d74738184727",
+    "instructions": 68,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1378",
+    "symbol": "larg_default"
+  },
+  {
+    "address": 120048,
+    "bytes": 47,
+    "code_sha256": "eda17e857e3ed409fa08cc1f2fe09fa2f9d70b27346489dbc68f6ab0fc2cfde7",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1755",
+    "symbol": "lasin"
+  },
+  {
+    "address": 113664,
+    "bytes": 72,
+    "code_sha256": "9adeb00ab3289d5569fb1c35cc8f927c19ac619c72cf9baa465b09670c7f10ac",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1431",
+    "symbol": "last"
+  },
+  {
+    "address": 87200,
+    "bytes": 86,
+    "code_sha256": "36a9764c92dedd49199efc4140d2045dfc97f8028072f397d18c145c9dc4eaf3",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2522",
+    "symbol": "last_c_errmsg"
+  },
+  {
+    "address": 120144,
+    "bytes": 47,
+    "code_sha256": "73075dd3b4c7526e309eca0be3bc0688066374e10bd27e41ab403b2a9731a546",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1761",
+    "symbol": "latan"
+  },
+  {
+    "address": 120192,
+    "bytes": 103,
+    "code_sha256": "06576e4a1c95f9b3274e98d9045a38433c73f6502ad1f8eaeef8b904874fa7e5",
+    "instructions": 29,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1764",
+    "symbol": "latan2"
+  },
+  {
+    "address": 139712,
+    "bytes": 153,
+    "code_sha256": "2d91dc84d6d4da46b8a152f718faf47d0d34e9c26520b543355112211ddcd570",
+    "instructions": 48,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1757",
+    "symbol": "lchdir"
+  },
+  {
+    "address": 119952,
+    "bytes": 47,
+    "code_sha256": "64cdc36f3e55b8c65a9e0edb87722e89f622549e77e2cfabf17f57bffe529ce0",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1749",
+    "symbol": "lcos"
+  },
+  {
+    "address": 126352,
+    "bytes": 286,
+    "code_sha256": "ff15b02426cd14c007d794187e083a2f5155ca637c3a2e6ccc56adeae478c0ac",
+    "instructions": 82,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:164",
+    "symbol": "ldecode_pwent"
+  },
+  {
+    "address": 127040,
+    "bytes": 403,
+    "code_sha256": "2bf00de5908b035c3d12e8b09b711ee826fb329cbabbe211ce7227e6e4b96f3d",
+    "instructions": 108,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:196",
+    "symbol": "lencode_pwent"
+  },
+  {
+    "address": 127712,
+    "bytes": 31,
+    "code_sha256": "700ca16c1d17ff8db7f84159d998d2b9cc93a2992b031140b7c4d9f9ca4437d7",
+    "instructions": 11,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:252",
+    "symbol": "lendpwent"
+  },
+  {
+    "address": 27344,
+    "bytes": 116,
+    "code_sha256": "cc2a5abc320c11ba75072a57402ee404a986975ed341715641349d233160e2d7",
+    "instructions": 43,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:697",
+    "symbol": "lerr"
+  },
+  {
+    "address": 30816,
+    "bytes": 103,
+    "code_sha256": "a7fffa1ce6dcb7f14eff22d89d2c257a5978cfea9e908c4c336f31c8e53f55a9",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:824",
+    "symbol": "lessEp"
+  },
+  {
+    "address": 30592,
+    "bytes": 103,
+    "code_sha256": "370bbdef497706f4a0b912b48f5a3ee5bd3e294d5193402e5fceaa09d837f62f",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:812",
+    "symbol": "lessp"
+  },
+  {
+    "address": 56912,
+    "bytes": 1703,
+    "code_sha256": "6bcc34d281dbd7575938964bfbf70d569ddf2db58469c569b8b98cda41b692c6",
+    "instructions": 383,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1909",
+    "symbol": "let_macro"
+  },
+  {
+    "address": 55504,
+    "bytes": 1030,
+    "code_sha256": "91fbcee684f828aad1fa808d06a2ea224a7b9dac2bb83bb49363405f49e1d7d1",
+    "instructions": 250,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1894",
+    "symbol": "letrec_macro"
+  },
+  {
+    "address": 54368,
+    "bytes": 966,
+    "code_sha256": "97d6a525187db040874971cc216ae8cad23f84baca0e55ad4ee790513c8d2b84",
+    "instructions": 221,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1883",
+    "symbol": "letstar_macro"
+  },
+  {
+    "address": 20976,
+    "bytes": 4969,
+    "code_sha256": "295386a8ed476b7c0b3573c6590f404144b84a9f3d2c3580362603138dfde51a",
+    "instructions": 1173,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1546",
+    "symbol": "leval"
+  },
+  {
+    "address": 53104,
+    "bytes": 292,
+    "code_sha256": "52083741d03c24e42fc924351032373dd3637bbe988f83ca01b00d2f61e8703f",
+    "instructions": 88,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1834",
+    "symbol": "leval_and"
+  },
+  {
+    "address": 45296,
+    "bytes": 417,
+    "code_sha256": "02a083a95083234b320bfde0eef5eecb47b11c52b710f26d534c82b77ceabaf8",
+    "instructions": 99,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1501",
+    "symbol": "leval_args"
+  },
+  {
+    "address": 53584,
+    "bytes": 319,
+    "code_sha256": "526dfe9358525c6dbf7e00370a22cc90059efec8a88f1734e011323ef04b4e69",
+    "instructions": 91,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1853",
+    "symbol": "leval_catch"
+  },
+  {
+    "address": 53408,
+    "bytes": 161,
+    "code_sha256": "17c062cefa7df3d3eee60dc8318adfa21419dead1d3d954be9615bb8f60034a6",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1846",
+    "symbol": "leval_catch_1"
+  },
+  {
+    "address": 122208,
+    "bytes": 340,
+    "code_sha256": "0e3a8b64418904a8549c8a4d9c22da08e9446310c9fb37d89c6ec79699e4b9bf",
+    "instructions": 100,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1895",
+    "symbol": "leval_cond"
+  },
+  {
+    "address": 50768,
+    "bytes": 737,
+    "code_sha256": "9bdb2e926d926cf15927f6e6e1797c3ab0ca30affa9a9f9d48510865e57796e9",
+    "instructions": 193,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1784",
+    "symbol": "leval_define"
+  },
+  {
+    "address": 51520,
+    "bytes": 361,
+    "code_sha256": "703bc5e16acb60eb88d21c3f02db806ad545d2757821ca6e7109558a702e6b00",
+    "instructions": 95,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1798",
+    "symbol": "leval_if"
+  },
+  {
+    "address": 51888,
+    "bytes": 641,
+    "code_sha256": "dd4bc89a0e7391d983f0ade6ddcc19b6cfbc1bf107286a63223b6672616dcc7b",
+    "instructions": 157,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1806",
+    "symbol": "leval_lambda"
+  },
+  {
+    "address": 54000,
+    "bytes": 366,
+    "code_sha256": "afe9cd0776fb9afed09e555388af501dada220185182b020c4f56358d2f679a5",
+    "instructions": 112,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1875",
+    "symbol": "leval_let"
+  },
+  {
+    "address": 52832,
+    "bytes": 269,
+    "code_sha256": "c3e8e02469c1f61b40e96d2f3ba28bc971c1e97881f5d29fdaa8be143d8ef53c",
+    "instructions": 87,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1822",
+    "symbol": "leval_or"
+  },
+  {
+    "address": 122112,
+    "bytes": 92,
+    "code_sha256": "039825de807d78a6c98884a5850530e38f781f6d108b41fcfba2fbc3994d719f",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1888",
+    "symbol": "leval_prog1"
+  },
+  {
+    "address": 52560,
+    "bytes": 257,
+    "code_sha256": "8b7922037e404057f3e8af86cb371c1f594b92d0bd01cb880111463075204853",
+    "instructions": 82,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1813",
+    "symbol": "leval_progn"
+  },
+  {
+    "address": 58624,
+    "bytes": 49,
+    "code_sha256": "5dbf774ecf0ea5494892d8ad08b13ee24b7e6141ddcd7cc9ce004101612981b4",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:722",
+    "symbol": "leval_quote"
+  },
+  {
+    "address": 49568,
+    "bytes": 233,
+    "code_sha256": "99c68ac20f1d0976bec60e82345d06236540c0656c813be49406b46ac12ddf38",
+    "instructions": 74,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1772",
+    "symbol": "leval_setq"
+  },
+  {
+    "address": 58688,
+    "bytes": 4,
+    "code_sha256": "297ef56d5224205f2134280209526809023f7b23c5b97c6f0f85e9b2ac171036",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1926",
+    "symbol": "leval_tenv"
+  },
+  {
+    "address": 58704,
+    "bytes": 282,
+    "code_sha256": "ca872009d48b156156bca965fa3b7ac72dfc3fe48d4905a348b5519bd33a7ab6",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1929",
+    "symbol": "leval_while"
+  },
+  {
+    "address": 129328,
+    "bytes": 163,
+    "code_sha256": "285b2bd14e978e0771168315ea342ea84f3cceb2efb85b9eed65c9931b8008ac",
+    "instructions": 49,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:425",
+    "symbol": "lexec"
+  },
+  {
+    "address": 130848,
+    "bytes": 29,
+    "code_sha256": "b4f094acd82dbc253a2f7e9f45f0547d5e4aa42252f7d6cecf6248e82e89c46d",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:553",
+    "symbol": "lexit"
+  },
+  {
+    "address": 119808,
+    "bytes": 47,
+    "code_sha256": "d03884a615c9bc6c4a691ace71ea165d048f44b369166103ac68564ec1b9b71a",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1740",
+    "symbol": "lexp"
+  },
+  {
+    "address": 134096,
+    "bytes": 84,
+    "code_sha256": "b3af446d52a64c7f273adec0ddee92965240dfc572602b4cca12360cb21a50d2",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1000",
+    "symbol": "lfchmod"
+  },
+  {
+    "address": 103520,
+    "bytes": 61,
+    "code_sha256": "bb3adb1fdac5cd9a6da1506e8950d8bbb7eb79e99c57e39ad53339c3cbe1af01",
+    "instructions": 20,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1048",
+    "symbol": "lfflush"
+  },
+  {
+    "address": 116576,
+    "bytes": 93,
+    "code_sha256": "5e3679d4d5a48973fd69b3a9b04bd8a4781919c1768f2715a14e09ac921ce1ec",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1564",
+    "symbol": "lfmod"
+  },
+  {
+    "address": 128992,
+    "bytes": 83,
+    "code_sha256": "96f75f445dc2b417454c796786d145ef9bb8d083d4607787d210272df582031e",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:395",
+    "symbol": "lfork"
+  },
+  {
+    "address": 102880,
+    "bytes": 388,
+    "code_sha256": "41885c7e72a0ed498c6de489d3322c195eda7cfbf982db131c797c9df6fc95d3",
+    "instructions": 116,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:992",
+    "symbol": "lfread"
+  },
+  {
+    "address": 68400,
+    "bytes": 132,
+    "code_sha256": "2fee6088f719ce36b8b681486b47ad8ce9f317fd04ea10b33bc58c9131a6e422",
+    "instructions": 43,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2437",
+    "symbol": "lfseek"
+  },
+  {
+    "address": 68128,
+    "bytes": 272,
+    "code_sha256": "2b3de117d3de32d875f062e3104dc3299ada6a7beb980fb02dd50657cb7bf037",
+    "instructions": 66,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2434",
+    "symbol": "lftell"
+  },
+  {
+    "address": 103280,
+    "bytes": 232,
+    "code_sha256": "11f65c71402bebe0cf1b50517873721a7da451f33f219a83e0e929751aefa948",
+    "instructions": 69,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1033",
+    "symbol": "lfwrite"
+  },
+  {
+    "address": 67152,
+    "bytes": 358,
+    "code_sha256": "bfbdc0b04c4714ca9be2ddf973ed16980572b9818a0968f0a37203f5c83fabba",
+    "instructions": 91,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2404",
+    "symbol": "lgetc"
+  },
+  {
+    "address": 126256,
+    "bytes": 91,
+    "code_sha256": "0fd5bcf930a9f3216b4c1d4464b7d454ddff0cd184fca41d227a1e905f6e4b79",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:152",
+    "symbol": "lgetcwd"
+  },
+  {
+    "address": 134992,
+    "bytes": 46,
+    "code_sha256": "297d43372d967d583a5bdadbb6e19862cbb0479c627daf6cb2a065ab3748d154",
+    "instructions": 17,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1175",
+    "symbol": "lgetenv"
+  },
+  {
+    "address": 127840,
+    "bytes": 19,
+    "code_sha256": "8a09061af5ea7d21f988976314c385fd4afc7479be259d4661e9ff66ef9ba026",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:274",
+    "symbol": "lgeteuid"
+  },
+  {
+    "address": 126224,
+    "bytes": 19,
+    "code_sha256": "2b024bfbb322a5477313c5aae32d94fe95b0bb21468487e0f9c97f66542252d5",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:141",
+    "symbol": "lgetgid"
+  },
+  {
+    "address": 130592,
+    "bytes": 199,
+    "code_sha256": "f761985c0de5231b81babbecb5a1523d8c5386a789cdd892e12171f113aae1af",
+    "instructions": 60,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:527",
+    "symbol": "lgetgrgid"
+  },
+  {
+    "address": 139872,
+    "bytes": 102,
+    "code_sha256": "3fd5514d758a3c1c9ccfc324262f81c188a34bca1af03987c696c722ffdc9b77",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1796",
+    "symbol": "lgetpass"
+  },
+  {
+    "address": 130496,
+    "bytes": 16,
+    "code_sha256": "76e3afa40500be92d31022c4336e91e54021ac41853d88236e395fd10dcac1d5",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:518",
+    "symbol": "lgetpgrp"
+  },
+  {
+    "address": 130480,
+    "bytes": 16,
+    "code_sha256": "7edc2fa4a212b54fb485e83dff1db9cc32fdcedce55b9a2f4e35ee967a6fe3cc",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:514",
+    "symbol": "lgetpid"
+  },
+  {
+    "address": 130800,
+    "bytes": 16,
+    "code_sha256": "9b5dc7b5edd65c556ae0af52cc0f8f1b4c49daed9089d71a37f4b90d394dc4b3",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:545",
+    "symbol": "lgetppid"
+  },
+  {
+    "address": 127616,
+    "bytes": 62,
+    "code_sha256": "fd7dccf79f587ae2b0f5d6352c343b03dfee1429ff0e6fd88e557b2221ef6cd5",
+    "instructions": 22,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:236",
+    "symbol": "lgetpwent"
+  },
+  {
+    "address": 127536,
+    "bytes": 76,
+    "code_sha256": "aa9425471768a66cefb98d474572818067889a97a0cb8e4329f67c67c919ee19",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:226",
+    "symbol": "lgetpwnam"
+  },
+  {
+    "address": 127456,
+    "bytes": 73,
+    "code_sha256": "b2622732f6e65ba3663964b04cc9e74d30fd1d5dd6101afc89f7024337e72fa8",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:214",
+    "symbol": "lgetpwuid"
+  },
+  {
+    "address": 137008,
+    "bytes": 211,
+    "code_sha256": "18dee0b68424b16dbbb7321de298f7ad5c78207a0ab38e0c6aad7752261bad61",
+    "instructions": 59,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1396",
+    "symbol": "lgets"
+  },
+  {
+    "address": 126192,
+    "bytes": 19,
+    "code_sha256": "d88ff10199fc1971d3ff8d7a753c4e1d36afcdd91d3d119947338dd5d0d56029",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:138",
+    "symbol": "lgetuid"
+  },
+  {
+    "address": 139296,
+    "bytes": 86,
+    "code_sha256": "5e15f6919ded67122f1a1a40eb535e2c00f82df511ef418eb777c94f88163740",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1691",
+    "symbol": "lgmtime"
+  },
+  {
+    "address": 129088,
+    "bytes": 227,
+    "code_sha256": "1259c1a635ae21fc9a40b4c615f5ae514395b0e28e40048a55661168e1810669",
+    "instructions": 65,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:410",
+    "symbol": "list2char"
+  },
+  {
+    "address": 117504,
+    "bytes": 314,
+    "code_sha256": "86912721e683c8d205de06043b8d810640cbf752856ad05eeb9ee0c7fc5e1ce9",
+    "instructions": 73,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1606",
+    "symbol": "listn"
+  },
+  {
+    "address": 113168,
+    "bytes": 259,
+    "code_sha256": "df7c6aca5d49f6d31a2fe0382c9faf10673e86e68e5c1a75181948e7c6cb3ce1",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1392",
+    "symbol": "lkey_default"
+  },
+  {
+    "address": 130352,
+    "bytes": 123,
+    "code_sha256": "cf5c66a3d5892808fc09411b3aa18df386d361f284e5412f5b91deabce2f5a5b",
+    "instructions": 39,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:502",
+    "symbol": "lkill"
+  },
+  {
+    "address": 64496,
+    "bytes": 240,
+    "code_sha256": "f480b23a221e9195d3cdd7bbdfcda891c4de767aa63811a8903f0c05bff5763b",
+    "instructions": 62,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2532",
+    "symbol": "llast_c_errmsg"
+  },
+  {
+    "address": 103712,
+    "bytes": 17,
+    "code_sha256": "9c4aec5f54be3f563bb4811a32b20648de220a9887d4e62ff7ce9315d4e870d9",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1089",
+    "symbol": "llength"
+  },
+  {
+    "address": 128192,
+    "bytes": 104,
+    "code_sha256": "70fff047497246f03d7b69a81142449a57c09d52b72bda651f9699e50b7acf1d",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:320",
+    "symbol": "llink"
+  },
+  {
+    "address": 113440,
+    "bytes": 4,
+    "code_sha256": "f84e915a39a42129d4d8c8f1c771b4a320ba7b1ab0c17754721be4ff7b835a21",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1407",
+    "symbol": "llist"
+  },
+  {
+    "address": 29904,
+    "bytes": 284,
+    "code_sha256": "db43e10ade0c16e2df75f3fdcc78db739a5fb73e5174dff98db73019b5aca282",
+    "instructions": 72,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:793",
+    "symbol": "lllabs"
+  },
+  {
+    "address": 87296,
+    "bytes": 10,
+    "code_sha256": "c03b5f1dddfcdd2339f3154044ba01e57a1cee574a371968ed47fc226a089b38",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2538",
+    "symbol": "lllast_c_errmsg"
+  },
+  {
+    "address": 139200,
+    "bytes": 86,
+    "code_sha256": "3b642b79a94336f389ea5a85f92ca0e6e21aa6b5ed82554b61839bb8961411a2",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1679",
+    "symbol": "llocaltime"
+  },
+  {
+    "address": 119856,
+    "bytes": 47,
+    "code_sha256": "66d0e394687371c204112ae3965589e469b14ae326facc313cfefbd0f85759bd",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1743",
+    "symbol": "llog"
+  },
+  {
+    "address": 30928,
+    "bytes": 91,
+    "code_sha256": "08fdb811fc2377f3f507bd5b8d1624aac25b071d22cf3210f5cdfcb004f8fb7c",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:830",
+    "symbol": "lmax"
+  },
+  {
+    "address": 130816,
+    "bytes": 19,
+    "code_sha256": "bf421054441c0e0cbca35130e195a7e5d907a4895494e8a13408c50ebe2d5c9d",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:549",
+    "symbol": "lmemref_byte"
+  },
+  {
+    "address": 31024,
+    "bytes": 91,
+    "code_sha256": "e326ee8078104d51a0dcc2eb02d729dd2341b0ffbb01c5784e9934f1ca528e11",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:836",
+    "symbol": "lmin"
+  },
+  {
+    "address": 128496,
+    "bytes": 103,
+    "code_sha256": "85f6987112132a32e95450a83792704465126feae85b134dfe74dcf806750969",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:344",
+    "symbol": "lmkdir"
+  },
+  {
+    "address": 139408,
+    "bytes": 41,
+    "code_sha256": "9085b461f4985a550bfa45a81bcad96827b0cc45fefa6339b8bafed4915900f7",
+    "instructions": 12,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1709",
+    "symbol": "lmktime"
+  },
+  {
+    "address": 129504,
+    "bytes": 86,
+    "code_sha256": "feed182aa03ed52fe53556a72433e98ad86296277a1cfd45faf73a23546ba63f",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:440",
+    "symbol": "lnice"
+  },
+  {
+    "address": 66032,
+    "bytes": 87,
+    "code_sha256": "9cc1feb8144a2cf2d58607b915e7c31173bd4660a1831ca6f48954eab0874410",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2326",
+    "symbol": "load"
+  },
+  {
+    "address": 138016,
+    "bytes": 141,
+    "code_sha256": "ad0d906c7ebe0ca907056c26238ab55651acb5dba22b0472023a201eb20a07ec",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1505",
+    "symbol": "load_so"
+  },
+  {
+    "address": 43536,
+    "bytes": 130,
+    "code_sha256": "7814dd89eaf903d9f4bd91f2fa8480a2d34d63fb5790624c74ce94d02352b8e5",
+    "instructions": 37,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1366",
+    "symbol": "looks_pointerp"
+  },
+  {
+    "address": 139984,
+    "bytes": 176,
+    "code_sha256": "7171deba4a63916a5be1cfb9d2c3a80dcb288a4d49262d9c769370d52aa5920d",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1809",
+    "symbol": "lpipe"
+  },
+  {
+    "address": 146224,
+    "bytes": 127,
+    "code_sha256": "f593f68ee6c4f0acc1c5af760f170929e04821afdd2495bbaf08597fc6007d27",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:2089",
+    "symbol": "lposition_script"
+  },
+  {
+    "address": 119712,
+    "bytes": 93,
+    "code_sha256": "c92476c09618c882a2d2552fa1e2dbe779db19c63a9749b959243d08b956b30c",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1735",
+    "symbol": "lpow"
+  },
+  {
+    "address": 60208,
+    "bytes": 152,
+    "code_sha256": "c933669fa2b5e9348fbe88fc962473d8e0721a8ba5413e03aa4cd59ea64c62e2",
+    "instructions": 44,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2037",
+    "symbol": "lprin1"
+  },
+  {
+    "address": 60160,
+    "bytes": 44,
+    "code_sha256": "f7550b81f9b346088cb1ce71b1cb7fe670dae13a867348cae9290ecc734ea442",
+    "instructions": 11,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2042",
+    "symbol": "lprin1f"
+  },
+  {
+    "address": 59280,
+    "bytes": 788,
+    "code_sha256": "e84d19b938a0439aff28689af16e709152de4528339a5ea0a525dd6b7d7755f6",
+    "instructions": 197,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1968",
+    "symbol": "lprin1g"
+  },
+  {
+    "address": 25952,
+    "bytes": 230,
+    "code_sha256": "ea2c4140c53763fb7f5eefb8263999087f0045214bf0d789bceb4fcef3c308d7",
+    "instructions": 58,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2031",
+    "symbol": "lprint"
+  },
+  {
+    "address": 67648,
+    "bytes": 235,
+    "code_sha256": "b2c695eeb2baa278e4fd065d35c3daa333b986702e4acfa56d57a9255b2aacaa",
+    "instructions": 63,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2416",
+    "symbol": "lputc"
+  },
+  {
+    "address": 130928,
+    "bytes": 97,
+    "code_sha256": "0c801d89c08d382504f48e8c8982bdb443c66aaadd185e0dd0ecacbaf597a09e",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:566",
+    "symbol": "lputenv"
+  },
+  {
+    "address": 67888,
+    "bytes": 227,
+    "code_sha256": "f7f6772b27eb394e547bbd5ca9e1804cc31f6d08cb763215d69849ef1002c671",
+    "instructions": 63,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2430",
+    "symbol": "lputs"
+  },
+  {
+    "address": 114352,
+    "bytes": 658,
+    "code_sha256": "d8d377f47608b3180b9a4ccc0e4ede0770c474770d68a02aceba110853166dc7",
+    "instructions": 185,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1484",
+    "symbol": "lqsort"
+  },
+  {
+    "address": 86528,
+    "bytes": 480,
+    "code_sha256": "04adc0ed63d6e2351e155b37e71da65778ee86ef9b184bb76cd844496e0bb9b3",
+    "instructions": 120,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2499",
+    "symbol": "lrand"
+  },
+  {
+    "address": 128864,
+    "bytes": 82,
+    "code_sha256": "2fbcba10498edc166d80b8be32c0deb6f892e7866354835f1397065b9d4509e9",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:372",
+    "symbol": "lrandom"
+  },
+  {
+    "address": 20864,
+    "bytes": 97,
+    "code_sha256": "f50d0e38dd11d9e8f95ef327fb1123730c00fd1d82b939041ddb1e54d7f8f918",
+    "instructions": 29,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2050",
+    "symbol": "lread"
+  },
+  {
+    "address": 60368,
+    "bytes": 330,
+    "code_sha256": "136df05528291d1d0ad8e91b22e1416558f68c896af9dd1e1941c8a265699d64",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2079",
+    "symbol": "lreadf"
+  },
+  {
+    "address": 128608,
+    "bytes": 130,
+    "code_sha256": "35f1f4983ea126370eff82a5f8ca3a1c7c83bbaca606d1612cb73805d1ea37f7",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:352",
+    "symbol": "lreadlink"
+  },
+  {
+    "address": 62112,
+    "bytes": 462,
+    "code_sha256": "5ea740544b37dc83078c6c795795c0738bc75fcbd74310c53b2a1ba156a0ad5e",
+    "instructions": 129,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2146",
+    "symbol": "lreadparen"
+  },
+  {
+    "address": 61152,
+    "bytes": 925,
+    "code_sha256": "4a0f9f51e7633a33c36c181b7ba0650e72557a280ca92f4cf39efd1b2c2a069f",
+    "instructions": 222,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2101",
+    "symbol": "lreadr"
+  },
+  {
+    "address": 98432,
+    "bytes": 498,
+    "code_sha256": "e0c64a3c5d32bf537dfe63a136139940ff11637ebc470e6d572180b33cd8995f",
+    "instructions": 131,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:524",
+    "symbol": "lreadsharp"
+  },
+  {
+    "address": 98000,
+    "bytes": 430,
+    "code_sha256": "8ba1a578c29935630b105c8e6dc4fc5a8bbdb6558185fde065a3e1fb48c251f5",
+    "instructions": 119,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:478",
+    "symbol": "lreadstring"
+  },
+  {
+    "address": 62576,
+    "bytes": 470,
+    "code_sha256": "8a129cd55b9d6d96b3b8e30ac5887542da73da8cc4c77e528891496224554403",
+    "instructions": 124,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2160",
+    "symbol": "lreadtk"
+  },
+  {
+    "address": 86176,
+    "bytes": 266,
+    "code_sha256": "f646e277dc81ae95e023d05fc51e3daed1006f85ed66aed1f49ad5d8e63243d6",
+    "instructions": 64,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2484",
+    "symbol": "lrealtime"
+  },
+  {
+    "address": 112800,
+    "bytes": 137,
+    "code_sha256": "2d02804c88f7cf870e24237c4160c004688a134e78cdf85488457b7e772562f6",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1367",
+    "symbol": "lref_default"
+  },
+  {
+    "address": 128752,
+    "bytes": 104,
+    "code_sha256": "c6efa2e69a7b1bbda54d47c0ee6e5ccd92c1188bd976827b89fdc0ffa9bd383e",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:362",
+    "symbol": "lrename"
+  },
+  {
+    "address": 128400,
+    "bytes": 90,
+    "code_sha256": "69a9a9fc9dcaf7d83cd59709092ed3a153edba5621f84f1872cc40d0af42fab7",
+    "instructions": 29,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:336",
+    "symbol": "lrmdir"
+  },
+  {
+    "address": 85472,
+    "bytes": 700,
+    "code_sha256": "3bd074117a7cf6ee7a5ffa707335b89e5018228dddc8d8bd940859c7e502dfa2",
+    "instructions": 147,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2480",
+    "symbol": "lruntime"
+  },
+  {
+    "address": 127792,
+    "bytes": 47,
+    "code_sha256": "eacc2cbfa0998005bd52b3d1ff3d0d822b5ca13dff397245dc44c759719c383a",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:266",
+    "symbol": "lseteuid"
+  },
+  {
+    "address": 130512,
+    "bytes": 79,
+    "code_sha256": "e7fa34cedb9af2feca1222cce981efe79309e52590a14b48af2652e51613c5f0",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:521",
+    "symbol": "lsetpgid"
+  },
+  {
+    "address": 127680,
+    "bytes": 31,
+    "code_sha256": "86d8cd5591ff070ce9dc9123bd32603cf1fad848a9193dac2cc8e945793e62ab",
+    "instructions": 11,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:246",
+    "symbol": "lsetpwent"
+  },
+  {
+    "address": 127744,
+    "bytes": 47,
+    "code_sha256": "d2d40b361e2229e0591cbf159de757eef061848ad6ec621c0aa276ea5a07ae8d",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:258",
+    "symbol": "lsetuid"
+  },
+  {
+    "address": 119904,
+    "bytes": 47,
+    "code_sha256": "af06b41907f2c3721ca6ebc5255e3df6c02d98775789396741223aae2869bdf1",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1746",
+    "symbol": "lsin"
+  },
+  {
+    "address": 135424,
+    "bytes": 28,
+    "code_sha256": "8420d1d5e10cf28cdff8c82f67f54e0d4d2137fb0bc81b1a36ef69f416f7a2a7",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1277",
+    "symbol": "lsleep"
+  },
+  {
+    "address": 30192,
+    "bytes": 277,
+    "code_sha256": "c002fe904493d059929440cfc85cecc1e18d00f6e5400d6f8d9a12d4ac538703",
+    "instructions": 69,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:802",
+    "symbol": "lsqrt"
+  },
+  {
+    "address": 87008,
+    "bytes": 17,
+    "code_sha256": "47eb3633e0378457350636b6e590b16e31e48664a09d9c5368f4a4118ea2138a",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2507",
+    "symbol": "lsrand"
+  },
+  {
+    "address": 128960,
+    "bytes": 17,
+    "code_sha256": "bd7ead753612c0af9f64bc3c8d946e36490739e90e823724d072f538d325f61a",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:382",
+    "symbol": "lsrandom"
+  },
+  {
+    "address": 105328,
+    "bytes": 305,
+    "code_sha256": "7ab9a9b033e375b9cbdb918430e77f0b61f47e1844af0fb0e71c123dfcefb72b",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1198",
+    "symbol": "lstrbreakup"
+  },
+  {
+    "address": 105168,
+    "bytes": 154,
+    "code_sha256": "ad3f4dea468b7f87b4949169f327717b50e4e2530a6196d7482b8f9d19075c8f",
+    "instructions": 51,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1185",
+    "symbol": "lstrcat"
+  },
+  {
+    "address": 104928,
+    "bytes": 50,
+    "code_sha256": "927010fff782e56f3c6c3d72215829f6c352bc726876e02b87c576a952fa64fa",
+    "instructions": 17,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1163",
+    "symbol": "lstrcmp"
+  },
+  {
+    "address": 105040,
+    "bytes": 122,
+    "code_sha256": "9cb38e6308b6029ef9dfdde2bae64f636fadc3521d750ced46bad46d23242ff5",
+    "instructions": 40,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1173",
+    "symbol": "lstrcpy"
+  },
+  {
+    "address": 122640,
+    "bytes": 76,
+    "code_sha256": "35416e713c3dbb40d54c9fb23115772eae3b809616f0691f52a5f608c25cd7d3",
+    "instructions": 21,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1942",
+    "symbol": "lstrcspn"
+  },
+  {
+    "address": 139568,
+    "bytes": 131,
+    "code_sha256": "f7aecaf92f6f04b123a3244f3298d1da7d16a7e337334bac3261d8e21743a6a8",
+    "instructions": 40,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1737",
+    "symbol": "lstrftime"
+  },
+  {
+    "address": 139456,
+    "bytes": 98,
+    "code_sha256": "2e72d9536059b9c6503204cff3d96007977808e12708570f87cf9cb1c09f0756",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1718",
+    "symbol": "lstrptime"
+  },
+  {
+    "address": 122560,
+    "bytes": 76,
+    "code_sha256": "2e717ce94d24685f061e50cd753945c689cff6dc18f65fcb23578ab3405ead2b",
+    "instructions": 21,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1939",
+    "symbol": "lstrspn"
+  },
+  {
+    "address": 105648,
+    "bytes": 122,
+    "code_sha256": "d8efd314cc76f8c9c458b5343d559274b789971324c97b8b620c30d7bac4ef31",
+    "instructions": 43,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1211",
+    "symbol": "lstrunbreakup"
+  },
+  {
+    "address": 116672,
+    "bytes": 98,
+    "code_sha256": "cb181289a3834edf341b08efcca364e92c8d66a7f956998a422912e018fa4c40",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1569",
+    "symbol": "lsubset"
+  },
+  {
+    "address": 128080,
+    "bytes": 104,
+    "code_sha256": "330f8b06710cbf6368feafd489306706d5539aafa119e020565def22b7cb3199",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:312",
+    "symbol": "lsymlink"
+  },
+  {
+    "address": 14368,
+    "bytes": 48,
+    "code_sha256": "fe77011f19b1a1d1b40a59def9bd8ac05561aa80ef0295aeea0ddfd2d351ce9c",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:123",
+    "symbol": "lsystem"
+  },
+  {
+    "address": 120000,
+    "bytes": 47,
+    "code_sha256": "addd5d45257058fa05d5c53dbc8733f9d5ebc96f8254de022f612e5eefcd7d54",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1752",
+    "symbol": "ltan"
+  },
+  {
+    "address": 53904,
+    "bytes": 94,
+    "code_sha256": "70f4047e8ce151df9958b449df4ad6f92af893799077624f5c39a79d64379387",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1865",
+    "symbol": "lthrow"
+  },
+  {
+    "address": 28640,
+    "bytes": 423,
+    "code_sha256": "11eb2131fc734e5c2688ba67e7fa0d24bafca0c23a116bb00fbf61dacf0e8303",
+    "instructions": 98,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:770",
+    "symbol": "ltimes"
+  },
+  {
+    "address": 146768,
+    "bytes": 61,
+    "code_sha256": "843c51e39dab786b13ea434e8c1e10e6a1d07a2698df4e91281a7157295c74dc",
+    "instructions": 24,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:73",
+    "symbol": "ltrace"
+  },
+  {
+    "address": 146480,
+    "bytes": 284,
+    "code_sha256": "d247888c8649452b8da155c8701713463f64621c82eb5bb4663afec0f61f1985",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:56",
+    "symbol": "ltrace_1"
+  },
+  {
+    "address": 146384,
+    "bytes": 94,
+    "code_sha256": "2f023e57960ce6e50bbe8e8a2a75f6135bab229411b64731a61da28865945043",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:44",
+    "symbol": "ltrace_fcn_name"
+  },
+  {
+    "address": 130880,
+    "bytes": 48,
+    "code_sha256": "fb678fad14259dade394cb339ac76b7955dede0270d979a29a3eb6d341ba136e",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:559",
+    "symbol": "ltrunc"
+  },
+  {
+    "address": 120992,
+    "bytes": 309,
+    "code_sha256": "88ebe7029d96bbad037733e057e54d8bcb9f7cf1b3342e6eaa5ed25c7b105e7c",
+    "instructions": 57,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1815",
+    "symbol": "ltypeof"
+  },
+  {
+    "address": 139392,
+    "bytes": 10,
+    "code_sha256": "d865ee43c827c34552c97d0ca6f5f930224cb1eeafc03488cb843c939f3215e9",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1704",
+    "symbol": "ltzset"
+  },
+  {
+    "address": 67520,
+    "bytes": 119,
+    "code_sha256": "7629edeb386b09479f3984ccf95cac3f0f8f1841a56a2ac63a72f90a7a59e79d",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2410",
+    "symbol": "lungetc"
+  },
+  {
+    "address": 128304,
+    "bytes": 90,
+    "code_sha256": "64d238044c97b6e28619c8cacc333e445972f6eba6d142dd407f03054716eacd",
+    "instructions": 29,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:328",
+    "symbol": "lunlink"
+  },
+  {
+    "address": 146896,
+    "bytes": 125,
+    "code_sha256": "e08d3b56465cf130166b077633e1248a9fc459e3973d5b873f37e466d0b6d8db",
+    "instructions": 39,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:88",
+    "symbol": "luntrace"
+  },
+  {
+    "address": 146832,
+    "bytes": 62,
+    "code_sha256": "0f9123eede48815c9de93253acabb8b557730860d778bf39e92c22fd143e253a",
+    "instructions": 21,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/trace.c:78",
+    "symbol": "luntrace_1"
+  },
+  {
+    "address": 133968,
+    "bytes": 120,
+    "code_sha256": "0d8f4f4e406272772dd72686360e144477eb4cae4aff611a6b8f26885e17cb60",
+    "instructions": 37,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:990",
+    "symbol": "lutime"
+  },
+  {
+    "address": 130112,
+    "bytes": 239,
+    "code_sha256": "a5fa1c5d9e8ca1cf030490840635f664dc3ba3ed44925c19b6d7055ab36c132a",
+    "instructions": 69,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:477",
+    "symbol": "lwait"
+  },
+  {
+    "address": 84816,
+    "bytes": 282,
+    "code_sha256": "0d8b17cf8017030c3e8e40920736fd35b3df1ffd5ab395007e0b5e61be157e41",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2456",
+    "symbol": "lwhile"
+  },
+  {
+    "address": 14656,
+    "bytes": 51,
+    "code_sha256": "df858567777bf42f0b8a12baea0581e5e060ce92b766ee0e1e797a5293b5efc6",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/siod.c:28",
+    "symbol": "main"
+  },
+  {
+    "address": 102720,
+    "bytes": 102,
+    "code_sha256": "dc95f6a3d8fd0af728f34c67f54104d7a8fe57291e716cdfa048d0efb5ab46a9",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:983",
+    "symbol": "make_list"
+  },
+  {
+    "address": 94144,
+    "bytes": 114,
+    "code_sha256": "b6a06a8ff0a130418875ec3d12e1c80ac0647fefe590cf0507b77e8b6f7ae59e",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:328",
+    "symbol": "mallocl"
+  },
+  {
+    "address": 116368,
+    "bytes": 197,
+    "code_sha256": "314283a30253b6f4e61a7599eb5e24a169633025840f139f2502f2cbe3bfb858",
+    "instructions": 58,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1554",
+    "symbol": "mapcar"
+  },
+  {
+    "address": 115648,
+    "bytes": 150,
+    "code_sha256": "26ad84067afb57244742e5cb4ac5ac3d1cad800934ebade15e97b8fc09d240fd",
+    "instructions": 48,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1538",
+    "symbol": "mapcar1"
+  },
+  {
+    "address": 115808,
+    "bytes": 558,
+    "code_sha256": "18e3d17f150e5396f15332bd7ad3584f982ed042290dcb050476dfb5a12428e3",
+    "instructions": 158,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1547",
+    "symbol": "mapcar2"
+  },
+  {
+    "address": 42288,
+    "bytes": 231,
+    "code_sha256": "b4359d382b2e3a6065f64697ee4090637a6cc8229bd9c0184834445e17ad5cf5",
+    "instructions": 66,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1356",
+    "symbol": "mark_locations"
+  },
+  {
+    "address": 43312,
+    "bytes": 215,
+    "code_sha256": "2ce48a18ffd87ad0697e15934bfd4e78dbd310c542d9974fe26096d5656e269a",
+    "instructions": 60,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1380",
+    "symbol": "mark_locations_array"
+  },
+  {
+    "address": 42528,
+    "bytes": 95,
+    "code_sha256": "e01dffa41bbbc5f1e08074b6290b28c696cde1f02fffaee474e14f7bd93f3707",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1346",
+    "symbol": "mark_protected_registers"
+  },
+  {
+    "address": 112480,
+    "bytes": 96,
+    "code_sha256": "f420cc8d448de000a61c3cb9830134c5d112be99c367fc0f5570faf9ca756ba1",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1336",
+    "symbol": "member"
+  },
+  {
+    "address": 112416,
+    "bytes": 53,
+    "code_sha256": "c46c859107a8a959a7856fe07b86a5ca67a3403e05f1fd5450b8efef5a3cce20",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1328",
+    "symbol": "memq"
+  },
+  {
+    "address": 112576,
+    "bytes": 96,
+    "code_sha256": "f34f124d1d2142979bcae080829f58d54c2fb80f4f0d72daeebcfbd8eb6dc464",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1345",
+    "symbol": "memv"
+  },
+  {
+    "address": 140752,
+    "bytes": 43,
+    "code_sha256": "bb85ad9ee94190924509404fb72d89142340a2d5009843a11281814d44bddaa1",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1884",
+    "symbol": "mkdatref"
+  },
+  {
+    "address": 31872,
+    "bytes": 43,
+    "code_sha256": "a3f3160ef083819f8ea4f2b8a174bf4401a77f05e892871f7ef526ef45e7f41c",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:883",
+    "symbol": "must_malloc"
+  },
+  {
+    "address": 19968,
+    "bytes": 57,
+    "code_sha256": "70e3fd6e8fb0b72d6d4ae05c36e31e8a62fd6a3074b0691cfe6fd2d72ebc44f6",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:486",
+    "symbol": "myrealtime"
+  },
+  {
+    "address": 19920,
+    "bytes": 45,
+    "code_sha256": "cb64b7b002c4e57f2a89112478282bef9d4b8e8c21ea0f1ab2ded6bdc4761825",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:430",
+    "symbol": "myruntime"
+  },
+  {
+    "address": 43888,
+    "bytes": 54,
+    "code_sha256": "0c11aa900722ad04fcc136cf7549d32b92f1db3133a8cbeb6456e3496375f95d",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1448",
+    "symbol": "nactive_heaps"
+  },
+  {
+    "address": 113904,
+    "bytes": 115,
+    "code_sha256": "afd8c42a8d86de00b6e2757442eb3636cd46413c38503a9058d56fbc9ed501fb",
+    "instructions": 40,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1452",
+    "symbol": "nconc"
+  },
+  {
+    "address": 27488,
+    "bytes": 125,
+    "code_sha256": "f50026a43ee76dd5413d7f33e3cabe83c2bad8b2aa97461fe77a1910cb2d3679",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:707",
+    "symbol": "newcell"
+  },
+  {
+    "address": 98944,
+    "bytes": 115,
+    "code_sha256": "0043df977e2b03cc8271f3ede760cf2770dd95e5336d75ce14ad43ebe18dc283",
+    "instructions": 39,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1065",
+    "symbol": "nlength"
+  },
+  {
+    "address": 15408,
+    "bytes": 60,
+    "code_sha256": "f9a014c30459a98f2adb9f94d3c3f5d300fa27dc7fa40134bc95d187feb11481",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:248",
+    "symbol": "no_interrupt"
+  },
+  {
+    "address": 19776,
+    "bytes": 100,
+    "code_sha256": "a115823f769bd7b9c3d586ac7d3e6a4f57bb4f14d707ca86a001568c8a1f7091",
+    "instructions": 24,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:336",
+    "symbol": "noprompt_puts"
+  },
+  {
+    "address": 19888,
+    "bytes": 14,
+    "code_sha256": "17f95ac4014805796c515936cf77c4039d68eb77e1761965f13031867d9a86ac",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:358",
+    "symbol": "not_ignore_print"
+  },
+  {
+    "address": 85104,
+    "bytes": 50,
+    "code_sha256": "e97fb7e6252750ada5874a5c4f94f2ab9b11fb711eb23f91afe2296d6087a81e",
+    "instructions": 18,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2465",
+    "symbol": "nreverse"
+  },
+  {
+    "address": 112672,
+    "bytes": 117,
+    "code_sha256": "9901fd9b8b056f30921f1e4858722391f34a475c33ba81ff0f591f5e0b6590fb",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1355",
+    "symbol": "nth"
+  },
+  {
+    "address": 67136,
+    "bytes": 16,
+    "code_sha256": "a6647f402c6ce7250f2af982ebd01fc000208a87e44cdcdbb47069ac16db58d6",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2366",
+    "symbol": "nullp"
+  },
+  {
+    "address": 103744,
+    "bytes": 788,
+    "code_sha256": "96811f91b3b9cfb8247996136b011d4e6cd24543738c8174f4759294b40ebfdc",
+    "instructions": 184,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1092",
+    "symbol": "number2string"
+  },
+  {
+    "address": 28192,
+    "bytes": 23,
+    "code_sha256": "a41e3eac0ff8f14da3000ecafb9fe4d21e40ded0c7c9bccf861e4189855c9dd4",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:760",
+    "symbol": "numberp"
+  },
+  {
+    "address": 131616,
+    "bytes": 68,
+    "code_sha256": "ce69c852cc487fa2b0f6088eaa0067ed5d64492e935dc224ee3ec8c71f374c0c",
+    "instructions": 22,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:715",
+    "symbol": "opendir_gc_free"
+  },
+  {
+    "address": 131856,
+    "bytes": 109,
+    "code_sha256": "eb0db887552ae55923f5715d5e96db5552ef71ea8cfbd2a14f00bbc47a58b0ca",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:738",
+    "symbol": "opendir_prin1"
+  },
+  {
+    "address": 87392,
+    "bytes": 14,
+    "code_sha256": "f85831e86e3bad601db296dd27af22486d5ca39b5de41d40a92e1be0e9cd4391",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:917",
+    "symbol": "os_classification"
+  },
+  {
+    "address": 68544,
+    "bytes": 272,
+    "code_sha256": "e557efdc8c33379a06e47b669aef522c62b941bc81e6db6328bb6ee3267e8a96",
+    "instructions": 65,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2441",
+    "symbol": "parse_number"
+  },
+  {
+    "address": 126064,
+    "bytes": 93,
+    "code_sha256": "a6e74a5fc8efcd367a9834d9711da2527e4f5003239048c73064902c30fb21b5",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1990",
+    "symbol": "parser_fasl"
+  },
+  {
+    "address": 126160,
+    "bytes": 30,
+    "code_sha256": "2e61adcf49bf1cffd9a028ee6ae3d2b0d45046769aaf7d6590a7d94a6401295d",
+    "instructions": 12,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1997",
+    "symbol": "parser_fasl_hook"
+  },
+  {
+    "address": 87360,
+    "bytes": 26,
+    "code_sha256": "ef7ce2fc8e241b732fa2a260412e3eab22cfc4c811e614455900d3059d5433d6",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2566",
+    "symbol": "parser_read"
+  },
+  {
+    "address": 137632,
+    "bytes": 128,
+    "code_sha256": "438f5d3c0b9860e14be2e426d56575d46b5b916f24da3cb0cf82f6ed1f1b05fb",
+    "instructions": 37,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1457",
+    "symbol": "pclose_l"
+  },
+  {
+    "address": 28224,
+    "bytes": 416,
+    "code_sha256": "c89e3edf7741822fec0cba73ca227e3e4125c0c5424bd8c10db5b52e340d2e94",
+    "instructions": 96,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:763",
+    "symbol": "plus"
+  },
+  {
+    "address": 87056,
+    "bytes": 133,
+    "code_sha256": "74918b0d97a5dc2987a54cb0dd15c53ac1d659cb1fe16a009a3f36b635f3bee1",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2514",
+    "symbol": "poparg"
+  },
+  {
+    "address": 137568,
+    "bytes": 62,
+    "code_sha256": "f9060b4882ca6587b0938e9d6a48ede7bbaf53e170fe969a2594cfac3dcbbc0d",
+    "instructions": 20,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1446",
+    "symbol": "popen_l"
+  },
+  {
+    "address": 145120,
+    "bytes": 303,
+    "code_sha256": "2e9ef7777914b6ef2e50c5a7c06880e8aa9a920b0d0b5b1d171d32715c59cb0b",
+    "instructions": 93,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:2011",
+    "symbol": "position_script"
+  },
+  {
+    "address": 87424,
+    "bytes": 228,
+    "code_sha256": "ba87327750d30e289124eed9dcbddbc527bb708423735bd2b6feda443b584779",
+    "instructions": 54,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2686",
+    "symbol": "pr"
+  },
+  {
+    "address": 15248,
+    "bytes": 84,
+    "code_sha256": "65dc123047bfa29fa78179127857ef593436a7a3b69f8255ba4456a5df70e4b5",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:232",
+    "symbol": "print_hs_1"
+  },
+  {
+    "address": 15344,
+    "bytes": 63,
+    "code_sha256": "a979986274bd7e3ce183ac60e7406cc3833b506ed7db6cd0dec56072cd140a98",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:241",
+    "symbol": "print_hs_2"
+  },
+  {
+    "address": 92048,
+    "bytes": 112,
+    "code_sha256": "a8d8910debbc3c32a5e93bd866e11355f6d8d659204e2f9f7db47bcdb1123a05",
+    "instructions": 32,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:216",
+    "symbol": "print_to_string"
+  },
+  {
+    "address": 15200,
+    "bytes": 46,
+    "code_sha256": "de15744eee39667efebabca8128d89e4a17d0087328088a97e12a6aa9cf21d56",
+    "instructions": 12,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:226",
+    "symbol": "print_welcome"
+  },
+  {
+    "address": 14736,
+    "bytes": 454,
+    "code_sha256": "248d620b6e507ca233a3e0c9cb8ba89d8dffeca49597868bdb357243b61a7cd5",
+    "instructions": 118,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:174",
+    "symbol": "process_cla"
+  },
+  {
+    "address": 87664,
+    "bytes": 14,
+    "code_sha256": "6940594483f489bedfe884b17ea86dd1c0ac85ada832dfa22defc5d5dbbe4c7d",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2692",
+    "symbol": "prp"
+  },
+  {
+    "address": 91904,
+    "bytes": 124,
+    "code_sha256": "7679367403815ef6c8070442c48b4d2c1fa06f58ae375d11615fffd30bdb4432",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:199",
+    "symbol": "pts_puts"
+  },
+  {
+    "address": 100736,
+    "bytes": 28,
+    "code_sha256": "369924da9396d1c9bed807e71ba9e9d876e7e952f7e891b2b401d710c59e7e4d",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:741",
+    "symbol": "put_long"
+  },
+  {
+    "address": 20256,
+    "bytes": 84,
+    "code_sha256": "53f6e925fa414fd8e2bd8ec7c8beee2ed205488441eade8244b902a68966f719",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:530",
+    "symbol": "put_st"
+  },
+  {
+    "address": 120960,
+    "bytes": 19,
+    "code_sha256": "42b6ecb1ab539458acc8eeb436c13e9d039eabb04a120d0899c372f77aa6dc2c",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1811",
+    "symbol": "putprop"
+  },
+  {
+    "address": 67120,
+    "bytes": 14,
+    "code_sha256": "751bc686b9d9b06b77f38b466a0dc1a9435c1b0fea22ec1f3cb262dee3477a37",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2363",
+    "symbol": "quit"
+  },
+  {
+    "address": 87680,
+    "bytes": 103,
+    "code_sha256": "5a1f4aee2b79d9a6fdea79c9e72798a52640abdfbbeb7f31523d9796d19b7516",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:366",
+    "symbol": "rcsp_puts"
+  },
+  {
+    "address": 91840,
+    "bytes": 63,
+    "code_sha256": "32a64e967215e6d5b642e126fd5914f80c796b37c1c708d8aa4235253a8ff097",
+    "instructions": 14,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:190",
+    "symbol": "read_from_string"
+  },
+  {
+    "address": 137232,
+    "bytes": 186,
+    "code_sha256": "62cb6bc153bc2e3854b120970c83c808079dd5fd81a4b5a2ea05b67679b7a19e",
+    "instructions": 56,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1415",
+    "symbol": "readline"
+  },
+  {
+    "address": 61024,
+    "bytes": 125,
+    "code_sha256": "a48fea64b88daca720a9ae2c3654aa3a8ed8ec2ab801f5be591908d2fdca919c",
+    "instructions": 44,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2086",
+    "symbol": "readtl"
+  },
+  {
+    "address": 18592,
+    "bytes": 802,
+    "code_sha256": "e66b2859d734f234e456ea0d0842eb3b47f4f13512e072b703d57d783669c01f",
+    "instructions": 175,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:540",
+    "symbol": "repl"
+  },
+  {
+    "address": 19408,
+    "bytes": 175,
+    "code_sha256": "f58da6070b2d5414ea81dc1d178078008734941f8ce5700ccd720e021e1e677e",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:391",
+    "symbol": "repl_c_string"
+  },
+  {
+    "address": 19680,
+    "bytes": 83,
+    "code_sha256": "6adaddaf09e0878fff65cab7dcb6cd07a64d7676cfc28cfd8904760178773661",
+    "instructions": 17,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:379",
+    "symbol": "repl_c_string_print"
+  },
+  {
+    "address": 19584,
+    "bytes": 76,
+    "code_sha256": "5e2fab6206743caa8b14f891336f3663b2264b955668e1878afe0d56ffba4461",
+    "instructions": 21,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:346",
+    "symbol": "repl_c_string_read"
+  },
+  {
+    "address": 16272,
+    "bytes": 372,
+    "code_sha256": "8cee553411839fbdb3c2efee6ce3eae45c8e9c8754adf5e903bae597df57a1a4",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:289",
+    "symbol": "repl_driver"
+  },
+  {
+    "address": 65312,
+    "bytes": 714,
+    "code_sha256": "fe77e2f388cefae73809b22cd1f479b767e6d4480bb73ee27603724d302033e9",
+    "instructions": 173,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2329",
+    "symbol": "require"
+  },
+  {
+    "address": 138160,
+    "bytes": 92,
+    "code_sha256": "af9810b810765ff7edb69b25cded222c4d2780958d24c23bcf6d903ddc6ba8e0",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1589",
+    "symbol": "require_so"
+  },
+  {
+    "address": 56624,
+    "bytes": 276,
+    "code_sha256": "4692c9b10d20439ef5d6fbdfe3606a15e7284565dc3257fe1af9f430c0e70b40",
+    "instructions": 74,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1903",
+    "symbol": "reverse"
+  },
+  {
+    "address": 91792,
+    "bytes": 23,
+    "code_sha256": "54470888ea53fa0afd16c37f33ce5f3ba1e447ed7bf59eb689e6df6ddcffff35",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:181",
+    "symbol": "rfs_getc"
+  },
+  {
+    "address": 91824,
+    "bytes": 4,
+    "code_sha256": "2156d178246fc2507249057c20767448bef9a3187c93940ea8aea9581f4a0b09",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:187",
+    "symbol": "rfs_ungetc"
+  },
+  {
+    "address": 32800,
+    "bytes": 10,
+    "code_sha256": "c6ccebbb7fe96df9a8471265574e6e97422bf22c1cd53a77bde273644fc11478",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:920",
+    "symbol": "rintern"
+  },
+  {
+    "address": 64352,
+    "bytes": 130,
+    "code_sha256": "5bc1e6874fa2e725e14a635d0a695de796a32ad87ef5bb2597acaa516206e594",
+    "instructions": 46,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2560",
+    "symbol": "safe_strcat"
+  },
+  {
+    "address": 64256,
+    "bytes": 92,
+    "code_sha256": "659b1d2e4c859a1f0bfc84fadfb97a378db04cad9ff4ab5746e143cc1d8a9e53",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2548",
+    "symbol": "safe_strcpy"
+  },
+  {
+    "address": 87312,
+    "bytes": 44,
+    "code_sha256": "1f194f52f7fc95dd5ee77e5832a3775f96e269a1c82b04898bc9822627fe6758",
+    "instructions": 18,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2541",
+    "symbol": "safe_strlen"
+  },
+  {
+    "address": 66128,
+    "bytes": 984,
+    "code_sha256": "f36583f4b612b28b6627a1b8163849c0e93455b31d9931affe8b42f9ee9ec6e3",
+    "instructions": 213,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2340",
+    "symbol": "save_forms"
+  },
+  {
+    "address": 40112,
+    "bytes": 285,
+    "code_sha256": "3e3c9b40b4735f512765997f32a4f49a42f5ca46da4c48227fe6f2dd3ec8130d",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1149",
+    "symbol": "scan_newspace"
+  },
+  {
+    "address": 33456,
+    "bytes": 677,
+    "code_sha256": "c6fdd952a0ef4644fdd69083200ae8fe8cf6fbcacdb9ef801ac036ad6a4eb6f0",
+    "instructions": 158,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:955",
+    "symbol": "scan_registers"
+  },
+  {
+    "address": 140704,
+    "bytes": 46,
+    "code_sha256": "67d9a32d4e68368f2455b6ce93cfa72acbaff58df96a8095158aedbad868b3d8",
+    "instructions": 17,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1881",
+    "symbol": "sdatref"
+  },
+  {
+    "address": 123168,
+    "bytes": 262,
+    "code_sha256": "cd77f7847d391cdee2ac2dd080f21e28ee23d9e70eed629cfc6375ef3c3ad9e4",
+    "instructions": 78,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1981",
+    "symbol": "set_eval_history"
+  },
+  {
+    "address": 46384,
+    "bytes": 106,
+    "code_sha256": "b9c5d3ad623f7174fd231d3d1967abdfb9765e53e6bbe22f51db382ac1eb6d4c",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1538",
+    "symbol": "set_eval_hooks"
+  },
+  {
+    "address": 26192,
+    "bytes": 8,
+    "code_sha256": "10880b14b542269548e55235c103d145ab14441187fb973d7ccebc1a0ae61aa9",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:594",
+    "symbol": "set_fatal_exit_hook"
+  },
+  {
+    "address": 37152,
+    "bytes": 169,
+    "code_sha256": "402456a22b45cd1a804f05a2fbf481e4c07bf9e7a4ed773a54023288f90c5f6b",
+    "instructions": 50,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1093",
+    "symbol": "set_gc_hooks"
+  },
+  {
+    "address": 37392,
+    "bytes": 106,
+    "code_sha256": "6a936af98b0fcaf173b8c484a6d16015804416675362559b60c943c3d84655f0",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1949",
+    "symbol": "set_print_hooks"
+  },
+  {
+    "address": 62080,
+    "bytes": 29,
+    "code_sha256": "dc8ccfac03541a0e18012c0dad546c882b83a1d2986e0881fc53139364d56d85",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2095",
+    "symbol": "set_read_hooks"
+  },
+  {
+    "address": 20032,
+    "bytes": 29,
+    "code_sha256": "58c254bce01e4870f2928c59c29492fae460998ab8e95411448193c2c9776682",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:511",
+    "symbol": "set_repl_hooks"
+  },
+  {
+    "address": 28064,
+    "bytes": 53,
+    "code_sha256": "f830709c34e8afd4042d62c9484e2fae89322b8e4496ed84fa3fcf8460452f72",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:740",
+    "symbol": "setcar"
+  },
+  {
+    "address": 28128,
+    "bytes": 53,
+    "code_sha256": "9df8f1c66e1ee5c9c9def3f13efecebd0d75a97d08e5a6ec70fbcd3a4ea92966",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:744",
+    "symbol": "setcdr"
+  },
+  {
+    "address": 120928,
+    "bytes": 19,
+    "code_sha256": "c4b829084c102898264f2665089b8aabe27b82bd20bf8c27d201f3ff5485470a",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1807",
+    "symbol": "setprop"
+  },
+  {
+    "address": 26320,
+    "bytes": 77,
+    "code_sha256": "9c88ea4e0665c4e2ca930707a9f5b177d2fa3f74436b10746a004b1e19095cc8",
+    "instructions": 27,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1765",
+    "symbol": "setvar"
+  },
+  {
+    "address": 146352,
+    "bytes": 29,
+    "code_sha256": "63b42e1976dd1490516ff42d27e394c282ad4806cb58edbcaaf471377871313a",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:2100",
+    "symbol": "siod_init"
+  },
+  {
+    "address": 138256,
+    "bytes": 15,
+    "code_sha256": "0f15da1ff52fcbb36de52e5e9b32efa345357f99265fc13d1e3f86372c06a7cf",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1599",
+    "symbol": "siod_lib_l"
+  },
+  {
+    "address": 140960,
+    "bytes": 949,
+    "code_sha256": "545014f64eda1e17d079e453aeaa8db3b550f14e1426e80fe64d994e49b2362f",
+    "instructions": 241,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1951",
+    "symbol": "siod_main"
+  },
+  {
+    "address": 145424,
+    "bytes": 789,
+    "code_sha256": "45b4f71752975b3094b14aa19aca5a0df7c662c871d674c9d29cdea8f6082879",
+    "instructions": 202,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:2058",
+    "symbol": "siod_shuffle_args"
+  },
+  {
+    "address": 85168,
+    "bytes": 288,
+    "code_sha256": "a7a89eaed25aa50cc0eff0cfce41a575dfd0de1a54677e50ce87b5988261c44b",
+    "instructions": 71,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2472",
+    "symbol": "siod_verbose"
+  },
+  {
+    "address": 85456,
+    "bytes": 16,
+    "code_sha256": "3a71d914d0cdf053bbcfa090b974528d1eea8ef8acbf1110e599dfeabafb9bea",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2477",
+    "symbol": "siod_verbose_check"
+  },
+  {
+    "address": 14720,
+    "bytes": 8,
+    "code_sha256": "96e5a6273516c2ec40dfc419b5536de6f374afd30026f3db070cc93aa62ffc7a",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:89",
+    "symbol": "siod_version"
+  },
+  {
+    "address": 137952,
+    "bytes": 55,
+    "code_sha256": "a9ae2ae2d3d4ae1a9203362506fee58cb8b7ac0b4358f579ce4db15df2b1ef35",
+    "instructions": 18,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1486",
+    "symbol": "so_ext"
+  },
+  {
+    "address": 137760,
+    "bytes": 180,
+    "code_sha256": "58154fb4239013af11129426e1fa1d0da4901d7137bdf1c6a5e2198d310559b3",
+    "instructions": 50,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1474",
+    "symbol": "so_init_name"
+  },
+  {
+    "address": 26592,
+    "bytes": 397,
+    "code_sha256": "84331424ea545c7ef0143e984a51999d4b62dff631c4542b438e8ebfc34ccdd8",
+    "instructions": 86,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:652",
+    "symbol": "stack_limit"
+  },
+  {
+    "address": 91648,
+    "bytes": 130,
+    "code_sha256": "beee2683b35f228dbfb6d7172e92a4c299e5f51d005a106b3b8fff4e7ec67123",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:165",
+    "symbol": "strcons"
+  },
+  {
+    "address": 104544,
+    "bytes": 369,
+    "code_sha256": "794f67dacc076d82c01298f278f54bb0a661991b0ba99b2d6747bd86e7cae828",
+    "instructions": 94,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1137",
+    "symbol": "string2number"
+  },
+  {
+    "address": 95584,
+    "bytes": 234,
+    "code_sha256": "7d6bd74d4bac985f7126c0fbc2b74f186b4c0f467ed01a1460bfc7d209764abc",
+    "instructions": 68,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:379",
+    "symbol": "string_append"
+  },
+  {
+    "address": 103664,
+    "bytes": 43,
+    "code_sha256": "b7a0c35d64dd129a02e097373109803481c57c304483ee9a225dac6829f7ecab",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1061",
+    "symbol": "string_dim"
+  },
+  {
+    "address": 97584,
+    "bytes": 405,
+    "code_sha256": "bd640ccfb2f6cc96442fb362d108fda7db984e527cff43c47e7733fb97e86952",
+    "instructions": 107,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:467",
+    "symbol": "string_downcase"
+  },
+  {
+    "address": 103584,
+    "bytes": 76,
+    "code_sha256": "ffbea8456b7285e8427f51421d7c6f391a92bd94011f70317dae9b4a282c79fb",
+    "instructions": 19,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1057",
+    "symbol": "string_length"
+  },
+  {
+    "address": 115024,
+    "bytes": 66,
+    "code_sha256": "f39cafd58a074dc4293274a78783358f25c40fb6e5200cf674eeb897b4849f12",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1506",
+    "symbol": "string_lessp"
+  },
+  {
+    "address": 96416,
+    "bytes": 72,
+    "code_sha256": "74cd46f8f626e39891984fd15d8eb7d0512b8cd52fca7b48c58a363189438780",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:422",
+    "symbol": "string_search"
+  },
+  {
+    "address": 96496,
+    "bytes": 248,
+    "code_sha256": "573c7c989d81161b0141f672361a973592014917dc7b4c7d17934ef0c548214a",
+    "instructions": 71,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:434",
+    "symbol": "string_trim"
+  },
+  {
+    "address": 96752,
+    "bytes": 199,
+    "code_sha256": "6473441bc1e9eb696a5cc07647162ac4fb36c7a322cca10cd52b2de4604b3a51",
+    "instructions": 58,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:442",
+    "symbol": "string_trim_left"
+  },
+  {
+    "address": 96960,
+    "bytes": 200,
+    "code_sha256": "95583fff4482dbf7bbc5a6ae46d5aba3a8ded77a39ccc1079fc4149364cc264a",
+    "instructions": 57,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:449",
+    "symbol": "string_trim_right"
+  },
+  {
+    "address": 97168,
+    "bytes": 405,
+    "code_sha256": "3a87fe1dbc870d17f0bc3b25960ef5a1d4116391f02738cd368a951a85468278",
+    "instructions": 107,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:456",
+    "symbol": "string_upcase"
+  },
+  {
+    "address": 105776,
+    "bytes": 26,
+    "code_sha256": "b3f9a3a67949cdf1308d83d195c72bec4694932a9d8037bb3b011fbc291f2ddd",
+    "instructions": 10,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1220",
+    "symbol": "stringp"
+  },
+  {
+    "address": 59248,
+    "bytes": 31,
+    "code_sha256": "ab358197a43d6a086af2decd7ef4ac61db143fde5579e8085ce6cac11f8fb83d",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1954",
+    "symbol": "subr_kind_str"
+  },
+  {
+    "address": 32896,
+    "bytes": 148,
+    "code_sha256": "8e3d12d2394440bf48a7d63b11f70326af407c6ca7c1c3e1a95e6569acd61ff5",
+    "instructions": 40,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:926",
+    "symbol": "subrcons"
+  },
+  {
+    "address": 96064,
+    "bytes": 289,
+    "code_sha256": "6a0e0018a0653e2ea766323552629ad64be3f656e37d7ba7ba8cb5a729614f5c",
+    "instructions": 86,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:409",
+    "symbol": "substring"
+  },
+  {
+    "address": 122720,
+    "bytes": 209,
+    "code_sha256": "f8848d21adab360c690c674a8bbfc57412f27d9c6593379f8ac4255d82c1ef2b",
+    "instructions": 65,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1945",
+    "symbol": "substring_equal"
+  },
+  {
+    "address": 122944,
+    "bytes": 209,
+    "code_sha256": "ab1e29e5bbae3687c280c3cbb0f7db75079a3417685a1a8e2c786b7365e0444a",
+    "instructions": 65,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1970",
+    "symbol": "substring_equalcase"
+  },
+  {
+    "address": 119040,
+    "bytes": 661,
+    "code_sha256": "f7ba00daf727ca8fdf66d1717186d3d515a456ad46bd2c4e6ae62ff8b7cc8d9f",
+    "instructions": 192,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1712",
+    "symbol": "swrite"
+  },
+  {
+    "address": 118944,
+    "bytes": 88,
+    "code_sha256": "5133b33f7bce987676d8556583a129ac4841b2f910561a560d84d14f391de05a",
+    "instructions": 30,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1685",
+    "symbol": "swrite1"
+  },
+  {
+    "address": 99536,
+    "bytes": 43,
+    "code_sha256": "6080ff806b7ccc916eca6d09d786fb77b59faf038ee78ec797abd5d7ea7286e8",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:591",
+    "symbol": "sxhash"
+  },
+  {
+    "address": 126640,
+    "bytes": 398,
+    "code_sha256": "84cecc58f5cd9c8a647babdc68087b2906b13751a71ee433921ca40ccbfeba5f",
+    "instructions": 95,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1637",
+    "symbol": "symalist"
+  },
+  {
+    "address": 31408,
+    "bytes": 91,
+    "code_sha256": "a5aebcb9df38ecbdda701b4813b5bba7e4b3b59f4cabbb7f6988b43173df7aac",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:865",
+    "symbol": "symbol_boundp"
+  },
+  {
+    "address": 31760,
+    "bytes": 107,
+    "code_sha256": "f770056c207205d71a2dd651c9312c34b83a884f018e91085fb5324b70edf41d",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:872",
+    "symbol": "symbol_value"
+  },
+  {
+    "address": 58992,
+    "bytes": 252,
+    "code_sha256": "cb60d17a245d1aac5d9583e6cd59b74bca1ffd5c4c1ff29f39213f26044a616c",
+    "instructions": 70,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1936",
+    "symbol": "symbolconc"
+  },
+  {
+    "address": 31344,
+    "bytes": 23,
+    "code_sha256": "48b3c83d14c9f9dbd660d158791f9b07e32f8c577b24cc1f09f933976b8f1a3e",
+    "instructions": 9,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:859",
+    "symbol": "symbolp"
+  },
+  {
+    "address": 31200,
+    "bytes": 132,
+    "code_sha256": "b435fe288418ca0b3eb2b8ec4006140adb0aa8c045aae6f9283d2b4d9072fd6b",
+    "instructions": 34,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:852",
+    "symbol": "symcons"
+  },
+  {
+    "address": 49808,
+    "bytes": 947,
+    "code_sha256": "d23255e37ed670865d8b89a0907a055653316ed5e2b9cfbc47d9e41ba3a12aa2",
+    "instructions": 213,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1775",
+    "symbol": "syntax_define"
+  },
+  {
+    "address": 26272,
+    "bytes": 42,
+    "code_sha256": "9f949e7e4fde62b004b27127c2281489d078a114b1a7f5f6090c4b25b8e1fb11",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:664",
+    "symbol": "try_get_c_string"
+  },
+  {
+    "address": 135072,
+    "bytes": 117,
+    "code_sha256": "f53c08180ed98fc96722e6434bb158128de56dae44b89c68f00fd7987884e5d3",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1185",
+    "symbol": "unix_ctime"
+  },
+  {
+    "address": 135040,
+    "bytes": 19,
+    "code_sha256": "5c0b3bbd8e36473ec3f25217a66afbd95f469d7dfb7df8d3a06d8823e74c6fee",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1182",
+    "symbol": "unix_time"
+  },
+  {
+    "address": 135808,
+    "bytes": 366,
+    "code_sha256": "5edc7fd53fa8e7672270514962e1a4464ca00b628ddfe92ad1f1e1df69acaaf0",
+    "instructions": 110,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1312",
+    "symbol": "url_decode"
+  },
+  {
+    "address": 135456,
+    "bytes": 339,
+    "code_sha256": "772ebda521f31473c01976a76f47fc1671b88235985c8a83e5ad5a1a4cc5ace9",
+    "instructions": 103,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1290",
+    "symbol": "url_encode"
+  },
+  {
+    "address": 43680,
+    "bytes": 200,
+    "code_sha256": "fdc83a589213ba57f552440ee91cf6974e40f01696eb7ed0e387809fbb9b090c",
+    "instructions": 47,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:1434",
+    "symbol": "user_gc"
+  },
+  {
+    "address": 134848,
+    "bytes": 136,
+    "code_sha256": "43ce87241034638dff5e6840272e1634aeb2a853043cef8b1b7338c9d89cd07e",
+    "instructions": 39,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slibu.c:1068",
+    "symbol": "utime2str"
+  },
+  {
+    "address": 16656,
+    "bytes": 1923,
+    "code_sha256": "0816fa15ab73d2afafd6287beec894aea09a0352964b15608d651e0a5aa5141f",
+    "instructions": 419,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/slib.c:2241",
+    "symbol": "vload"
+  },
+  {
+    "address": 113600,
+    "bytes": 62,
+    "code_sha256": "5d973b922c4e6092b7a3f59ea5a37e513339b8c1983bbec7b439ec0ee9447868",
+    "instructions": 21,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1428",
+    "symbol": "writes"
+  },
+  {
+    "address": 113456,
+    "bytes": 143,
+    "code_sha256": "e4d7ec0c8cab3d0998c2cd7bc0a9e22461c14cb5c1620243f2a0302f5011d29b",
+    "instructions": 45,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod/sliba.c:1410",
+    "symbol": "writes1"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "bytes": 123,
+    "path": "CMakeLists.txt",
+    "sha256": "e7785f39461c7a37b0446a5a7ecf1c0e7a5d96967505388d0799ea365628fb66"
+  },
+  {
+    "bytes": 282,
+    "path": "Large/CMakeLists.txt",
+    "sha256": "7a4cd9d4c18cb2f883d9b49ae5898bba71c42bfc8bf2096f87234b708bcb3883"
+  },
+  {
+    "bytes": 308,
+    "path": "Large/Makefile",
+    "sha256": "d52d084dc31066dbc7bba4e27580c7dd23e1165def849d93e9b9b56412865664"
+  },
+  {
+    "bytes": 3619,
+    "path": "Large/ray.cpp",
+    "sha256": "b15423eed9cb22bb9806b70ccfa24547f4f2d92140d5033c417fca4be53521ce"
+  },
+  {
+    "bytes": 33,
+    "path": "Large/ray.reference_output",
+    "sha256": "15556c0ef045da59ddf5ab0675521f49970bef70b3b248cdf2b751f1bdc56255"
+  },
+  {
+    "bytes": 33,
+    "path": "Large/ray.reference_output.small",
+    "sha256": "f8a0391b0303eaff55a03eee26cfd32c508ef26dc31a60bbaf31ec471cbfb405"
+  },
+  {
+    "bytes": 7401,
+    "path": "Large/sphereflake.cpp",
+    "sha256": "c2f62336cfc0d24370f1b0c955c2781212c955b084eb38ef6c7da9a7f63fa3ff"
+  },
+  {
+    "bytes": 33,
+    "path": "Large/sphereflake.reference_output",
+    "sha256": "227923922ea3a63c655184875b82172c0b15317eb6f7387538be17e7e2597a7c"
+  },
+  {
+    "bytes": 33,
+    "path": "Large/sphereflake.reference_output.small",
+    "sha256": "679f52645f344a549a04b0f14b42e37f8c848f97a25ab54dd77c07090b1c35df"
+  },
+  {
+    "bytes": 416,
+    "path": "Makefile",
+    "sha256": "6b401dcffefdd9bbcb0245122c7af358c8ce8e2d610c597a7742f16b3d65a4a3"
+  },
+  {
+    "bytes": 6079,
+    "path": "bigfib.cpp",
+    "sha256": "623bceb410fe82f2c0ba36f72fe1b882c4304417b343baaffbb45895d772acae"
+  },
+  {
+    "bytes": 10472,
+    "path": "bigfib.reference_output",
+    "sha256": "128d119e789d954e8be1fe78e7fb59535e69b87a964629726e0e6beb3d7545d7"
+  },
+  {
+    "bytes": 3157,
+    "path": "bigfib.reference_output.small",
+    "sha256": "992813962ff9bd6934c99dd144446bfc08fb89b7e7793fc884a45e60e236d5f1"
+  },
+  {
+    "bytes": 1911,
+    "path": "mandel-text.cpp",
+    "sha256": "fe61c16e4595e3c97e582d2179b136629219ad1f65ef950c6c5f5b98a43280b7"
+  },
+  {
+    "bytes": 3167,
+    "path": "mandel-text.reference_output",
+    "sha256": "6ceda08fb401831dee0e8aaf7003aa1fe574b9266afff521ab798697e49da74b"
+  },
+  {
+    "bytes": 23322,
+    "path": "oopack_v1p8.cpp",
+    "sha256": "e15b5e76b56a68408b7836a665fe2d1704ee1208839417d2c71a3622aca5b465"
+  },
+  {
+    "bytes": 267,
+    "path": "oopack_v1p8.reference_output",
+    "sha256": "d6d73e39a6721a2fa2faa0b3b8fccad46261745ed77d0cb3e54bfe31f8070feb"
+  },
+  {
+    "bytes": 7424,
+    "path": "stepanov_container.cpp",
+    "sha256": "716cbf83f0023e9cfebbfeaa6afb7c584f3f12fec3d19ac7ae481478e31ee430"
+  },
+  {
+    "bytes": 7,
+    "path": "stepanov_container.reference_output",
+    "sha256": "28d3b9e880a77975493dc7e359144c0295a4f694cfe0af4f928c22307bc5c320"
+  },
+  {
+    "bytes": 9751,
+    "path": "stepanov_v1p2.cpp",
+    "sha256": "12346450a8e39b430db0abcdf17933da55a4d593e4a349a8d3a54f6b2911c72c"
+  },
+  {
+    "bytes": 731,
+    "path": "stepanov_v1p2.reference_output",
+    "sha256": "c5511e5a016a6147ecbae77fb507883f4cf716e422b5011f91d059c3ce685088"
+  }
+]

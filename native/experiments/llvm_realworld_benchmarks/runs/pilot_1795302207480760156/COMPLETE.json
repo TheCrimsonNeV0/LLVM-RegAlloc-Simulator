@@ -1,0 +1,10 @@
+{
+  "cases": 12,
+  "complete": 12,
+  "parameters": {
+    "compile_samples": 2,
+    "runtime_samples": 6,
+    "warmups": 2
+  },
+  "status": "complete"
+}

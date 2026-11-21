@@ -1,0 +1,42 @@
+[
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_mst"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_uuencode"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_basicmath"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_siod"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_minisat"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_sgefa"
+  },
+  {
+    "hot_functions": null,
+    "status": "not_profiled",
+    "workload": "llvm_amgmk"
+  }
+]

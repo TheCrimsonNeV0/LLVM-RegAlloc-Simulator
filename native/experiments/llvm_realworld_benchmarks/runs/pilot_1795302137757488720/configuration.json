@@ -1,0 +1,366 @@
+{
+  "allocator_base": "c55ae94",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "build_limit_seconds": 180,
+  "cpu": 0,
+  "git_revision": "9a9e0fd1be4237560175afe512db0a879f7e6eac",
+  "hot_threshold_percent": 5,
+  "lit_sha256": "7c989ea0188803109fa79f2c693058aedd532b8c7dcab1c648376dce046e2752",
+  "manifest": {
+    "manifest_path": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/manifests/applications.json",
+    "presets": {
+      "full": {
+        "compile_samples": 5,
+        "runtime_samples": 12,
+        "warmups": 2
+      },
+      "pilot": {
+        "compile_samples": 2,
+        "runtime_samples": 6,
+        "warmups": 2
+      },
+      "smoke": {
+        "compile_samples": 1,
+        "runtime_samples": 2,
+        "warmups": 2
+      }
+    },
+    "random_seed": 421611,
+    "schema_version": 1,
+    "target": {
+      "cpu": "x86-64-v3",
+      "optimization": "-O3",
+      "triple": "x86_64-unknown-linux-gnu",
+      "vectorization": "normal LLVM O3 defaults; no scalar-only restrictions"
+    },
+    "workloads": [
+      {
+        "category": "standalone correctness example (not public application evidence)",
+        "compiler_flags": [],
+        "id": "example_c",
+        "include_dirs": [
+          "."
+        ],
+        "kind": "sources",
+        "language": "c",
+        "libraries": [],
+        "linker_flags": [],
+        "presets": [
+          "smoke"
+        ],
+        "root": "../examples/c",
+        "runtime": {
+          "args": [
+            "200000"
+          ],
+          "correctness_timeout": 30,
+          "env": {},
+          "inputs": [],
+          "timeout": 30,
+          "verification": {
+            "kind": "stdout_file",
+            "path": "expected.out"
+          }
+        },
+        "sources": [
+          "main.c",
+          "kernel.c"
+        ]
+      },
+      {
+        "category": "standalone C++ graph/CMake correctness example",
+        "executable": "graph_example",
+        "id": "example_cpp",
+        "kind": "cmake",
+        "language": "c++",
+        "presets": [
+          "smoke"
+        ],
+        "root": "../examples/cpp",
+        "runtime": {
+          "args": [
+            "10000"
+          ],
+          "correctness_timeout": 30,
+          "env": {},
+          "inputs": [],
+          "timeout": 30,
+          "verification": {
+            "kind": "stdout_file",
+            "path": "expected.out"
+          }
+        },
+        "target": "graph_example"
+      },
+      {
+        "category": "graph / minimum spanning tree",
+        "executable": "MultiSource/Benchmarks/Olden/mst/mst",
+        "id": "llvm_mst",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "pilot",
+          "full"
+        ],
+        "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst",
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Olden graph application, deterministic 1000-node default input.",
+        "suite_subdir": "MultiSource/Benchmarks/Olden/mst",
+        "target": "mst",
+        "test_file": "MultiSource/Benchmarks/Olden/mst/mst.test"
+      },
+      {
+        "category": "encoding",
+        "executable": "MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+        "id": "llvm_uuencode",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "pilot",
+          "full"
+        ],
+        "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode",
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Byte encoding with repeated upstream input; complements graph and C++ workloads.",
+        "suite_subdir": "MultiSource/Benchmarks/BitBench/uuencode",
+        "target": "uuencode",
+        "test_file": "MultiSource/Benchmarks/BitBench/uuencode/uuencode.test"
+      },
+      {
+        "category": "C++ abstraction / numerical algorithms",
+        "executable": "SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+        "id": "llvm_stepanov",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "pilot",
+          "full"
+        ],
+        "resolved_root": "${CHECKOUT}/build/realworld-test-suite/SingleSource/Benchmarks/Misc-C++",
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "C++ library/algorithm benchmark; not a general application.",
+        "suite_subdir": "SingleSource/Benchmarks/Misc-C++",
+        "target": "stepanov_v1p2",
+        "test_file": "SingleSource/Benchmarks/Misc-C++/stepanov_v1p2.test"
+      },
+      {
+        "category": "numerical C",
+        "executable": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+        "id": "llvm_basicmath",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "full"
+        ],
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "MiBench automotive numerical calculations.",
+        "suite_subdir": "MultiSource/Benchmarks/MiBench/automotive-basicmath",
+        "target": "automotive-basicmath",
+        "test_file": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath.test"
+      },
+      {
+        "category": "language interpreter",
+        "executable": "MultiSource/Applications/siod/siod",
+        "id": "llvm_siod",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "full"
+        ],
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Scheme interpreter with upstream script and output verification.",
+        "suite_subdir": "MultiSource/Applications/siod",
+        "target": "siod",
+        "test_file": "MultiSource/Applications/siod/siod.test"
+      },
+      {
+        "category": "C++ SAT solver",
+        "executable": "MultiSource/Applications/minisat/minisat",
+        "id": "llvm_minisat",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "full"
+        ],
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Real C++ solver with upstream small input.",
+        "suite_subdir": "MultiSource/Applications/minisat",
+        "target": "minisat",
+        "test_file": "MultiSource/Applications/minisat/minisat.test"
+      },
+      {
+        "category": "dense scientific computation",
+        "executable": "MultiSource/Applications/sgefa/sgefa",
+        "id": "llvm_sgefa",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "full"
+        ],
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Dense factorization application; upstream tolerance verification.",
+        "suite_subdir": "MultiSource/Applications/sgefa",
+        "target": "sgefa",
+        "test_file": "MultiSource/Applications/sgefa/sgefa.test"
+      },
+      {
+        "category": "scientific miniapp",
+        "executable": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+        "id": "llvm_amgmk",
+        "kind": "llvm-test-suite",
+        "presets": [
+          "full"
+        ],
+        "runtime": {
+          "args": [],
+          "correctness_timeout": 60,
+          "env": {},
+          "inputs": [],
+          "timeout": 60,
+          "verification": {
+            "kind": "llvm-test-suite"
+          }
+        },
+        "selection_reason": "Algebraic multigrid miniapp; not a complete scientific application.",
+        "suite_subdir": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk",
+        "target": "AMGmk",
+        "test_file": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk.test"
+      }
+    ]
+  },
+  "manifest_sha256": "0e5d743155e4244dfbd3a423d19a04ed588dbe14724d8382ebe06255dd761f6d",
+  "parameters": {
+    "compile_samples": 2,
+    "runtime_samples": 6,
+    "warmups": 2
+  },
+  "parent_experiment3": "9a9e0fd1be4237560175afe512db0a879f7e6eac",
+  "policies": [
+    {
+      "id": "greedy",
+      "trigger": null
+    }
+  ],
+  "preflight_only": true,
+  "preset": "pilot",
+  "profiling_baseline_only": true,
+  "random_seed": 421611,
+  "reused_support_sha256": "7ac4acb5692fa6ec9f4c9000e463040bd54a475510c0c0e39e5c7ba53cb25f73",
+  "schema_version": 1,
+  "scripts_sha256": {
+    "analysis.py": "597ce79614cf154a6b74ec32631a381e07f50843ca177884bc96557f0578ee92",
+    "build_app.py": "1075ea1bc89af133bcee3a5cf7dc9410720e71757240ff106893711605131ab4",
+    "common.py": "2b3db40095b3371775c84823dae130f091bcee2da2e6c492213388244ce499f5",
+    "compiler_launcher.py": "2c57690e0212b92fbb611c694aa4f58ab367e1c73693ba8c36871cec7bc9c512",
+    "execution.py": "098edf089a2e8df35f43b23ec4b10c71eb8b333f57542ee5285f88dfcee211b9",
+    "machine_code.py": "481c757eba556a40f22510717dd722b60204b786c1aadc60b4f0dc265f0f8668",
+    "manifest.py": "07d5310d68940510f93e5d123c8f9b92fabb3919c5cb3f97d9833717683fbb7e",
+    "profiling.py": "cc262570d8e15bb7cc85b236324cc6da45264d7d7f71f2c4e0b5ed9d01b41edf",
+    "run.py": "c29b8c7bf3f5c4fd3a198245f171e474d49dc4e0989af0d242367d3c14af41b1",
+    "suite.py": "9a74f653294b2ee6c0c499fbd724b1cf729901ab6be721ff25e45925bc29feed"
+  },
+  "test_suite_revision": "2834619c5f535a36498daffc470cf3f4ae12a4f9",
+  "toolchain": {
+    "clang": "${CHECKOUT}/build/llvm-release/bin/clang",
+    "llc": "${CHECKOUT}/build/llvm-release/bin/llc",
+    "objdump": "${CHECKOUT}/build/llvm-release/bin/llvm-objdump",
+    "origin": "hash-verified Experiment 2 artifacts",
+    "resource_dir": "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "sha256": {
+      "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+      "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+      "objdump": "1fdcb76a7969b3087bd6d9c6249c8e7e078bae0332be67397c5028bad255861a",
+      "size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+      "stock_clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+      "stock_llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2"
+    },
+    "size": "${CHECKOUT}/build/llvm-release/bin/llvm-size",
+    "stock_clang": "${CHECKOUT}/build/stock-bin/clang",
+    "stock_llc": "${CHECKOUT}/build/stock-bin/llc"
+  },
+  "toolchain_sha256": {
+    "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+    "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+    "objdump": "1fdcb76a7969b3087bd6d9c6249c8e7e078bae0332be67397c5028bad255861a",
+    "size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+    "stock_clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+    "stock_llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2"
+  }
+}

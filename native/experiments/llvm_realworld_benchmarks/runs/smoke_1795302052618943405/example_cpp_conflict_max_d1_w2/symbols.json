@@ -1,0 +1,18 @@
+[
+  {
+    "address": 4224,
+    "bytes": 38,
+    "code_sha256": "295df7e2d186cb52c7807a47101d1bce3331a0058c1aa0034e00b98bf86db98b",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 4464,
+    "bytes": 1463,
+    "code_sha256": "62e4b9a2b9f572d82f4559a27943bca9f32d9957627be9a3384055768360bc57",
+    "instructions": 368,
+    "source_location": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/cpp/main.cpp:14",
+    "symbol": "main"
+  }
+]

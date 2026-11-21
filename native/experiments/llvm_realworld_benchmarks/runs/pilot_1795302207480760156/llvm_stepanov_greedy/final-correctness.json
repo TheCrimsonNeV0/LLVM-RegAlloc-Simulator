@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_stepanov_greedy/final-correctness/lit.json",
+    "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 2.7254,
+        "hash": "59a5697426117770eb67c7e3b1bde7f3"
+      },
+      "name": "test-suite :: SingleSource/Benchmarks/Misc-C++/stepanov_v1p2.test"
+    }
+  ],
+  "output_sha256": {
+    "stepanov_v1p2.test.out": "c5511e5a016a6147ecbae77fb507883f4cf716e422b5011f91d059c3ce685088"
+  },
+  "returncode": 0,
+  "runtime_seconds": 2.726,
+  "status": "passed",
+  "system_seconds": 0.0,
+  "test_definition": "RUN: cd %S ; %S/stepanov_v1p2 \nVERIFY: %b/fpcmp-target -a 0.01 %o %S/stepanov_v1p2.reference_output\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/Output/stepanov_v1p2.test.time",
+      "real": 2.726,
+      "sys": 0.0,
+      "user": 2.7254
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 2.7254,
+  "verification_wall_seconds": 2.839498866989743
+}

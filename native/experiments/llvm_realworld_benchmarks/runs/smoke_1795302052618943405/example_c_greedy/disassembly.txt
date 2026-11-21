@@ -1,0 +1,904 @@
+
+${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/build/e4_app:	file format elf64-x86-64
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:      	endbr64
+    1004:      	subq	$0x8, %rsp
+    1008:      	movq	0x2fc1(%rip), %rax      # 0x3fd0 <strtoul@GLIBC_2.2.5+0x3fd0>
+    100f:      	testq	%rax, %rax
+    1012:      	je	0x1016 <_init+0x16>
+    1014:      	callq	*%rax
+    1016:      	addq	$0x8, %rsp
+    101a:      	retq
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:      	pushq	0x2fca(%rip)            # 0x3ff0 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:      	jmpq	*0x2fcc(%rip)           # 0x3ff8 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:      	nopl	(%rax)
+
+0000000000001030 <printf@plt>:
+    1030:      	jmpq	*0x2fca(%rip)           # 0x4000 <_GLOBAL_OFFSET_TABLE_+0x18>
+    1036:      	pushq	$0x0
+    103b:      	jmp	0x1020 <.plt>
+
+0000000000001040 <strtoul@plt>:
+    1040:      	jmpq	*0x2fc2(%rip)           # 0x4008 <_GLOBAL_OFFSET_TABLE_+0x20>
+    1046:      	pushq	$0x1
+    104b:      	jmp	0x1020 <.plt>
+
+Disassembly of section .plt.got:
+
+0000000000001050 <__cxa_finalize@plt>:
+    1050:      	jmpq	*0x2f8a(%rip)           # 0x3fe0 <strtoul@GLIBC_2.2.5+0x3fe0>
+    1056:      	nop
+
+Disassembly of section .text:
+
+0000000000001060 <_start>:
+    1060:      	endbr64
+    1064:      	xorl	%ebp, %ebp
+    1066:      	movq	%rdx, %r9
+    1069:      	popq	%rsi
+    106a:      	movq	%rsp, %rdx
+    106d:      	andq	$-0x10, %rsp
+    1071:      	pushq	%rax
+    1072:      	pushq	%rsp
+    1073:      	xorl	%r8d, %r8d
+    1076:      	xorl	%ecx, %ecx
+    1078:      	leaq	0xd1(%rip), %rdi        # 0x1150 <main>
+    107f:      	callq	*0x2f3b(%rip)           # 0x3fc0 <strtoul@GLIBC_2.2.5+0x3fc0>
+    1085:      	hlt
+    1086:      	nopw	%cs:(%rax,%rax)
+
+0000000000001090 <deregister_tm_clones>:
+    1090:      	leaq	0x2f89(%rip), %rdi      # 0x4020 <completed.0>
+    1097:      	leaq	0x2f82(%rip), %rax      # 0x4020 <completed.0>
+    109e:      	cmpq	%rdi, %rax
+    10a1:      	je	0x10b8 <deregister_tm_clones+0x28>
+    10a3:      	movq	0x2f1e(%rip), %rax      # 0x3fc8 <strtoul@GLIBC_2.2.5+0x3fc8>
+    10aa:      	testq	%rax, %rax
+    10ad:      	je	0x10b8 <deregister_tm_clones+0x28>
+    10af:      	jmpq	*%rax
+    10b1:      	nopl	(%rax)
+    10b8:      	retq
+    10b9:      	nopl	(%rax)
+
+00000000000010c0 <register_tm_clones>:
+    10c0:      	leaq	0x2f59(%rip), %rdi      # 0x4020 <completed.0>
+    10c7:      	leaq	0x2f52(%rip), %rsi      # 0x4020 <completed.0>
+    10ce:      	subq	%rdi, %rsi
+    10d1:      	movq	%rsi, %rax
+    10d4:      	shrq	$0x3f, %rsi
+    10d8:      	sarq	$0x3, %rax
+    10dc:      	addq	%rax, %rsi
+    10df:      	sarq	%rsi
+    10e2:      	je	0x10f8 <register_tm_clones+0x38>
+    10e4:      	movq	0x2eed(%rip), %rax      # 0x3fd8 <strtoul@GLIBC_2.2.5+0x3fd8>
+    10eb:      	testq	%rax, %rax
+    10ee:      	je	0x10f8 <register_tm_clones+0x38>
+    10f0:      	jmpq	*%rax
+    10f2:      	nopw	(%rax,%rax)
+    10f8:      	retq
+    10f9:      	nopl	(%rax)
+
+0000000000001100 <__do_global_dtors_aux>:
+    1100:      	endbr64
+    1104:      	cmpb	$0x0, 0x2f15(%rip)      # 0x4020 <completed.0>
+    110b:      	jne	0x1138 <__do_global_dtors_aux+0x38>
+    110d:      	pushq	%rbp
+    110e:      	cmpq	$0x0, 0x2eca(%rip)      # 0x3fe0 <strtoul@GLIBC_2.2.5+0x3fe0>
+    1116:      	movq	%rsp, %rbp
+    1119:      	je	0x1127 <__do_global_dtors_aux+0x27>
+    111b:      	movq	0x2ef6(%rip), %rdi      # 0x4018 <__dso_handle>
+    1122:      	callq	0x1050 <__cxa_finalize@plt>
+    1127:      	callq	0x1090 <deregister_tm_clones>
+    112c:      	movb	$0x1, 0x2eed(%rip)      # 0x4020 <completed.0>
+    1133:      	popq	%rbp
+    1134:      	retq
+    1135:      	nopl	(%rax)
+    1138:      	retq
+    1139:      	nopl	(%rax)
+
+0000000000001140 <frame_dummy>:
+    1140:      	endbr64
+    1144:      	jmp	0x10c0 <register_tm_clones>
+    1149:      	nopl	(%rax)
+
+0000000000001150 <main>:
+    1150:      	pushq	%r15
+    1152:      	pushq	%r14
+    1154:      	pushq	%rbx
+    1155:      	movl	$0x30d40, %r14d         # imm = 0x30D40
+    115b:      	cmpl	$0x2, %edi
+    115e:      	jl	0x117a <main+0x2a>
+    1160:      	movq	0x8(%rsi), %rdi
+    1164:      	xorl	%ebx, %ebx
+    1166:      	xorl	%esi, %esi
+    1168:      	movl	$0xa, %edx
+    116d:      	callq	0x1040 <strtoul@plt>
+    1172:      	movq	%rax, %r14
+    1175:      	testq	%rax, %rax
+    1178:      	je	0x119d <main+0x4d>
+    117a:      	xorl	%r15d, %r15d
+    117d:      	xorl	%ebx, %ebx
+    117f:      	nop
+    1180:      	movl	%r15d, %edi
+    1183:      	andl	$0xf, %edi
+    1186:      	addq	$0x1ca3, %rdi           # imm = 0x1CA3
+    118d:      	callq	0x11c0 <mix_values>
+    1192:      	addq	%rax, %rbx
+    1195:      	incq	%r15
+    1198:      	cmpq	%r15, %r14
+    119b:      	jne	0x1180 <main+0x30>
+    119d:      	leaq	0xe60(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    11a4:      	movq	%rbx, %rsi
+    11a7:      	xorl	%eax, %eax
+    11a9:      	callq	0x1030 <printf@plt>
+    11ae:      	xorl	%eax, %eax
+    11b0:      	popq	%rbx
+    11b1:      	popq	%r14
+    11b3:      	popq	%r15
+    11b5:      	retq
+    11b6:      	nopw	%cs:(%rax,%rax)
+
+00000000000011c0 <mix_values>:
+    11c0:      	subq	$0x88, %rsp
+    11c7:      	movq	%rdi, %rax
+    11ca:      	shlq	$0xd, %rax
+    11ce:      	xorq	%rdi, %rax
+    11d1:      	movq	%rax, %rcx
+    11d4:      	shrq	$0x7, %rcx
+    11d8:      	xorq	%rax, %rcx
+    11db:      	movq	%rcx, %rax
+    11de:      	shlq	$0x11, %rax
+    11e2:      	xorq	%rcx, %rax
+    11e5:      	movq	%rax, -0x80(%rsp)
+    11ea:      	movq	%rax, %rcx
+    11ed:      	shlq	$0xd, %rcx
+    11f1:      	xorq	%rax, %rcx
+    11f4:      	movq	%rcx, %rax
+    11f7:      	shrq	$0x7, %rax
+    11fb:      	xorq	%rcx, %rax
+    11fe:      	movq	%rax, %rcx
+    1201:      	shlq	$0x11, %rcx
+    1205:      	xorq	%rax, %rcx
+    1208:      	movq	%rcx, -0x78(%rsp)
+    120d:      	movq	%rcx, %rax
+    1210:      	shlq	$0xd, %rax
+    1214:      	xorq	%rcx, %rax
+    1217:      	movq	%rax, %rcx
+    121a:      	shrq	$0x7, %rcx
+    121e:      	xorq	%rax, %rcx
+    1221:      	movq	%rcx, %rax
+    1224:      	shlq	$0x11, %rax
+    1228:      	xorq	%rcx, %rax
+    122b:      	movq	%rax, -0x70(%rsp)
+    1230:      	movq	%rax, %rcx
+    1233:      	shlq	$0xd, %rcx
+    1237:      	xorq	%rax, %rcx
+    123a:      	movq	%rcx, %rax
+    123d:      	shrq	$0x7, %rax
+    1241:      	xorq	%rcx, %rax
+    1244:      	movq	%rax, %rcx
+    1247:      	shlq	$0x11, %rcx
+    124b:      	xorq	%rax, %rcx
+    124e:      	movq	%rcx, -0x68(%rsp)
+    1253:      	movq	%rcx, %rax
+    1256:      	shlq	$0xd, %rax
+    125a:      	xorq	%rcx, %rax
+    125d:      	movq	%rax, %rcx
+    1260:      	shrq	$0x7, %rcx
+    1264:      	xorq	%rax, %rcx
+    1267:      	movq	%rcx, %rax
+    126a:      	shlq	$0x11, %rax
+    126e:      	xorq	%rcx, %rax
+    1271:      	movq	%rax, -0x60(%rsp)
+    1276:      	movq	%rax, %rcx
+    1279:      	shlq	$0xd, %rcx
+    127d:      	xorq	%rax, %rcx
+    1280:      	movq	%rcx, %rax
+    1283:      	shrq	$0x7, %rax
+    1287:      	xorq	%rcx, %rax
+    128a:      	movq	%rax, %rcx
+    128d:      	shlq	$0x11, %rcx
+    1291:      	xorq	%rax, %rcx
+    1294:      	movq	%rcx, -0x58(%rsp)
+    1299:      	movq	%rcx, %rax
+    129c:      	shlq	$0xd, %rax
+    12a0:      	xorq	%rcx, %rax
+    12a3:      	movq	%rax, %rcx
+    12a6:      	shrq	$0x7, %rcx
+    12aa:      	xorq	%rax, %rcx
+    12ad:      	movq	%rcx, %rax
+    12b0:      	shlq	$0x11, %rax
+    12b4:      	xorq	%rcx, %rax
+    12b7:      	movq	%rax, -0x50(%rsp)
+    12bc:      	movq	%rax, %rcx
+    12bf:      	shlq	$0xd, %rcx
+    12c3:      	xorq	%rax, %rcx
+    12c6:      	movq	%rcx, %rax
+    12c9:      	shrq	$0x7, %rax
+    12cd:      	xorq	%rcx, %rax
+    12d0:      	movq	%rax, %rcx
+    12d3:      	shlq	$0x11, %rcx
+    12d7:      	xorq	%rax, %rcx
+    12da:      	movq	%rcx, -0x48(%rsp)
+    12df:      	movq	%rcx, %rax
+    12e2:      	shlq	$0xd, %rax
+    12e6:      	xorq	%rcx, %rax
+    12e9:      	movq	%rax, %rcx
+    12ec:      	shrq	$0x7, %rcx
+    12f0:      	xorq	%rax, %rcx
+    12f3:      	movq	%rcx, %rax
+    12f6:      	shlq	$0x11, %rax
+    12fa:      	xorq	%rcx, %rax
+    12fd:      	movq	%rax, -0x40(%rsp)
+    1302:      	movq	%rax, %rcx
+    1305:      	shlq	$0xd, %rcx
+    1309:      	xorq	%rax, %rcx
+    130c:      	movq	%rcx, %rax
+    130f:      	shrq	$0x7, %rax
+    1313:      	xorq	%rcx, %rax
+    1316:      	movq	%rax, %rcx
+    1319:      	shlq	$0x11, %rcx
+    131d:      	xorq	%rax, %rcx
+    1320:      	movq	%rcx, -0x38(%rsp)
+    1325:      	movq	%rcx, %rax
+    1328:      	shlq	$0xd, %rax
+    132c:      	xorq	%rcx, %rax
+    132f:      	movq	%rax, %rcx
+    1332:      	shrq	$0x7, %rcx
+    1336:      	xorq	%rax, %rcx
+    1339:      	movq	%rcx, %rax
+    133c:      	shlq	$0x11, %rax
+    1340:      	xorq	%rcx, %rax
+    1343:      	movq	%rax, -0x30(%rsp)
+    1348:      	movq	%rax, %rcx
+    134b:      	shlq	$0xd, %rcx
+    134f:      	xorq	%rax, %rcx
+    1352:      	movq	%rcx, %rax
+    1355:      	shrq	$0x7, %rax
+    1359:      	xorq	%rcx, %rax
+    135c:      	movq	%rax, %rcx
+    135f:      	shlq	$0x11, %rcx
+    1363:      	xorq	%rax, %rcx
+    1366:      	movq	%rcx, -0x28(%rsp)
+    136b:      	movq	%rcx, %rax
+    136e:      	shlq	$0xd, %rax
+    1372:      	xorq	%rcx, %rax
+    1375:      	movq	%rax, %rcx
+    1378:      	shrq	$0x7, %rcx
+    137c:      	xorq	%rax, %rcx
+    137f:      	movq	%rcx, %rax
+    1382:      	shlq	$0x11, %rax
+    1386:      	xorq	%rcx, %rax
+    1389:      	movq	%rax, -0x20(%rsp)
+    138e:      	movq	%rax, %rcx
+    1391:      	shlq	$0xd, %rcx
+    1395:      	xorq	%rax, %rcx
+    1398:      	movq	%rcx, %rax
+    139b:      	shrq	$0x7, %rax
+    139f:      	xorq	%rcx, %rax
+    13a2:      	movq	%rax, %rcx
+    13a5:      	shlq	$0x11, %rcx
+    13a9:      	xorq	%rax, %rcx
+    13ac:      	movq	%rcx, -0x18(%rsp)
+    13b1:      	movq	%rcx, %rax
+    13b4:      	shlq	$0xd, %rax
+    13b8:      	xorq	%rcx, %rax
+    13bb:      	movq	%rax, %rcx
+    13be:      	shrq	$0x7, %rcx
+    13c2:      	xorq	%rax, %rcx
+    13c5:      	movq	%rcx, %rax
+    13c8:      	shlq	$0x11, %rax
+    13cc:      	xorq	%rcx, %rax
+    13cf:      	movq	%rax, -0x10(%rsp)
+    13d4:      	movq	%rax, %rcx
+    13d7:      	shlq	$0xd, %rcx
+    13db:      	xorq	%rax, %rcx
+    13de:      	movq	%rcx, %rax
+    13e1:      	shrq	$0x7, %rax
+    13e5:      	xorq	%rcx, %rax
+    13e8:      	movq	%rax, %rcx
+    13eb:      	shlq	$0x11, %rcx
+    13ef:      	xorq	%rax, %rcx
+    13f2:      	movq	%rcx, -0x8(%rsp)
+    13f7:      	movq	%rcx, %rax
+    13fa:      	shlq	$0xd, %rax
+    13fe:      	xorq	%rcx, %rax
+    1401:      	movq	%rax, %rcx
+    1404:      	shrq	$0x7, %rcx
+    1408:      	xorq	%rax, %rcx
+    140b:      	movq	%rcx, %rax
+    140e:      	shlq	$0x11, %rax
+    1412:      	xorq	%rcx, %rax
+    1415:      	movq	%rax, (%rsp)
+    1419:      	movq	%rax, %rcx
+    141c:      	shlq	$0xd, %rcx
+    1420:      	xorq	%rax, %rcx
+    1423:      	movq	%rcx, %rax
+    1426:      	shrq	$0x7, %rax
+    142a:      	xorq	%rcx, %rax
+    142d:      	movq	%rax, %rcx
+    1430:      	shlq	$0x11, %rcx
+    1434:      	xorq	%rax, %rcx
+    1437:      	movq	%rcx, 0x8(%rsp)
+    143c:      	movq	%rcx, %rax
+    143f:      	shlq	$0xd, %rax
+    1443:      	xorq	%rcx, %rax
+    1446:      	movq	%rax, %rcx
+    1449:      	shrq	$0x7, %rcx
+    144d:      	xorq	%rax, %rcx
+    1450:      	movq	%rcx, %rax
+    1453:      	shlq	$0x11, %rax
+    1457:      	xorq	%rcx, %rax
+    145a:      	movq	%rax, 0x10(%rsp)
+    145f:      	movq	%rax, %rcx
+    1462:      	shlq	$0xd, %rcx
+    1466:      	xorq	%rax, %rcx
+    1469:      	movq	%rcx, %rax
+    146c:      	shrq	$0x7, %rax
+    1470:      	xorq	%rcx, %rax
+    1473:      	movq	%rax, %rcx
+    1476:      	shlq	$0x11, %rcx
+    147a:      	xorq	%rax, %rcx
+    147d:      	movq	%rcx, 0x18(%rsp)
+    1482:      	movq	%rcx, %rax
+    1485:      	shlq	$0xd, %rax
+    1489:      	xorq	%rcx, %rax
+    148c:      	movq	%rax, %rcx
+    148f:      	shrq	$0x7, %rcx
+    1493:      	xorq	%rax, %rcx
+    1496:      	movq	%rcx, %rax
+    1499:      	shlq	$0x11, %rax
+    149d:      	xorq	%rcx, %rax
+    14a0:      	movq	%rax, 0x20(%rsp)
+    14a5:      	movq	%rax, %rcx
+    14a8:      	shlq	$0xd, %rcx
+    14ac:      	xorq	%rax, %rcx
+    14af:      	movq	%rcx, %rax
+    14b2:      	shrq	$0x7, %rax
+    14b6:      	xorq	%rcx, %rax
+    14b9:      	movq	%rax, %rcx
+    14bc:      	shlq	$0x11, %rcx
+    14c0:      	xorq	%rax, %rcx
+    14c3:      	movq	%rcx, 0x28(%rsp)
+    14c8:      	movq	%rcx, %rax
+    14cb:      	shlq	$0xd, %rax
+    14cf:      	xorq	%rcx, %rax
+    14d2:      	movq	%rax, %rcx
+    14d5:      	shrq	$0x7, %rcx
+    14d9:      	xorq	%rax, %rcx
+    14dc:      	movq	%rcx, %rax
+    14df:      	shlq	$0x11, %rax
+    14e3:      	xorq	%rcx, %rax
+    14e6:      	movq	%rax, 0x30(%rsp)
+    14eb:      	movq	%rax, %rcx
+    14ee:      	shlq	$0xd, %rcx
+    14f2:      	xorq	%rax, %rcx
+    14f5:      	movq	%rcx, %rax
+    14f8:      	shrq	$0x7, %rax
+    14fc:      	xorq	%rcx, %rax
+    14ff:      	movq	%rax, %rcx
+    1502:      	shlq	$0x11, %rcx
+    1506:      	xorq	%rax, %rcx
+    1509:      	movq	%rcx, 0x38(%rsp)
+    150e:      	movq	%rcx, %rax
+    1511:      	shlq	$0xd, %rax
+    1515:      	xorq	%rcx, %rax
+    1518:      	movq	%rax, %rcx
+    151b:      	shrq	$0x7, %rcx
+    151f:      	xorq	%rax, %rcx
+    1522:      	movq	%rcx, %rax
+    1525:      	shlq	$0x11, %rax
+    1529:      	xorq	%rcx, %rax
+    152c:      	movq	%rax, 0x40(%rsp)
+    1531:      	movq	%rax, %rcx
+    1534:      	shlq	$0xd, %rcx
+    1538:      	xorq	%rax, %rcx
+    153b:      	movq	%rcx, %rax
+    153e:      	shrq	$0x7, %rax
+    1542:      	xorq	%rcx, %rax
+    1545:      	movq	%rax, %rcx
+    1548:      	shlq	$0x11, %rcx
+    154c:      	xorq	%rax, %rcx
+    154f:      	movq	%rcx, 0x48(%rsp)
+    1554:      	movq	%rcx, %rax
+    1557:      	shlq	$0xd, %rax
+    155b:      	xorq	%rcx, %rax
+    155e:      	movq	%rax, %rcx
+    1561:      	shrq	$0x7, %rcx
+    1565:      	xorq	%rax, %rcx
+    1568:      	movq	%rcx, %rax
+    156b:      	shlq	$0x11, %rax
+    156f:      	xorq	%rcx, %rax
+    1572:      	movq	%rax, 0x50(%rsp)
+    1577:      	movq	%rax, %rcx
+    157a:      	shlq	$0xd, %rcx
+    157e:      	xorq	%rax, %rcx
+    1581:      	movq	%rcx, %rax
+    1584:      	shrq	$0x7, %rax
+    1588:      	xorq	%rcx, %rax
+    158b:      	movq	%rax, %rcx
+    158e:      	shlq	$0x11, %rcx
+    1592:      	xorq	%rax, %rcx
+    1595:      	movq	%rcx, 0x58(%rsp)
+    159a:      	movq	%rcx, %rax
+    159d:      	shlq	$0xd, %rax
+    15a1:      	xorq	%rcx, %rax
+    15a4:      	movq	%rax, %rcx
+    15a7:      	shrq	$0x7, %rcx
+    15ab:      	xorq	%rax, %rcx
+    15ae:      	movq	%rcx, %rax
+    15b1:      	shlq	$0x11, %rax
+    15b5:      	xorq	%rcx, %rax
+    15b8:      	movq	%rax, 0x60(%rsp)
+    15bd:      	movq	%rax, %rcx
+    15c0:      	shlq	$0xd, %rcx
+    15c4:      	xorq	%rax, %rcx
+    15c7:      	movq	%rcx, %rax
+    15ca:      	shrq	$0x7, %rax
+    15ce:      	xorq	%rcx, %rax
+    15d1:      	movq	%rax, %rcx
+    15d4:      	shlq	$0x11, %rcx
+    15d8:      	xorq	%rax, %rcx
+    15db:      	movq	%rcx, 0x68(%rsp)
+    15e0:      	movq	%rcx, %rax
+    15e3:      	shlq	$0xd, %rax
+    15e7:      	xorq	%rcx, %rax
+    15ea:      	movq	%rax, %rcx
+    15ed:      	shrq	$0x7, %rcx
+    15f1:      	xorq	%rax, %rcx
+    15f4:      	movq	%rcx, %rax
+    15f7:      	shlq	$0x11, %rax
+    15fb:      	xorq	%rcx, %rax
+    15fe:      	movq	%rax, 0x70(%rsp)
+    1603:      	movq	%rax, %rcx
+    1606:      	shlq	$0xd, %rcx
+    160a:      	xorq	%rax, %rcx
+    160d:      	movq	%rcx, %rax
+    1610:      	shrq	$0x7, %rax
+    1614:      	xorq	%rcx, %rax
+    1617:      	movq	%rax, %rcx
+    161a:      	shlq	$0x11, %rcx
+    161e:      	xorq	%rax, %rcx
+    1621:      	movq	%rcx, 0x78(%rsp)
+    1626:      	movl	$0x12, %eax
+    162b:      	nopl	(%rax,%rax)
+    1630:      	leal	-0xb(%rax), %ecx
+    1633:      	andl	$0x1f, %ecx
+    1636:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    163b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1643:      	leal	-0x1(%rax), %edx
+    1646:      	andl	$0x1f, %edx
+    1649:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    164e:      	shrq	$0x3, %rdx
+    1652:      	xorq	%rcx, %rdx
+    1655:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    165d:      	leal	-0xa(%rax), %ecx
+    1660:      	andl	$0x1e, %ecx
+    1663:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1668:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1670:      	movl	%eax, %edx
+    1672:      	andl	$0x1e, %edx
+    1675:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    167a:      	shrq	$0x3, %rdx
+    167e:      	xorq	%rcx, %rdx
+    1681:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1689:      	addq	$0x2, %rax
+    168d:      	cmpq	$0x32, %rax
+    1691:      	jne	0x1630 <mix_values+0x470>
+    1693:      	movl	$0x12, %eax
+    1698:      	nopl	(%rax,%rax)
+    16a0:      	leal	-0xb(%rax), %ecx
+    16a3:      	andl	$0x1f, %ecx
+    16a6:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    16ab:      	addq	-0x110(%rsp,%rax,8), %rcx
+    16b3:      	leal	-0x1(%rax), %edx
+    16b6:      	andl	$0x1f, %edx
+    16b9:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    16be:      	shrq	$0x3, %rdx
+    16c2:      	xorq	%rcx, %rdx
+    16c5:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    16cd:      	leal	-0xa(%rax), %ecx
+    16d0:      	andl	$0x1e, %ecx
+    16d3:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    16d8:      	addq	-0x108(%rsp,%rax,8), %rcx
+    16e0:      	movl	%eax, %edx
+    16e2:      	andl	$0x1e, %edx
+    16e5:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    16ea:      	shrq	$0x3, %rdx
+    16ee:      	xorq	%rcx, %rdx
+    16f1:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    16f9:      	addq	$0x2, %rax
+    16fd:      	cmpq	$0x32, %rax
+    1701:      	jne	0x16a0 <mix_values+0x4e0>
+    1703:      	movl	$0x12, %eax
+    1708:      	nopl	(%rax,%rax)
+    1710:      	leal	-0xb(%rax), %ecx
+    1713:      	andl	$0x1f, %ecx
+    1716:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    171b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1723:      	leal	-0x1(%rax), %edx
+    1726:      	andl	$0x1f, %edx
+    1729:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    172e:      	shrq	$0x3, %rdx
+    1732:      	xorq	%rcx, %rdx
+    1735:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    173d:      	leal	-0xa(%rax), %ecx
+    1740:      	andl	$0x1e, %ecx
+    1743:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1748:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1750:      	movl	%eax, %edx
+    1752:      	andl	$0x1e, %edx
+    1755:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    175a:      	shrq	$0x3, %rdx
+    175e:      	xorq	%rcx, %rdx
+    1761:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1769:      	addq	$0x2, %rax
+    176d:      	cmpq	$0x32, %rax
+    1771:      	jne	0x1710 <mix_values+0x550>
+    1773:      	movl	$0x12, %eax
+    1778:      	nopl	(%rax,%rax)
+    1780:      	leal	-0xb(%rax), %ecx
+    1783:      	andl	$0x1f, %ecx
+    1786:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    178b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1793:      	leal	-0x1(%rax), %edx
+    1796:      	andl	$0x1f, %edx
+    1799:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    179e:      	shrq	$0x3, %rdx
+    17a2:      	xorq	%rcx, %rdx
+    17a5:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    17ad:      	leal	-0xa(%rax), %ecx
+    17b0:      	andl	$0x1e, %ecx
+    17b3:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    17b8:      	addq	-0x108(%rsp,%rax,8), %rcx
+    17c0:      	movl	%eax, %edx
+    17c2:      	andl	$0x1e, %edx
+    17c5:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    17ca:      	shrq	$0x3, %rdx
+    17ce:      	xorq	%rcx, %rdx
+    17d1:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    17d9:      	addq	$0x2, %rax
+    17dd:      	cmpq	$0x32, %rax
+    17e1:      	jne	0x1780 <mix_values+0x5c0>
+    17e3:      	movl	$0x12, %eax
+    17e8:      	nopl	(%rax,%rax)
+    17f0:      	leal	-0xb(%rax), %ecx
+    17f3:      	andl	$0x1f, %ecx
+    17f6:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    17fb:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1803:      	leal	-0x1(%rax), %edx
+    1806:      	andl	$0x1f, %edx
+    1809:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    180e:      	shrq	$0x3, %rdx
+    1812:      	xorq	%rcx, %rdx
+    1815:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    181d:      	leal	-0xa(%rax), %ecx
+    1820:      	andl	$0x1e, %ecx
+    1823:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1828:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1830:      	movl	%eax, %edx
+    1832:      	andl	$0x1e, %edx
+    1835:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    183a:      	shrq	$0x3, %rdx
+    183e:      	xorq	%rcx, %rdx
+    1841:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1849:      	addq	$0x2, %rax
+    184d:      	cmpq	$0x32, %rax
+    1851:      	jne	0x17f0 <mix_values+0x630>
+    1853:      	movl	$0x12, %eax
+    1858:      	nopl	(%rax,%rax)
+    1860:      	leal	-0xb(%rax), %ecx
+    1863:      	andl	$0x1f, %ecx
+    1866:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    186b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1873:      	leal	-0x1(%rax), %edx
+    1876:      	andl	$0x1f, %edx
+    1879:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    187e:      	shrq	$0x3, %rdx
+    1882:      	xorq	%rcx, %rdx
+    1885:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    188d:      	leal	-0xa(%rax), %ecx
+    1890:      	andl	$0x1e, %ecx
+    1893:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1898:      	addq	-0x108(%rsp,%rax,8), %rcx
+    18a0:      	movl	%eax, %edx
+    18a2:      	andl	$0x1e, %edx
+    18a5:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    18aa:      	shrq	$0x3, %rdx
+    18ae:      	xorq	%rcx, %rdx
+    18b1:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    18b9:      	addq	$0x2, %rax
+    18bd:      	cmpq	$0x32, %rax
+    18c1:      	jne	0x1860 <mix_values+0x6a0>
+    18c3:      	movl	$0x12, %eax
+    18c8:      	nopl	(%rax,%rax)
+    18d0:      	leal	-0xb(%rax), %ecx
+    18d3:      	andl	$0x1f, %ecx
+    18d6:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    18db:      	addq	-0x110(%rsp,%rax,8), %rcx
+    18e3:      	leal	-0x1(%rax), %edx
+    18e6:      	andl	$0x1f, %edx
+    18e9:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    18ee:      	shrq	$0x3, %rdx
+    18f2:      	xorq	%rcx, %rdx
+    18f5:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    18fd:      	leal	-0xa(%rax), %ecx
+    1900:      	andl	$0x1e, %ecx
+    1903:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1908:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1910:      	movl	%eax, %edx
+    1912:      	andl	$0x1e, %edx
+    1915:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    191a:      	shrq	$0x3, %rdx
+    191e:      	xorq	%rcx, %rdx
+    1921:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1929:      	addq	$0x2, %rax
+    192d:      	cmpq	$0x32, %rax
+    1931:      	jne	0x18d0 <mix_values+0x710>
+    1933:      	movl	$0x12, %eax
+    1938:      	nopl	(%rax,%rax)
+    1940:      	leal	-0xb(%rax), %ecx
+    1943:      	andl	$0x1f, %ecx
+    1946:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    194b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1953:      	leal	-0x1(%rax), %edx
+    1956:      	andl	$0x1f, %edx
+    1959:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    195e:      	shrq	$0x3, %rdx
+    1962:      	xorq	%rcx, %rdx
+    1965:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    196d:      	leal	-0xa(%rax), %ecx
+    1970:      	andl	$0x1e, %ecx
+    1973:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1978:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1980:      	movl	%eax, %edx
+    1982:      	andl	$0x1e, %edx
+    1985:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    198a:      	shrq	$0x3, %rdx
+    198e:      	xorq	%rcx, %rdx
+    1991:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1999:      	addq	$0x2, %rax
+    199d:      	cmpq	$0x32, %rax
+    19a1:      	jne	0x1940 <mix_values+0x780>
+    19a3:      	movl	$0x12, %eax
+    19a8:      	nopl	(%rax,%rax)
+    19b0:      	leal	-0xb(%rax), %ecx
+    19b3:      	andl	$0x1f, %ecx
+    19b6:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    19bb:      	addq	-0x110(%rsp,%rax,8), %rcx
+    19c3:      	leal	-0x1(%rax), %edx
+    19c6:      	andl	$0x1f, %edx
+    19c9:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    19ce:      	shrq	$0x3, %rdx
+    19d2:      	xorq	%rcx, %rdx
+    19d5:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    19dd:      	leal	-0xa(%rax), %ecx
+    19e0:      	andl	$0x1e, %ecx
+    19e3:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    19e8:      	addq	-0x108(%rsp,%rax,8), %rcx
+    19f0:      	movl	%eax, %edx
+    19f2:      	andl	$0x1e, %edx
+    19f5:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    19fa:      	shrq	$0x3, %rdx
+    19fe:      	xorq	%rcx, %rdx
+    1a01:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1a09:      	addq	$0x2, %rax
+    1a0d:      	cmpq	$0x32, %rax
+    1a11:      	jne	0x19b0 <mix_values+0x7f0>
+    1a13:      	movl	$0x12, %eax
+    1a18:      	nopl	(%rax,%rax)
+    1a20:      	leal	-0xb(%rax), %ecx
+    1a23:      	andl	$0x1f, %ecx
+    1a26:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1a2b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1a33:      	leal	-0x1(%rax), %edx
+    1a36:      	andl	$0x1f, %edx
+    1a39:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1a3e:      	shrq	$0x3, %rdx
+    1a42:      	xorq	%rcx, %rdx
+    1a45:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    1a4d:      	leal	-0xa(%rax), %ecx
+    1a50:      	andl	$0x1e, %ecx
+    1a53:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1a58:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1a60:      	movl	%eax, %edx
+    1a62:      	andl	$0x1e, %edx
+    1a65:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1a6a:      	shrq	$0x3, %rdx
+    1a6e:      	xorq	%rcx, %rdx
+    1a71:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1a79:      	addq	$0x2, %rax
+    1a7d:      	cmpq	$0x32, %rax
+    1a81:      	jne	0x1a20 <mix_values+0x860>
+    1a83:      	movl	$0x12, %eax
+    1a88:      	nopl	(%rax,%rax)
+    1a90:      	leal	-0xb(%rax), %ecx
+    1a93:      	andl	$0x1f, %ecx
+    1a96:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1a9b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1aa3:      	leal	-0x1(%rax), %edx
+    1aa6:      	andl	$0x1f, %edx
+    1aa9:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1aae:      	shrq	$0x3, %rdx
+    1ab2:      	xorq	%rcx, %rdx
+    1ab5:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    1abd:      	leal	-0xa(%rax), %ecx
+    1ac0:      	andl	$0x1e, %ecx
+    1ac3:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1ac8:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1ad0:      	movl	%eax, %edx
+    1ad2:      	andl	$0x1e, %edx
+    1ad5:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1ada:      	shrq	$0x3, %rdx
+    1ade:      	xorq	%rcx, %rdx
+    1ae1:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1ae9:      	addq	$0x2, %rax
+    1aed:      	cmpq	$0x32, %rax
+    1af1:      	jne	0x1a90 <mix_values+0x8d0>
+    1af3:      	movl	$0x12, %eax
+    1af8:      	nopl	(%rax,%rax)
+    1b00:      	leal	-0xb(%rax), %ecx
+    1b03:      	andl	$0x1f, %ecx
+    1b06:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1b0b:      	addq	-0x110(%rsp,%rax,8), %rcx
+    1b13:      	leal	-0x1(%rax), %edx
+    1b16:      	andl	$0x1f, %edx
+    1b19:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1b1e:      	shrq	$0x3, %rdx
+    1b22:      	xorq	%rcx, %rdx
+    1b25:      	movq	%rdx, -0x110(%rsp,%rax,8)
+    1b2d:      	leal	-0xa(%rax), %ecx
+    1b30:      	andl	$0x1e, %ecx
+    1b33:      	movq	-0x80(%rsp,%rcx,8), %rcx
+    1b38:      	addq	-0x108(%rsp,%rax,8), %rcx
+    1b40:      	movl	%eax, %edx
+    1b42:      	andl	$0x1e, %edx
+    1b45:      	movq	-0x80(%rsp,%rdx,8), %rdx
+    1b4a:      	shrq	$0x3, %rdx
+    1b4e:      	xorq	%rcx, %rdx
+    1b51:      	movq	%rdx, -0x108(%rsp,%rax,8)
+    1b59:      	addq	$0x2, %rax
+    1b5d:      	cmpq	$0x32, %rax
+    1b61:      	jne	0x1b00 <mix_values+0x940>
+    1b63:      	movq	-0x80(%rsp), %rax
+    1b68:      	movq	%rax, %rcx
+    1b6b:      	shlq	$0x5, %rcx
+    1b6f:      	addq	%rax, %rcx
+    1b72:      	xorq	-0x78(%rsp), %rcx
+    1b77:      	movq	%rcx, %rax
+    1b7a:      	shlq	$0x5, %rax
+    1b7e:      	addq	%rcx, %rax
+    1b81:      	xorq	-0x70(%rsp), %rax
+    1b86:      	movq	%rax, %rcx
+    1b89:      	shlq	$0x5, %rcx
+    1b8d:      	addq	%rax, %rcx
+    1b90:      	xorq	-0x68(%rsp), %rcx
+    1b95:      	movq	%rcx, %rax
+    1b98:      	shlq	$0x5, %rax
+    1b9c:      	addq	%rcx, %rax
+    1b9f:      	xorq	-0x60(%rsp), %rax
+    1ba4:      	movq	%rax, %rcx
+    1ba7:      	shlq	$0x5, %rcx
+    1bab:      	addq	%rax, %rcx
+    1bae:      	xorq	-0x58(%rsp), %rcx
+    1bb3:      	movq	%rcx, %rax
+    1bb6:      	shlq	$0x5, %rax
+    1bba:      	addq	%rcx, %rax
+    1bbd:      	xorq	-0x50(%rsp), %rax
+    1bc2:      	movq	%rax, %rcx
+    1bc5:      	shlq	$0x5, %rcx
+    1bc9:      	addq	%rax, %rcx
+    1bcc:      	xorq	-0x48(%rsp), %rcx
+    1bd1:      	movq	%rcx, %rax
+    1bd4:      	shlq	$0x5, %rax
+    1bd8:      	addq	%rcx, %rax
+    1bdb:      	xorq	-0x40(%rsp), %rax
+    1be0:      	movq	%rax, %rcx
+    1be3:      	shlq	$0x5, %rcx
+    1be7:      	addq	%rax, %rcx
+    1bea:      	xorq	-0x38(%rsp), %rcx
+    1bef:      	movq	%rcx, %rax
+    1bf2:      	shlq	$0x5, %rax
+    1bf6:      	addq	%rcx, %rax
+    1bf9:      	xorq	-0x30(%rsp), %rax
+    1bfe:      	movq	%rax, %rcx
+    1c01:      	shlq	$0x5, %rcx
+    1c05:      	addq	%rax, %rcx
+    1c08:      	xorq	-0x28(%rsp), %rcx
+    1c0d:      	movq	%rcx, %rax
+    1c10:      	shlq	$0x5, %rax
+    1c14:      	addq	%rcx, %rax
+    1c17:      	xorq	-0x20(%rsp), %rax
+    1c1c:      	movq	%rax, %rcx
+    1c1f:      	shlq	$0x5, %rcx
+    1c23:      	addq	%rax, %rcx
+    1c26:      	xorq	-0x18(%rsp), %rcx
+    1c2b:      	movq	%rcx, %rax
+    1c2e:      	shlq	$0x5, %rax
+    1c32:      	addq	%rcx, %rax
+    1c35:      	xorq	-0x10(%rsp), %rax
+    1c3a:      	movq	%rax, %rcx
+    1c3d:      	shlq	$0x5, %rcx
+    1c41:      	addq	%rax, %rcx
+    1c44:      	xorq	-0x8(%rsp), %rcx
+    1c49:      	movq	%rcx, %rax
+    1c4c:      	shlq	$0x5, %rax
+    1c50:      	addq	%rcx, %rax
+    1c53:      	xorq	(%rsp), %rax
+    1c57:      	movq	%rax, %rcx
+    1c5a:      	shlq	$0x5, %rcx
+    1c5e:      	addq	%rax, %rcx
+    1c61:      	xorq	0x8(%rsp), %rcx
+    1c66:      	movq	%rcx, %rax
+    1c69:      	shlq	$0x5, %rax
+    1c6d:      	addq	%rcx, %rax
+    1c70:      	xorq	0x10(%rsp), %rax
+    1c75:      	movq	%rax, %rcx
+    1c78:      	shlq	$0x5, %rcx
+    1c7c:      	addq	%rax, %rcx
+    1c7f:      	xorq	0x18(%rsp), %rcx
+    1c84:      	movq	%rcx, %rax
+    1c87:      	shlq	$0x5, %rax
+    1c8b:      	addq	%rcx, %rax
+    1c8e:      	xorq	0x20(%rsp), %rax
+    1c93:      	movq	%rax, %rcx
+    1c96:      	shlq	$0x5, %rcx
+    1c9a:      	addq	%rax, %rcx
+    1c9d:      	xorq	0x28(%rsp), %rcx
+    1ca2:      	movq	%rcx, %rax
+    1ca5:      	shlq	$0x5, %rax
+    1ca9:      	addq	%rcx, %rax
+    1cac:      	xorq	0x30(%rsp), %rax
+    1cb1:      	movq	%rax, %rcx
+    1cb4:      	shlq	$0x5, %rcx
+    1cb8:      	addq	%rax, %rcx
+    1cbb:      	xorq	0x38(%rsp), %rcx
+    1cc0:      	movq	%rcx, %rax
+    1cc3:      	shlq	$0x5, %rax
+    1cc7:      	addq	%rcx, %rax
+    1cca:      	xorq	0x40(%rsp), %rax
+    1ccf:      	movq	%rax, %rcx
+    1cd2:      	shlq	$0x5, %rcx
+    1cd6:      	addq	%rax, %rcx
+    1cd9:      	xorq	0x48(%rsp), %rcx
+    1cde:      	movq	%rcx, %rax
+    1ce1:      	shlq	$0x5, %rax
+    1ce5:      	addq	%rcx, %rax
+    1ce8:      	xorq	0x50(%rsp), %rax
+    1ced:      	movq	%rax, %rcx
+    1cf0:      	shlq	$0x5, %rcx
+    1cf4:      	addq	%rax, %rcx
+    1cf7:      	xorq	0x58(%rsp), %rcx
+    1cfc:      	movq	%rcx, %rax
+    1cff:      	shlq	$0x5, %rax
+    1d03:      	addq	%rcx, %rax
+    1d06:      	xorq	0x60(%rsp), %rax
+    1d0b:      	movq	%rax, %rcx
+    1d0e:      	shlq	$0x5, %rcx
+    1d12:      	addq	%rax, %rcx
+    1d15:      	xorq	0x68(%rsp), %rcx
+    1d1a:      	movq	%rcx, %rdx
+    1d1d:      	shlq	$0x5, %rdx
+    1d21:      	addq	%rcx, %rdx
+    1d24:      	xorq	0x70(%rsp), %rdx
+    1d29:      	movq	%rdx, %rax
+    1d2c:      	shlq	$0x5, %rax
+    1d30:      	addq	%rdx, %rax
+    1d33:      	xorq	0x78(%rsp), %rax
+    1d38:      	addq	$0x88, %rsp
+    1d3f:      	retq
+
+Disassembly of section .fini:
+
+0000000000001d40 <_fini>:
+    1d40:      	endbr64
+    1d44:      	subq	$0x8, %rsp
+    1d48:      	addq	$0x8, %rsp
+    1d4c:      	retq

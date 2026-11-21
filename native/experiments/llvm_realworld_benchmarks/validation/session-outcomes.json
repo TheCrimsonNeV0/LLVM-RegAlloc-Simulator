@@ -1,0 +1,85 @@
+[
+  {
+    "run": "full_1795302542235723866",
+    "outcome": {
+      "cases": 8,
+      "status": "preflight_only",
+      "verified": 8
+    },
+    "reason": null
+  },
+  {
+    "run": "pilot_1795302137757488720",
+    "outcome": {
+      "cases": 1,
+      "status": "preflight_only",
+      "verified": 0
+    },
+    "reason": "Suite harness target-name error (build-timeit-target is an alias not a Ninja target). No measurement."
+  },
+  {
+    "run": "pilot_1795302172172880237",
+    "outcome": {
+      "cases": 1,
+      "status": "preflight_only",
+      "verified": 0
+    },
+    "reason": "Upstream lit passed, but framework rejected missing wall-time file due to incorrect glob. No measurement."
+  },
+  {
+    "run": "pilot_1795302207480760156",
+    "outcome": {
+      "cases": 12,
+      "complete": 12,
+      "parameters": {
+        "compile_samples": 2,
+        "runtime_samples": 6,
+        "warmups": 2
+      },
+      "status": "complete"
+    },
+    "reason": null
+  },
+  {
+    "run": "smoke_1795302018951123096",
+    "outcome": {
+      "status": "interrupted_implementation_error"
+    },
+    "reason": "Initial implementation error: PosixPath not JSON serializable before compilation."
+  },
+  {
+    "run": "smoke_1795302032818103796",
+    "outcome": {
+      "status": "interrupted_implementation_error"
+    },
+    "reason": "Initial implementation error: historical process helper did not accept stdin input; stopped before executable correctness."
+  },
+  {
+    "run": "smoke_1795302052618943405",
+    "outcome": {
+      "cases": 4,
+      "complete": 4,
+      "parameters": {
+        "compile_samples": 1,
+        "runtime_samples": 2,
+        "warmups": 2
+      },
+      "status": "complete"
+    },
+    "reason": null
+  },
+  {
+    "run": "smoke_1795302527397881850",
+    "outcome": {
+      "cases": 4,
+      "complete": 4,
+      "parameters": {
+        "compile_samples": 1,
+        "runtime_samples": 2,
+        "warmups": 2
+      },
+      "status": "complete"
+    },
+    "reason": null
+  }
+]

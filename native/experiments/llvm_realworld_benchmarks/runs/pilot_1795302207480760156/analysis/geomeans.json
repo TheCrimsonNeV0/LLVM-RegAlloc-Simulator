@@ -1,0 +1,35 @@
+[
+  {
+    "excluded_workloads": [],
+    "geomean_greedy_over_chess": 0.9951024569257165,
+    "included_workloads": [
+      "llvm_mst",
+      "llvm_uuencode",
+      "llvm_stepanov"
+    ],
+    "interpretation": "exploratory complete comparable public subset; omissions explicit",
+    "policy": "conflict_max_d1_w2"
+  },
+  {
+    "excluded_workloads": [],
+    "geomean_greedy_over_chess": 1.0216820311006012,
+    "included_workloads": [
+      "llvm_mst",
+      "llvm_uuencode",
+      "llvm_stepanov"
+    ],
+    "interpretation": "exploratory complete comparable public subset; omissions explicit",
+    "policy": "conflict_max_d2_w3"
+  },
+  {
+    "excluded_workloads": [],
+    "geomean_greedy_over_chess": 1.007499852531832,
+    "included_workloads": [
+      "llvm_mst",
+      "llvm_uuencode",
+      "llvm_stepanov"
+    ],
+    "interpretation": "exploratory complete comparable public subset; omissions explicit",
+    "policy": "conflict_sum_d2_w3"
+  }
+]

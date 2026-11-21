@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "random_seed": 421611,
+  "target": {
+    "optimization": "-O3",
+    "triple": "x86_64-unknown-linux-gnu",
+    "cpu": "x86-64-v3",
+    "vectorization": "normal LLVM O3 defaults; no scalar-only restrictions"
+  },
+  "presets": {
+    "smoke": {
+      "compile_samples": 1,
+      "runtime_samples": 2,
+      "warmups": 2
+    },
+    "pilot": {
+      "compile_samples": 2,
+      "runtime_samples": 6,
+      "warmups": 2
+    },
+    "full": {
+      "compile_samples": 5,
+      "runtime_samples": 12,
+      "warmups": 2
+    }
+  },
+  "workloads": [
+    {
+      "id": "example_c",
+      "category": "standalone correctness example (not public application evidence)",
+      "kind": "sources",
+      "root": "../examples/c",
+      "language": "c",
+      "sources": [
+        "main.c",
+        "kernel.c"
+      ],
+      "include_dirs": [
+        "."
+      ],
+      "libraries": [],
+      "compiler_flags": [],
+      "linker_flags": [],
+      "presets": [
+        "smoke"
+      ],
+      "runtime": {
+        "args": [
+          "200000"
+        ],
+        "env": {},
+        "inputs": [],
+        "timeout": 30,
+        "correctness_timeout": 30,
+        "verification": {
+          "kind": "stdout_file",
+          "path": "expected.out"
+        }
+      }
+    },
+    {
+      "id": "example_cpp",
+      "category": "standalone C++ graph/CMake correctness example",
+      "kind": "cmake",
+      "root": "../examples/cpp",
+      "language": "c++",
+      "target": "graph_example",
+      "executable": "graph_example",
+      "presets": [
+        "smoke"
+      ],
+      "runtime": {
+        "args": [
+          "10000"
+        ],
+        "env": {},
+        "inputs": [],
+        "timeout": 30,
+        "correctness_timeout": 30,
+        "verification": {
+          "kind": "stdout_file",
+          "path": "expected.out"
+        }
+      }
+    },
+    {
+      "id": "llvm_mst",
+      "category": "graph / minimum spanning tree",
+      "selection_reason": "Olden graph application, deterministic 1000-node default input.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Benchmarks/Olden/mst",
+      "target": "mst",
+      "executable": "MultiSource/Benchmarks/Olden/mst/mst",
+      "test_file": "MultiSource/Benchmarks/Olden/mst/mst.test",
+      "presets": [
+        "pilot",
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_uuencode",
+      "category": "encoding",
+      "selection_reason": "Byte encoding with repeated upstream input; complements graph and C++ workloads.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Benchmarks/BitBench/uuencode",
+      "target": "uuencode",
+      "executable": "MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+      "test_file": "MultiSource/Benchmarks/BitBench/uuencode/uuencode.test",
+      "presets": [
+        "pilot",
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_stepanov",
+      "category": "C++ abstraction / numerical algorithms",
+      "selection_reason": "C++ library/algorithm benchmark; not a general application.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "SingleSource/Benchmarks/Misc-C++",
+      "target": "stepanov_v1p2",
+      "executable": "SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+      "test_file": "SingleSource/Benchmarks/Misc-C++/stepanov_v1p2.test",
+      "presets": [
+        "pilot",
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_basicmath",
+      "category": "numerical C",
+      "selection_reason": "MiBench automotive numerical calculations.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Benchmarks/MiBench/automotive-basicmath",
+      "target": "automotive-basicmath",
+      "executable": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "test_file": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath.test",
+      "presets": [
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_siod",
+      "category": "language interpreter",
+      "selection_reason": "Scheme interpreter with upstream script and output verification.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Applications/siod",
+      "target": "siod",
+      "executable": "MultiSource/Applications/siod/siod",
+      "test_file": "MultiSource/Applications/siod/siod.test",
+      "presets": [
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_minisat",
+      "category": "C++ SAT solver",
+      "selection_reason": "Real C++ solver with upstream small input.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Applications/minisat",
+      "target": "minisat",
+      "executable": "MultiSource/Applications/minisat/minisat",
+      "test_file": "MultiSource/Applications/minisat/minisat.test",
+      "presets": [
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_sgefa",
+      "category": "dense scientific computation",
+      "selection_reason": "Dense factorization application; upstream tolerance verification.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Applications/sgefa",
+      "target": "sgefa",
+      "executable": "MultiSource/Applications/sgefa/sgefa",
+      "test_file": "MultiSource/Applications/sgefa/sgefa.test",
+      "presets": [
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    },
+    {
+      "id": "llvm_amgmk",
+      "category": "scientific miniapp",
+      "selection_reason": "Algebraic multigrid miniapp; not a complete scientific application.",
+      "kind": "llvm-test-suite",
+      "suite_subdir": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk",
+      "target": "AMGmk",
+      "executable": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "test_file": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk.test",
+      "presets": [
+        "full"
+      ],
+      "runtime": {
+        "args": [],
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "correctness_timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "address": 4320,
+    "bytes": 38,
+    "code_sha256": "72ba11e244c1717e0141fa484eefc49d3687afae761d353d7358827a888dde26",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 5712,
+    "bytes": 234,
+    "code_sha256": "0842a2a8af223eacb78049f7b9f00b04031750dd79983f53d6903dd277f3b81f",
+    "instructions": 67,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode/uuencode.c:133",
+    "symbol": "do_encode"
+  },
+  {
+    "address": 5568,
+    "bytes": 143,
+    "code_sha256": "d0b9c9f1b87893855a6cfa943ef83a9835d13a547bca0245134d8d388ef2be6e",
+    "instructions": 49,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode/uuencode.c:114",
+    "symbol": "encode"
+  },
+  {
+    "address": 4560,
+    "bytes": 13,
+    "code_sha256": "b2d143106575a07b8a7464001b929bcf9cc4043546fb3babc697b17bcd1d8075",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode/uuencode.c:71",
+    "symbol": "encode_char"
+  },
+  {
+    "address": 4576,
+    "bytes": 987,
+    "code_sha256": "1f203f2cf22b5a2f6375d03946d3b8102d5c14012a8444b965888bb4dbc29b16",
+    "instructions": 217,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode/uuencode.c:71",
+    "symbol": "encode_line"
+  },
+  {
+    "address": 5952,
+    "bytes": 1607,
+    "code_sha256": "a62bf633b9293f83ddc2da1847ccd08591700a072efeefc9e9a6dedc56790701",
+    "instructions": 368,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/BitBench/uuencode/uuencode.c:158",
+    "symbol": "main"
+  }
+]

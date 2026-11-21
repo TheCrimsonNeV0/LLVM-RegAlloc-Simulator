@@ -1,0 +1,90 @@
+[
+  {
+    "address": 5424,
+    "bytes": 100,
+    "code_sha256": "8f9737e4f5a8b59751f323006f9f7197701aa321628ccc0c680fc4fe69509708",
+    "instructions": 36,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/main.c:109",
+    "symbol": "ComputeMst"
+  },
+  {
+    "address": 5536,
+    "bytes": 298,
+    "code_sha256": "e1bac5fa54e9039591cedc3d12147ecb29a2158c812d1b070c81fc371f1ca055",
+    "instructions": 100,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/main.c:87",
+    "symbol": "Do_all_BlueRule"
+  },
+  {
+    "address": 5200,
+    "bytes": 112,
+    "code_sha256": "a2bd19a4aa852d742823870023904c98981fcb9e4659bca95e44cf12c74758fd",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/hash.c:74",
+    "symbol": "HashDelete"
+  },
+  {
+    "address": 4896,
+    "bytes": 301,
+    "code_sha256": "804a0e348ee89132d4992ca7aa1d37421e16bbd3a23ddd90ace8cee0ce5ce856",
+    "instructions": 79,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/hash.c:60",
+    "symbol": "HashInsert"
+  },
+  {
+    "address": 4752,
+    "bytes": 139,
+    "code_sha256": "28d60607d67dea1e25c3ad4fd2e59fdcb2d7691a70d77463fec0b441cf6c3757",
+    "instructions": 44,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/hash.c:44",
+    "symbol": "HashLookup"
+  },
+  {
+    "address": 5840,
+    "bytes": 653,
+    "code_sha256": "7d8a8b7bd7f83454e32b2087a82974bad2f110d661331c311fb2a0faa15c332f",
+    "instructions": 170,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/makegraph.c:76",
+    "symbol": "MakeGraph"
+  },
+  {
+    "address": 4528,
+    "bytes": 214,
+    "code_sha256": "bf1c56a08081f2e26c42f7dfda95c9e4e8053f752ae8c026917329e93239b9e7",
+    "instructions": 59,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/hash.c:30",
+    "symbol": "MakeHash"
+  },
+  {
+    "address": 4256,
+    "bytes": 38,
+    "code_sha256": "0660c5008de74e7dec8ffccff2b5709b942a4dd9923353a1361817ae01390750",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 4496,
+    "bytes": 20,
+    "code_sha256": "3e6128bfef88e6a787cfced2ac0e1ac5b6d66a2c851e4a4d309f7280cbe5f423",
+    "instructions": 8,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/args.c:10",
+    "symbol": "dealwithargs"
+  },
+  {
+    "address": 6496,
+    "bytes": 16,
+    "code_sha256": "75fbc8264a293bfdb5606d21fec2d4d63743dfd500f7d05e6ba614104c4a4a44",
+    "instructions": 6,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/makegraph.c:37",
+    "symbol": "hashfunc"
+  },
+  {
+    "address": 5312,
+    "bytes": 108,
+    "code_sha256": "9b7426c7d078fcdeb744f3555d2e3781348b6b85040cf1afca7774a524320add",
+    "instructions": 29,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/Olden/mst/main.c:138",
+    "symbol": "main"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "random_seed": 421611,
+  "target": {"optimization":"-O3", "triple":"x86_64-unknown-linux-gnu", "cpu":"x86-64-v3"},
+  "presets": {
+    "smoke":{"compile_samples":1,"runtime_samples":2,"warmups":2},
+    "pilot":{"compile_samples":2,"runtime_samples":6,"warmups":2},
+    "full":{"compile_samples":5,"runtime_samples":12,"warmups":2}
+  },
+  "workloads": [{
+    "id":"licensed_external_template",
+    "enabled":false,
+    "presets":["full"],
+    "kind":"external-spec",
+    "category":"disabled interface specification; no benchmark sources or results",
+    "license_authorization_required":true,
+    "installation_root":"/approved/local/SPEC-installation",
+    "suite_version":"CPU2006 or CPU2017; researcher supplies exact version",
+    "test_suite_cmake":{"TEST_SUITE_SPEC2006_ROOT":null,"TEST_SUITE_SPEC2017_ROOT":null},
+    "source_projects":[],
+    "compiler_flags":[],
+    "runtime":{"args":[],"env":{},"stdin":null,"inputs":[],"verification":null},
+    "compatible_llvm_ir":[],
+    "pre_ra_mir":[],
+    "llvm_ir_mir_producer_revision":null,
+    "function_list":null,
+    "baseline_profile_metadata":null,
+    "executable_driver":null,
+    "limitations":"Disabled placeholder, not an executable adapter. Use approved sources/cmake manifest entries for existing applications. IR/MIR inputs require a separate validated version-specific driver and correctness harness."
+  }]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "excluded_workloads": [],
+    "geomean_greedy_over_chess": null,
+    "included_workloads": [],
+    "interpretation": "exploratory complete comparable public subset; omissions explicit",
+    "policy": "conflict_max_d1_w2"
+  }
+]

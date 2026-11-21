@@ -1,0 +1,13 @@
+{
+  "command": [
+    "${CHECKOUT}/build/realworld-runs/1795302527397881850/example_cpp_conflict_max_d1_w2/build/graph_example",
+    "10000"
+  ],
+  "returncode": 0,
+  "runtime_seconds": 0.080343725,
+  "status": "passed",
+  "stderr_preview": "",
+  "stdout_preview": "11304551042982835807\n",
+  "stdout_sha256": "e6d27352c4eb9ed4866bde26c470d5ddaffd8dca9af08f0f8badb6980d394530",
+  "timing_method": "monotonic wall around executable process; includes process startup/loader, excludes correctness comparison"
+}

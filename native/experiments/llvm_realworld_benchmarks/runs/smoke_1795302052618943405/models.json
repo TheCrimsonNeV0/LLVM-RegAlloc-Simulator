@@ -1,0 +1,192 @@
+[
+  {
+    "category": "standalone correctness example (not public application evidence)",
+    "code": {
+      "executable_bytes": 19576,
+      "executable_code_bytes": 3392,
+      "executable_code_sha256": "e19067a2a440a36b83a7059a6cf2e62dad46bc1c1bfb0463beddd3bd9ad7e502",
+      "executable_sha256": "cdcd1ead21fed20c488f24c7f1f7a40dc11da0e25be86896553dadeb50e7af35",
+      "machine_instructions": 866
+    },
+    "configure": {
+      "command": [
+        "cmake",
+        "-G",
+        "Ninja",
+        "-S",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/source-project",
+        "-B",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+        "-DCMAKE_CXX_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+        "-DCMAKE_CXX_COMPILER_ARG1=--driver-mode=g++",
+        "-DCMAKE_CXX_STANDARD=17",
+        "-DCMAKE_C_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_CXX_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_C_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/launcher.json;--",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/launcher.json;--"
+      ],
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "wall_seconds": 0.2555491640086984
+    },
+    "id": "example_c_greedy",
+    "kind": "sources",
+    "policy": "greedy",
+    "preflight_build_status": "passed",
+    "preflight_coverage": {
+      "functions": 0,
+      "searching_functions": 0,
+      "status": "stock"
+    },
+    "preflight_status": "passed",
+    "status": "complete",
+    "workload": "example_c"
+  },
+  {
+    "category": "standalone correctness example (not public application evidence)",
+    "code": {
+      "executable_bytes": 19600,
+      "executable_code_bytes": 3392,
+      "executable_code_sha256": "e19067a2a440a36b83a7059a6cf2e62dad46bc1c1bfb0463beddd3bd9ad7e502",
+      "executable_sha256": "8fb2e7c392a7f9f331fb8ca29b172253323900faa0d679f064cfa1f8b03392ad",
+      "machine_instructions": 866
+    },
+    "configure": {
+      "command": [
+        "cmake",
+        "-G",
+        "Ninja",
+        "-S",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_conflict_max_d1_w2/source-project",
+        "-B",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_conflict_max_d1_w2/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER=${CHECKOUT}/build/llvm-release/bin/clang",
+        "-DCMAKE_CXX_COMPILER=${CHECKOUT}/build/llvm-release/bin/clang",
+        "-DCMAKE_CXX_COMPILER_ARG1=--driver-mode=g++",
+        "-DCMAKE_CXX_STANDARD=17",
+        "-DCMAKE_C_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_CXX_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_C_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_conflict_max_d1_w2/launcher.json;--",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_conflict_max_d1_w2/launcher.json;--"
+      ],
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "wall_seconds": 0.25331342199933715
+    },
+    "id": "example_c_conflict_max_d1_w2",
+    "kind": "sources",
+    "policy": "conflict_max_d1_w2",
+    "preflight_build_status": "passed",
+    "preflight_coverage": {
+      "eligible_functions": 2,
+      "functions": 2,
+      "searching_functions": 0,
+      "status": "hybrid"
+    },
+    "preflight_status": "passed",
+    "status": "complete",
+    "workload": "example_c"
+  },
+  {
+    "category": "standalone C++ graph/CMake correctness example",
+    "code": {
+      "executable_bytes": 19744,
+      "executable_code_bytes": 1829,
+      "executable_code_sha256": "8c6940ba045501c21e6b8e28cf90e981f87c481ee6a74f77c85b089c83865ba9",
+      "executable_sha256": "a16984d76f3801a340ff257ed28b4e093fa81bdd26739759922bd5f135f62c59",
+      "machine_instructions": 457
+    },
+    "configure": {
+      "command": [
+        "cmake",
+        "-G",
+        "Ninja",
+        "-S",
+        "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/cpp",
+        "-B",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_greedy/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+        "-DCMAKE_CXX_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+        "-DCMAKE_CXX_COMPILER_ARG1=--driver-mode=g++",
+        "-DCMAKE_CXX_STANDARD=17",
+        "-DCMAKE_C_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_CXX_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_C_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_greedy/launcher.json;--",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_greedy/launcher.json;--"
+      ],
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "CMake Warning:\n  Manually-specified variables were not used by the project:\n\n    CMAKE_C_COMPILER\n    CMAKE_C_FLAGS\n\n\n",
+      "wall_seconds": 0.1599579190078657
+    },
+    "id": "example_cpp_greedy",
+    "kind": "cmake",
+    "policy": "greedy",
+    "preflight_build_status": "passed",
+    "preflight_coverage": {
+      "functions": 0,
+      "searching_functions": 0,
+      "status": "stock"
+    },
+    "preflight_status": "passed",
+    "status": "complete",
+    "workload": "example_cpp"
+  },
+  {
+    "category": "standalone C++ graph/CMake correctness example",
+    "code": {
+      "executable_bytes": 19768,
+      "executable_code_bytes": 1831,
+      "executable_code_sha256": "efcd821bbf1a9d860a9ced7ea8b8ce7701e32dba28c8892a92b6724d23cd868b",
+      "executable_sha256": "f2e7c339210ebb7c11cd61f59b88c7456327bdcf4d0d75c987816f8afce8e85f",
+      "machine_instructions": 457
+    },
+    "configure": {
+      "command": [
+        "cmake",
+        "-G",
+        "Ninja",
+        "-S",
+        "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/cpp",
+        "-B",
+        "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_conflict_max_d1_w2/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER=${CHECKOUT}/build/llvm-release/bin/clang",
+        "-DCMAKE_CXX_COMPILER=${CHECKOUT}/build/llvm-release/bin/clang",
+        "-DCMAKE_CXX_COMPILER_ARG1=--driver-mode=g++",
+        "-DCMAKE_CXX_STANDARD=17",
+        "-DCMAKE_C_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_CXX_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+        "-DCMAKE_C_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_conflict_max_d1_w2/launcher.json;--",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/realworld-runs/1795302052618943405/example_cpp_conflict_max_d1_w2/launcher.json;--"
+      ],
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "CMake Warning:\n  Manually-specified variables were not used by the project:\n\n    CMAKE_C_COMPILER\n    CMAKE_C_FLAGS\n\n\n",
+      "wall_seconds": 0.16667286200390663
+    },
+    "id": "example_cpp_conflict_max_d1_w2",
+    "kind": "cmake",
+    "policy": "conflict_max_d1_w2",
+    "preflight_build_status": "passed",
+    "preflight_coverage": {
+      "eligible_functions": 1,
+      "functions": 1,
+      "searching_functions": 1,
+      "status": "hybrid"
+    },
+    "preflight_status": "passed",
+    "status": "complete",
+    "workload": "example_cpp"
+  }
+]

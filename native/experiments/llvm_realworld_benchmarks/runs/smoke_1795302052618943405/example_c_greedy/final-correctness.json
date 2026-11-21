@@ -1,0 +1,13 @@
+{
+  "command": [
+    "${CHECKOUT}/build/realworld-runs/1795302052618943405/example_c_greedy/build/e4_app",
+    "200000"
+  ],
+  "returncode": 0,
+  "runtime_seconds": 0.043127076,
+  "status": "passed",
+  "stderr_preview": "",
+  "stdout_preview": "16705768569700577036\n",
+  "stdout_sha256": "e32841994322408fa53acc33d8b83a76094810f0c06778813d3c19c2534f71fb",
+  "timing_method": "monotonic wall around executable process; includes process startup/loader, excludes correctness comparison"
+}

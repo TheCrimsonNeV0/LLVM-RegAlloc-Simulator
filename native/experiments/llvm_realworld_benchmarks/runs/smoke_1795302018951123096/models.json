@@ -1,0 +1,11 @@
+[
+  {
+    "category": "standalone correctness example (not public application evidence)",
+    "id": "example_c_greedy",
+    "kind": "sources",
+    "policy": "greedy",
+    "preflight_status": "pending",
+    "status": "pending",
+    "workload": "example_c"
+  }
+]

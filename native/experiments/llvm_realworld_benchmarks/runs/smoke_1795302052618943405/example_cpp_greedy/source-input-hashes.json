@@ -1,0 +1,14 @@
+[
+  {
+    "path": "CMakeLists.txt",
+    "sha256": "9651cf395e2f65e25e45307da0302835f1a2fc6ceced3c72188345d54a8501e3"
+  },
+  {
+    "path": "expected.out",
+    "sha256": "e6d27352c4eb9ed4866bde26c470d5ddaffd8dca9af08f0f8badb6980d394530"
+  },
+  {
+    "path": "main.cpp",
+    "sha256": "590a2af32cc5026adc506813b433c6ed83e61e838bb631abcb7418ae663b65e4"
+  }
+]

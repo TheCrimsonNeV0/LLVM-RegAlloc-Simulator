@@ -1,0 +1,18 @@
+[
+  {
+    "path": "expected.out",
+    "sha256": "e32841994322408fa53acc33d8b83a76094810f0c06778813d3c19c2534f71fb"
+  },
+  {
+    "path": "kernel.c",
+    "sha256": "83471d1eed48217fc519274bf3b187ca2d9ed39030971a709353402f4ea7e314"
+  },
+  {
+    "path": "kernel.h",
+    "sha256": "1d43b8dc156ed357d91915dc5c816c712651c5aaead2c103c3509d8ff87f920f"
+  },
+  {
+    "path": "main.c",
+    "sha256": "2a85ca42eee7e0cef57317cddbad2d613e13e61905f5dd8c1c16dc92664026b8"
+  }
+]

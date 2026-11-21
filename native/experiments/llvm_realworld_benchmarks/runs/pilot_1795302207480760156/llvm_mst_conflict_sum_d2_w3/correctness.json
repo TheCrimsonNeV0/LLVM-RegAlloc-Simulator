@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_mst_conflict_sum_d2_w3/verify/lit.json",
+    "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 0.019,
+        "hash": "a5ee1013df9436758657ea3a2eeca6e9"
+      },
+      "name": "test-suite :: MultiSource/Benchmarks/Olden/mst/mst.test"
+    }
+  ],
+  "output_sha256": {
+    "mst.test.out": "e1ec306bc51c83d5c42d5ee3e6d7d589890f6bb90757a4236b9d95d5dc4b2b39"
+  },
+  "returncode": 0,
+  "runtime_seconds": 0.0231,
+  "status": "passed",
+  "system_seconds": 0.004,
+  "test_definition": "RUN: cd %S ; %S/mst 1000\nVERIFY: %b/fpcmp-target %o %S/mst.reference_output\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/Output/mst.test.time",
+      "real": 0.0231,
+      "sys": 0.004,
+      "user": 0.019
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 0.019,
+  "verification_wall_seconds": 0.13204774699988775
+}

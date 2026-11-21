@@ -22,6 +22,7 @@ retained. Deeper/wider search does not consistently improve executable runtime.
 | Experiment 1 | Target-aware whole-function LLVM allocator; limitations/fallbacks retained | [Report](native/experiments/llvm_auto_registers/REPORT.md) |
 | Experiment 2 | Chess inside LLVM Greedy's native allocation lifecycle; Budgeted vs Forced | [Report](native/experiments/llvm_hybrid_search/REPORT.md), [architecture](native/experiments/llvm_hybrid_search/ARCHITECTURE.md) |
 | Experiment 3 | Forced Conflict/Sum and Conflict/Max, depths 1/2/3, widths 1/2/3/5, q=2 | [Report](native/experiments/llvm_depth_width_ablation/REPORT.md), [reproduction guide](native/experiments/llvm_depth_width_ablation/README.md) |
+| Experiment 4 | Trusted standalone C/C++, pinned public LLVM test-suite pilot, optional baseline profiling | [Report](native/experiments/llvm_realworld_benchmarks/REPORT.md), [clean-clone reproduction](native/experiments/llvm_realworld_benchmarks/README.md), [external-input limitations](native/experiments/llvm_realworld_benchmarks/EXTERNAL.md) |
 
 `native/hybrid/` contains the hybrid search policy and standalone C++ tests.
 `native/experiments/llvm_hybrid_search/llvm-21.1.0-hybrid.patch` is the preserved
@@ -29,6 +30,14 @@ checked LLVM patch. Experiment 3's `tools/`, `study.json`, `datasets/`, and
 `publication/` hold orchestration, the configurable matrix, immutable portable
 observations, and publication figures. `build/` and virtual environments are
 ignored: no LLVM build tree or prebuilt compiler is distributed in Git.
+
+Experiment 4 lives on `codex/llvm-realworld-hot-functions`. Its three public pilot
+benchmarks passed all twelve allocator configurations. Six runtime rounds are
+exploratory; two inputs run for only milliseconds, and this pilot does not
+establish a real-application speedup. Raw observations and regenerable figures
+are tracked. Hot-function profiling is unavailable on the measured host because
+perf access is denied. The Experiment 4 guide provides its own build/smoke/pilot
+commands; the commands below continue to describe the preserved Experiment 3.
 
 ## Clone and install dependencies
 

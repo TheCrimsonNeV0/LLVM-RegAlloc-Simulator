@@ -1,0 +1,62 @@
+[
+  {
+    "chess_bytes": 38,
+    "chess_instructions": 14,
+    "code_equal": true,
+    "greedy_bytes": 38,
+    "greedy_instructions": 14,
+    "policy": "conflict_max_d1_w2",
+    "source": "??:?",
+    "status": "matched_unique_symbol",
+    "symbol": "_start",
+    "workload": "example_c"
+  },
+  {
+    "chess_bytes": 102,
+    "chess_instructions": 35,
+    "code_equal": true,
+    "greedy_bytes": 102,
+    "greedy_instructions": 35,
+    "policy": "conflict_max_d1_w2",
+    "source": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/c/main.c:4",
+    "status": "matched_unique_symbol",
+    "symbol": "main",
+    "workload": "example_c"
+  },
+  {
+    "chess_bytes": 2944,
+    "chess_instructions": 748,
+    "code_equal": true,
+    "greedy_bytes": 2944,
+    "greedy_instructions": 748,
+    "policy": "conflict_max_d1_w2",
+    "source": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/c/kernel.c:2",
+    "status": "matched_unique_symbol",
+    "symbol": "mix_values",
+    "workload": "example_c"
+  },
+  {
+    "chess_bytes": 38,
+    "chess_instructions": 14,
+    "code_equal": true,
+    "greedy_bytes": 38,
+    "greedy_instructions": 14,
+    "policy": "conflict_max_d1_w2",
+    "source": "??:?",
+    "status": "matched_unique_symbol",
+    "symbol": "_start",
+    "workload": "example_cpp"
+  },
+  {
+    "chess_bytes": 1463,
+    "chess_instructions": 368,
+    "code_equal": false,
+    "greedy_bytes": 1461,
+    "greedy_instructions": 368,
+    "policy": "conflict_max_d1_w2",
+    "source": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/cpp/main.cpp:14",
+    "status": "matched_unique_symbol",
+    "symbol": "main",
+    "workload": "example_cpp"
+  }
+]

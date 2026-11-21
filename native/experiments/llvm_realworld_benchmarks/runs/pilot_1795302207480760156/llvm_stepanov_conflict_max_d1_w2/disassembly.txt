@@ -1,0 +1,1395 @@
+
+${CHECKOUT}/build/realworld-runs/1795302207480760156/llvm_stepanov_conflict_max_d1_w2/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2:	file format elf64-x86-64
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:      	endbr64
+    1004:      	subq	$0x8, %rsp
+    1008:      	movq	0x3fc9(%rip), %rax      # 0x4fd8 <puts@GLIBC_2.2.5+0x4fd8>
+    100f:      	testq	%rax, %rax
+    1012:      	je	0x1016 <_init+0x16>
+    1014:      	callq	*%rax
+    1016:      	addq	$0x8, %rsp
+    101a:      	retq
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:      	pushq	0x3fca(%rip)            # 0x4ff0 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:      	jmpq	*0x3fcc(%rip)           # 0x4ff8 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:      	nopl	(%rax)
+
+0000000000001030 <printf@plt>:
+    1030:      	jmpq	*0x3fca(%rip)           # 0x5000 <_GLOBAL_OFFSET_TABLE_+0x18>
+    1036:      	pushq	$0x0
+    103b:      	jmp	0x1020 <.plt>
+
+0000000000001040 <clock@plt>:
+    1040:      	jmpq	*0x3fc2(%rip)           # 0x5008 <_GLOBAL_OFFSET_TABLE_+0x20>
+    1046:      	pushq	$0x1
+    104b:      	jmp	0x1020 <.plt>
+
+0000000000001050 <log@plt>:
+    1050:      	jmpq	*0x3fba(%rip)           # 0x5010 <_GLOBAL_OFFSET_TABLE_+0x28>
+    1056:      	pushq	$0x2
+    105b:      	jmp	0x1020 <.plt>
+
+0000000000001060 <puts@plt>:
+    1060:      	jmpq	*0x3fb2(%rip)           # 0x5018 <_GLOBAL_OFFSET_TABLE_+0x30>
+    1066:      	pushq	$0x3
+    106b:      	jmp	0x1020 <.plt>
+
+0000000000001070 <exp@plt>:
+    1070:      	jmpq	*0x3faa(%rip)           # 0x5020 <_GLOBAL_OFFSET_TABLE_+0x38>
+    1076:      	pushq	$0x4
+    107b:      	jmp	0x1020 <.plt>
+
+0000000000001080 <__isoc23_strtol@plt>:
+    1080:      	jmpq	*0x3fa2(%rip)           # 0x5028 <_GLOBAL_OFFSET_TABLE_+0x40>
+    1086:      	pushq	$0x5
+    108b:      	jmp	0x1020 <.plt>
+
+Disassembly of section .plt.got:
+
+0000000000001090 <__cxa_finalize@plt>:
+    1090:      	jmpq	*0x3f2a(%rip)           # 0x4fc0 <puts@GLIBC_2.2.5+0x4fc0>
+    1096:      	nop
+
+Disassembly of section .text:
+
+00000000000010a0 <_start>:
+    10a0:      	endbr64
+    10a4:      	xorl	%ebp, %ebp
+    10a6:      	movq	%rdx, %r9
+    10a9:      	popq	%rsi
+    10aa:      	movq	%rsp, %rdx
+    10ad:      	andq	$-0x10, %rsp
+    10b1:      	pushq	%rax
+    10b2:      	pushq	%rsp
+    10b3:      	xorl	%r8d, %r8d
+    10b6:      	xorl	%ecx, %ecx
+    10b8:      	leaq	0x4f1(%rip), %rdi       # 0x15b0 <main>
+    10bf:      	callq	*0x3f03(%rip)           # 0x4fc8 <puts@GLIBC_2.2.5+0x4fc8>
+    10c5:      	hlt
+    10c6:      	nopw	%cs:(%rax,%rax)
+
+00000000000010d0 <deregister_tm_clones>:
+    10d0:      	leaq	0x4031(%rip), %rdi      # 0x5108 <_edata>
+    10d7:      	leaq	0x402a(%rip), %rax      # 0x5108 <_edata>
+    10de:      	cmpq	%rdi, %rax
+    10e1:      	je	0x10f8 <deregister_tm_clones+0x28>
+    10e3:      	movq	0x3ee6(%rip), %rax      # 0x4fd0 <puts@GLIBC_2.2.5+0x4fd0>
+    10ea:      	testq	%rax, %rax
+    10ed:      	je	0x10f8 <deregister_tm_clones+0x28>
+    10ef:      	jmpq	*%rax
+    10f1:      	nopl	(%rax)
+    10f8:      	retq
+    10f9:      	nopl	(%rax)
+
+0000000000001100 <register_tm_clones>:
+    1100:      	leaq	0x4001(%rip), %rdi      # 0x5108 <_edata>
+    1107:      	leaq	0x3ffa(%rip), %rsi      # 0x5108 <_edata>
+    110e:      	subq	%rdi, %rsi
+    1111:      	movq	%rsi, %rax
+    1114:      	shrq	$0x3f, %rsi
+    1118:      	sarq	$0x3, %rax
+    111c:      	addq	%rax, %rsi
+    111f:      	sarq	%rsi
+    1122:      	je	0x1138 <register_tm_clones+0x38>
+    1124:      	movq	0x3eb5(%rip), %rax      # 0x4fe0 <puts@GLIBC_2.2.5+0x4fe0>
+    112b:      	testq	%rax, %rax
+    112e:      	je	0x1138 <register_tm_clones+0x38>
+    1130:      	jmpq	*%rax
+    1132:      	nopw	(%rax,%rax)
+    1138:      	retq
+    1139:      	nopl	(%rax)
+
+0000000000001140 <__do_global_dtors_aux>:
+    1140:      	endbr64
+    1144:      	cmpb	$0x0, 0x3fc5(%rip)      # 0x5110 <completed.0>
+    114b:      	jne	0x1178 <__do_global_dtors_aux+0x38>
+    114d:      	pushq	%rbp
+    114e:      	cmpq	$0x0, 0x3e6a(%rip)      # 0x4fc0 <puts@GLIBC_2.2.5+0x4fc0>
+    1156:      	movq	%rsp, %rbp
+    1159:      	je	0x1167 <__do_global_dtors_aux+0x27>
+    115b:      	movq	0x3ed6(%rip), %rdi      # 0x5038 <__dso_handle>
+    1162:      	callq	0x1090 <__cxa_finalize@plt>
+    1167:      	callq	0x10d0 <deregister_tm_clones>
+    116c:      	movb	$0x1, 0x3f9d(%rip)      # 0x5110 <completed.0>
+    1173:      	popq	%rbp
+    1174:      	retq
+    1175:      	nopl	(%rax)
+    1178:      	retq
+    1179:      	nopl	(%rax)
+
+0000000000001180 <frame_dummy>:
+    1180:      	endbr64
+    1184:      	jmp	0x1100 <register_tm_clones>
+    1189:      	nopl	(%rax)
+
+0000000000001190 <_Z9summarizev>:
+    1190:      	pushq	%r15
+    1192:      	pushq	%r14
+    1194:      	pushq	%rbx
+    1195:      	subq	$0x40, %rsp
+    1199:      	leaq	0x1f3a(%rip), %rdi      # 0x30da <_IO_stdin_used+0xda>
+    11a0:      	callq	0x1060 <puts@plt>
+    11a5:      	leaq	0x1f5e(%rip), %rdi      # 0x310a <_IO_stdin_used+0x10a>
+    11ac:      	callq	0x1060 <puts@plt>
+    11b1:      	movl	0x3f69(%rip), %eax      # 0x5120 <current_test>
+    11b7:      	vxorpd	%xmm3, %xmm3, %xmm3
+    11bb:      	testl	%eax, %eax
+    11bd:      	jle	0x1334 <_Z9summarizev+0x1a4>
+    11c3:      	vcvtsi2sdl	0x3e75(%rip), %xmm15, %xmm0 # 0x5040 <iterations>
+    11cb:      	vmulsd	0x1e35(%rip), %xmm0, %xmm0 # 0x3008 <_IO_stdin_used+0x8>
+    11d3:      	vdivsd	0x1e35(%rip), %xmm0, %xmm1 # 0x3010 <_IO_stdin_used+0x10>
+    11db:      	leaq	0x3f4e(%rip), %r15      # 0x5130 <result_times>
+    11e2:      	xorl	%ebx, %ebx
+    11e4:      	leaq	0x1e4d(%rip), %r14      # 0x3038 <_IO_stdin_used+0x38>
+    11eb:      	vmovsd	%xmm1, 0x18(%rsp)
+    11f1:      	nopw	%cs:(%rax,%rax)
+    1200:      	vmovsd	(%r15), %xmm2
+    1205:      	vmovsd	0x1e0b(%rip), %xmm3     # 0x3018 <_IO_stdin_used+0x18>
+    120d:      	vmulsd	%xmm3, %xmm2, %xmm0
+    1211:      	vdivsd	%xmm2, %xmm1, %xmm1
+    1215:      	vmulsd	%xmm3, %xmm1, %xmm1
+    1219:      	vdivsd	0x3f0f(%rip), %xmm2, %xmm2 # 0x5130 <result_times>
+    1221:      	vmulsd	%xmm3, %xmm2, %xmm2
+    1225:      	movq	%r14, %rdi
+    1228:      	movl	%ebx, %esi
+    122a:      	movb	$0x3, %al
+    122c:      	callq	0x1030 <printf@plt>
+    1231:      	vmovsd	0x18(%rsp), %xmm1
+    1237:      	incq	%rbx
+    123a:      	movslq	0x3edf(%rip), %rax      # 0x5120 <current_test>
+    1241:      	addq	$0x8, %r15
+    1245:      	cmpq	%rax, %rbx
+    1248:      	jl	0x1200 <_Z9summarizev+0x70>
+    124a:      	vxorpd	%xmm2, %xmm2, %xmm2
+    124e:      	vxorpd	%xmm0, %xmm0, %xmm0
+    1252:      	vmovsd	%xmm0, 0x8(%rsp)
+    1258:      	testl	%eax, %eax
+    125a:      	vxorpd	%xmm3, %xmm3, %xmm3
+    125e:      	jle	0x1342 <_Z9summarizev+0x1b2>
+    1264:      	leaq	0x3ec5(%rip), %rbx      # 0x5130 <result_times>
+    126b:      	vmovsd	0x3ebd(%rip), %xmm1     # 0x5130 <result_times>
+    1273:      	vmovsd	%xmm1, 0x30(%rsp)
+    1279:      	xorl	%r14d, %r14d
+    127c:      	vxorpd	%xmm1, %xmm1, %xmm1
+    1280:      	vmovsd	%xmm1, 0x8(%rsp)
+    1286:      	vmovsd	%xmm1, 0x28(%rsp)
+    128c:      	nopl	(%rax)
+    1290:      	vmovsd	%xmm0, 0x10(%rsp)
+    1296:      	vmovsd	(%rbx), %xmm0
+    129a:      	vmovsd	%xmm0, 0x20(%rsp)
+    12a0:      	vaddsd	%xmm0, %xmm2, %xmm2
+    12a4:      	vmovsd	%xmm2, 0x38(%rsp)
+    12aa:      	callq	0x1050 <log@plt>
+    12af:      	vmovsd	0x28(%rsp), %xmm1
+    12b5:      	vaddsd	%xmm0, %xmm1, %xmm1
+    12b9:      	vmovsd	%xmm1, 0x28(%rsp)
+    12bf:      	vmovsd	0x18(%rsp), %xmm0
+    12c5:      	vdivsd	0x20(%rsp), %xmm0, %xmm0
+    12cb:      	callq	0x1050 <log@plt>
+    12d0:      	vmovsd	0x8(%rsp), %xmm1
+    12d6:      	vaddsd	%xmm0, %xmm1, %xmm1
+    12da:      	vmovsd	%xmm1, 0x8(%rsp)
+    12e0:      	vmovsd	0x20(%rsp), %xmm0
+    12e6:      	vdivsd	0x30(%rsp), %xmm0, %xmm0
+    12ec:      	callq	0x1050 <log@plt>
+    12f1:      	vmovsd	0x38(%rsp), %xmm2
+    12f7:      	vmovsd	0x10(%rsp), %xmm1
+    12fd:      	vaddsd	%xmm0, %xmm1, %xmm1
+    1301:      	vmovsd	%xmm1, 0x10(%rsp)
+    1307:      	vmovsd	0x10(%rsp), %xmm0
+    130d:      	incq	%r14
+    1310:      	movslq	0x3e09(%rip), %rax      # 0x5120 <current_test>
+    1317:      	addq	$0x8, %rbx
+    131b:      	cmpq	%rax, %r14
+    131e:      	jl	0x1290 <_Z9summarizev+0x100>
+    1324:      	vmulsd	0x1cec(%rip), %xmm2, %xmm2 # 0x3018 <_IO_stdin_used+0x18>
+    132c:      	vmovsd	0x28(%rsp), %xmm3
+    1332:      	jmp	0x1342 <_Z9summarizev+0x1b2>
+    1334:      	vxorpd	%xmm2, %xmm2, %xmm2
+    1338:      	vxorpd	%xmm0, %xmm0, %xmm0
+    133c:      	vmovsd	%xmm0, 0x8(%rsp)
+    1342:      	vmovsd	%xmm0, 0x10(%rsp)
+    1348:      	vmovsd	%xmm2, 0x20(%rsp)
+    134e:      	vcvtsi2sd	%eax, %xmm15, %xmm0
+    1352:      	vdivsd	%xmm0, %xmm3, %xmm0
+    1356:      	callq	0x1070 <exp@plt>
+    135b:      	vmulsd	0x1cb5(%rip), %xmm0, %xmm0 # 0x3018 <_IO_stdin_used+0x18>
+    1363:      	vmovsd	%xmm0, 0x18(%rsp)
+    1369:      	vcvtsi2sdl	0x3daf(%rip), %xmm15, %xmm1 # 0x5120 <current_test>
+    1371:      	vmovsd	0x8(%rsp), %xmm0
+    1377:      	vdivsd	%xmm1, %xmm0, %xmm0
+    137b:      	callq	0x1070 <exp@plt>
+    1380:      	vmulsd	0x1c90(%rip), %xmm0, %xmm0 # 0x3018 <_IO_stdin_used+0x18>
+    1388:      	vmovsd	%xmm0, 0x8(%rsp)
+    138e:      	vcvtsi2sdl	0x3d8a(%rip), %xmm15, %xmm1 # 0x5120 <current_test>
+    1396:      	vmovsd	0x10(%rsp), %xmm0
+    139c:      	vdivsd	%xmm1, %xmm0, %xmm0
+    13a0:      	callq	0x1070 <exp@plt>
+    13a5:      	vmulsd	0x1c6b(%rip), %xmm0, %xmm2 # 0x3018 <_IO_stdin_used+0x18>
+    13ad:      	leaq	0x1caf(%rip), %rdi      # 0x3063 <_IO_stdin_used+0x63>
+    13b4:      	vmovsd	0x18(%rsp), %xmm0
+    13ba:      	vmovsd	0x8(%rsp), %xmm1
+    13c0:      	movb	$0x3, %al
+    13c2:      	callq	0x1030 <printf@plt>
+    13c7:      	leaq	0x1cbf(%rip), %rdi      # 0x308d <_IO_stdin_used+0x8d>
+    13ce:      	vmovsd	0x20(%rsp), %xmm0
+    13d4:      	movb	$0x1, %al
+    13d6:      	callq	0x1030 <printf@plt>
+    13db:      	vcvtsi2sdl	0x3d3d(%rip), %xmm15, %xmm1 # 0x5120 <current_test>
+    13e3:      	vmovsd	0x10(%rsp), %xmm0
+    13e9:      	vdivsd	%xmm1, %xmm0, %xmm0
+    13ed:      	callq	0x1070 <exp@plt>
+    13f2:      	vmulsd	0x1c1e(%rip), %xmm0, %xmm0 # 0x3018 <_IO_stdin_used+0x18>
+    13fa:      	leaq	0x1cac(%rip), %rdi      # 0x30ad <_IO_stdin_used+0xad>
+    1401:      	movb	$0x1, %al
+    1403:      	addq	$0x40, %rsp
+    1407:      	popq	%rbx
+    1408:      	popq	%r14
+    140a:      	popq	%r15
+    140c:      	jmp	0x1030 <printf@plt>
+    1411:      	nopw	%cs:(%rax,%rax)
+
+0000000000001420 <_Z5test0PdS_>:
+    1420:      	pushq	%rbp
+    1421:      	pushq	%r15
+    1423:      	pushq	%r14
+    1425:      	pushq	%r13
+    1427:      	pushq	%r12
+    1429:      	pushq	%rbx
+    142a:      	pushq	%rax
+    142b:      	movq	%rsi, %rbx
+    142e:      	movq	%rdi, %r14
+    1431:      	callq	0x1040 <clock@plt>
+    1436:      	movq	%rax, 0x3d93(%rip)      # 0x51d0 <start_time>
+    143d:      	movl	0x3bfd(%rip), %eax      # 0x5040 <iterations>
+    1443:      	testl	%eax, %eax
+    1445:      	jle	0x155a <_Z5test0PdS_+0x13a>
+    144b:      	subq	%r14, %rbx
+    144e:      	sarq	$0x3, %rbx
+    1452:      	testq	%rbx, %rbx
+    1455:      	jle	0x1528 <_Z5test0PdS_+0x108>
+    145b:      	movl	%ebx, %r12d
+    145e:      	andl	$0x7, %r12d
+    1462:      	movabsq	$0x7ffffffffffffff8, %r13 # imm = 0x7FFFFFFFFFFFFFF8
+    146c:      	andq	%rbx, %r13
+    146f:      	leaq	0x1c54(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1476:      	xorl	%ebp, %ebp
+    1478:      	jmp	0x148a <_Z5test0PdS_+0x6a>
+    147a:      	nopw	(%rax,%rax)
+    1480:      	incl	%ebp
+    1482:      	cmpl	%eax, %ebp
+    1484:      	jge	0x155a <_Z5test0PdS_+0x13a>
+    148a:      	vxorpd	%xmm0, %xmm0, %xmm0
+    148e:      	xorl	%ecx, %ecx
+    1490:      	cmpq	$0x8, %rbx
+    1494:      	jb	0x14e0 <_Z5test0PdS_+0xc0>
+    1496:      	nopw	%cs:(%rax,%rax)
+    14a0:      	vaddsd	(%r14,%rcx,8), %xmm0, %xmm0
+    14a6:      	vaddsd	0x8(%r14,%rcx,8), %xmm0, %xmm0
+    14ad:      	vaddsd	0x10(%r14,%rcx,8), %xmm0, %xmm0
+    14b4:      	vaddsd	0x18(%r14,%rcx,8), %xmm0, %xmm0
+    14bb:      	vaddsd	0x20(%r14,%rcx,8), %xmm0, %xmm0
+    14c2:      	vaddsd	0x28(%r14,%rcx,8), %xmm0, %xmm0
+    14c9:      	vaddsd	0x30(%r14,%rcx,8), %xmm0, %xmm0
+    14d0:      	vaddsd	0x38(%r14,%rcx,8), %xmm0, %xmm0
+    14d7:      	addq	$0x8, %rcx
+    14db:      	cmpq	%rcx, %r13
+    14de:      	jne	0x14a0 <_Z5test0PdS_+0x80>
+    14e0:      	testq	%r12, %r12
+    14e3:      	je	0x14fd <_Z5test0PdS_+0xdd>
+    14e5:      	leaq	(%r14,%rcx,8), %rcx
+    14e9:      	xorl	%edx, %edx
+    14eb:      	nopl	(%rax,%rax)
+    14f0:      	vaddsd	(%rcx,%rdx,8), %xmm0, %xmm0
+    14f5:      	incq	%rdx
+    14f8:      	cmpq	%rdx, %r12
+    14fb:      	jne	0x14f0 <_Z5test0PdS_+0xd0>
+    14fd:      	vucomisd	0x1b1b(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1505:      	jne	0x150d <_Z5test0PdS_+0xed>
+    1507:      	jnp	0x1480 <_Z5test0PdS_+0x60>
+    150d:      	movl	0x3c0d(%rip), %esi      # 0x5120 <current_test>
+    1513:      	movq	%r15, %rdi
+    1516:      	xorl	%eax, %eax
+    1518:      	callq	0x1030 <printf@plt>
+    151d:      	movl	0x3b1d(%rip), %eax      # 0x5040 <iterations>
+    1523:      	jmp	0x1480 <_Z5test0PdS_+0x60>
+    1528:      	leaq	0x1b9b(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    152f:      	xorl	%ebp, %ebp
+    1531:      	nopw	%cs:(%rax,%rax)
+    1540:      	movl	0x3bda(%rip), %esi      # 0x5120 <current_test>
+    1546:      	movq	%rbx, %rdi
+    1549:      	xorl	%eax, %eax
+    154b:      	callq	0x1030 <printf@plt>
+    1550:      	incl	%ebp
+    1552:      	cmpl	0x3ae8(%rip), %ebp      # 0x5040 <iterations>
+    1558:      	jl	0x1540 <_Z5test0PdS_+0x120>
+    155a:      	callq	0x1040 <clock@plt>
+    155f:      	movq	%rax, 0x3c72(%rip)      # 0x51d8 <end_time>
+    1566:      	subq	0x3c63(%rip), %rax      # 0x51d0 <start_time>
+    156d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1572:      	vdivsd	0x1a96(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    157a:      	vaddsd	0x1aa6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1582:      	movslq	0x3b97(%rip), %rax      # 0x5120 <current_test>
+    1589:      	leal	0x1(%rax), %ecx
+    158c:      	movl	%ecx, 0x3b8e(%rip)      # 0x5120 <current_test>
+    1592:      	leaq	0x3b97(%rip), %rcx      # 0x5130 <result_times>
+    1599:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    159e:      	addq	$0x8, %rsp
+    15a2:      	popq	%rbx
+    15a3:      	popq	%r12
+    15a5:      	popq	%r13
+    15a7:      	popq	%r14
+    15a9:      	popq	%r15
+    15ab:      	popq	%rbp
+    15ac:      	retq
+    15ad:      	nopl	(%rax)
+
+00000000000015b0 <main>:
+    15b0:      	pushq	%rax
+    15b1:      	cmpl	$0x2, %edi
+    15b4:      	jl	0x15cc <main+0x1c>
+    15b6:      	movq	0x8(%rsi), %rdi
+    15ba:      	xorl	%esi, %esi
+    15bc:      	movl	$0xa, %edx
+    15c1:      	callq	0x1080 <__isoc23_strtol@plt>
+    15c6:      	movl	%eax, 0x3a74(%rip)      # 0x5040 <iterations>
+    15cc:      	movq	0x3a75(%rip), %rdi      # 0x5048 <dpb>
+    15d3:      	movq	0x3a76(%rip), %rsi      # 0x5050 <dpe>
+    15da:      	cmpq	%rsi, %rdi
+    15dd:      	je	0x16bc <main+0x10c>
+    15e3:      	movq	%rsi, %rdx
+    15e6:      	subq	%rdi, %rdx
+    15e9:      	addq	$-0x8, %rdx
+    15ed:      	movq	%rdi, %r8
+    15f0:      	cmpq	$0x18, %rdx
+    15f4:      	jb	0x1699 <main+0xe9>
+    15fa:      	movq	%rdx, %rax
+    15fd:      	shrq	$0x3, %rax
+    1601:      	incq	%rax
+    1604:      	movabsq	$0x3ffffffffffffff0, %rcx # imm = 0x3FFFFFFFFFFFFFF0
+    160e:      	cmpq	$0x78, %rdx
+    1612:      	jae	0x1618 <main+0x68>
+    1614:      	xorl	%edx, %edx
+    1616:      	jmp	0x165d <main+0xad>
+    1618:      	movq	%rax, %rdx
+    161b:      	andq	%rcx, %rdx
+    161e:      	xorl	%r8d, %r8d
+    1621:      	vbroadcastsd	0x1a06(%rip), %ymm0 # 0x3030 <_IO_stdin_used+0x30>
+    162a:      	nopw	(%rax,%rax)
+    1630:      	vmovups	%ymm0, (%rdi,%r8,8)
+    1636:      	vmovups	%ymm0, 0x20(%rdi,%r8,8)
+    163d:      	vmovups	%ymm0, 0x40(%rdi,%r8,8)
+    1644:      	vmovups	%ymm0, 0x60(%rdi,%r8,8)
+    164b:      	addq	$0x10, %r8
+    164f:      	cmpq	%r8, %rdx
+    1652:      	jne	0x1630 <main+0x80>
+    1654:      	cmpq	%rdx, %rax
+    1657:      	je	0x16bc <main+0x10c>
+    1659:      	testb	$0xc, %al
+    165b:      	je	0x1695 <main+0xe5>
+    165d:      	addq	$0xc, %rcx
+    1661:      	andq	%rax, %rcx
+    1664:      	leaq	(%rdi,%rcx,8), %r8
+    1668:      	vbroadcastsd	0x19bf(%rip), %ymm0 # 0x3030 <_IO_stdin_used+0x30>
+    1671:      	nopw	%cs:(%rax,%rax)
+    1680:      	vmovups	%ymm0, (%rdi,%rdx,8)
+    1685:      	addq	$0x4, %rdx
+    1689:      	cmpq	%rdx, %rcx
+    168c:      	jne	0x1680 <main+0xd0>
+    168e:      	cmpq	%rcx, %rax
+    1691:      	jne	0x1699 <main+0xe9>
+    1693:      	jmp	0x16bc <main+0x10c>
+    1695:      	leaq	(%rdi,%rdx,8), %r8
+    1699:      	movabsq	$0x4008000000000000, %rax # imm = 0x4008000000000000
+    16a3:      	nopw	%cs:(%rax,%rax)
+    16b0:      	movq	%rax, (%r8)
+    16b3:      	addq	$0x8, %r8
+    16b7:      	cmpq	%rsi, %r8
+    16ba:      	jne	0x16b0 <main+0x100>
+    16bc:      	movq	0x3995(%rip), %rcx      # 0x5058 <Dpb>
+    16c3:      	movq	0x3996(%rip), %rax      # 0x5060 <Dpe>
+    16ca:      	cmpq	%rax, %rcx
+    16cd:      	je	0x17ac <main+0x1fc>
+    16d3:      	movq	%rax, %r9
+    16d6:      	subq	%rcx, %r9
+    16d9:      	addq	$-0x8, %r9
+    16dd:      	cmpq	$0x18, %r9
+    16e1:      	jae	0x16eb <main+0x13b>
+    16e3:      	movq	%rcx, %r10
+    16e6:      	jmp	0x178a <main+0x1da>
+    16eb:      	movq	%r9, %rdx
+    16ee:      	shrq	$0x3, %rdx
+    16f2:      	incq	%rdx
+    16f5:      	movabsq	$0x3ffffffffffffff0, %r8 # imm = 0x3FFFFFFFFFFFFFF0
+    16ff:      	cmpq	$0x78, %r9
+    1703:      	jae	0x170a <main+0x15a>
+    1705:      	xorl	%r9d, %r9d
+    1708:      	jmp	0x174e <main+0x19e>
+    170a:      	movq	%rdx, %r9
+    170d:      	andq	%r8, %r9
+    1710:      	xorl	%r10d, %r10d
+    1713:      	vbroadcastsd	0x1914(%rip), %ymm0 # 0x3030 <_IO_stdin_used+0x30>
+    171c:      	nopl	(%rax)
+    1720:      	vmovups	%ymm0, (%rcx,%r10,8)
+    1726:      	vmovups	%ymm0, 0x20(%rcx,%r10,8)
+    172d:      	vmovups	%ymm0, 0x40(%rcx,%r10,8)
+    1734:      	vmovups	%ymm0, 0x60(%rcx,%r10,8)
+    173b:      	addq	$0x10, %r10
+    173f:      	cmpq	%r10, %r9
+    1742:      	jne	0x1720 <main+0x170>
+    1744:      	cmpq	%r9, %rdx
+    1747:      	je	0x17ac <main+0x1fc>
+    1749:      	testb	$0xc, %dl
+    174c:      	je	0x1786 <main+0x1d6>
+    174e:      	addq	$0xc, %r8
+    1752:      	andq	%rdx, %r8
+    1755:      	leaq	(%rcx,%r8,8), %r10
+    1759:      	vbroadcastsd	0x18ce(%rip), %ymm0 # 0x3030 <_IO_stdin_used+0x30>
+    1762:      	nopw	%cs:(%rax,%rax)
+    1770:      	vmovups	%ymm0, (%rcx,%r9,8)
+    1776:      	addq	$0x4, %r9
+    177a:      	cmpq	%r9, %r8
+    177d:      	jne	0x1770 <main+0x1c0>
+    177f:      	cmpq	%r8, %rdx
+    1782:      	jne	0x178a <main+0x1da>
+    1784:      	jmp	0x17ac <main+0x1fc>
+    1786:      	leaq	(%rcx,%r9,8), %r10
+    178a:      	movabsq	$0x4008000000000000, %rcx # imm = 0x4008000000000000
+    1794:      	nopw	%cs:(%rax,%rax)
+    17a0:      	movq	%rcx, (%r10)
+    17a3:      	addq	$0x8, %r10
+    17a7:      	cmpq	%rax, %r10
+    17aa:      	jne	0x17a0 <main+0x1f0>
+    17ac:      	vzeroupper
+    17af:      	callq	0x1420 <_Z5test0PdS_>
+    17b4:      	movq	0x388d(%rip), %rdi      # 0x5048 <dpb>
+    17bb:      	movq	0x388e(%rip), %rsi      # 0x5050 <dpe>
+    17c2:      	vmovsd	0xb716(%rip), %xmm0     # 0xcee0 <d>
+    17ca:      	callq	0x1910 <_Z4testIPddEvT_S1_T0_>
+    17cf:      	movq	0x3882(%rip), %rdi      # 0x5058 <Dpb>
+    17d6:      	movq	0x3883(%rip), %rsi      # 0x5060 <Dpe>
+    17dd:      	vmovsd	0xb703(%rip), %xmm0     # 0xcee8 <D>
+    17e5:      	callq	0x1a20 <_Z4testIP6DoubleS0_EvT_S2_T0_>
+    17ea:      	movq	0x3877(%rip), %rdi      # 0x5068 <dPb>
+    17f1:      	movq	0x3878(%rip), %rsi      # 0x5070 <dPe>
+    17f8:      	vmovsd	0xb6e0(%rip), %xmm0     # 0xcee0 <d>
+    1800:      	callq	0x1b30 <_Z4testI14double_pointerdEvT_S1_T0_>
+    1805:      	movq	0x386c(%rip), %rdi      # 0x5078 <DPb>
+    180c:      	movq	0x386d(%rip), %rsi      # 0x5080 <DPe>
+    1813:      	vmovsd	0xb6cd(%rip), %xmm0     # 0xcee8 <D>
+    181b:      	callq	0x1c40 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_>
+    1820:      	movq	0x3861(%rip), %rdi      # 0x5088 <rdpb>
+    1827:      	movq	0x3862(%rip), %rsi      # 0x5090 <rdpe>
+    182e:      	vmovsd	0xb6aa(%rip), %xmm0     # 0xcee0 <d>
+    1836:      	callq	0x1d50 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_>
+    183b:      	movq	0x3856(%rip), %rdi      # 0x5098 <rDpb>
+    1842:      	movq	0x3857(%rip), %rsi      # 0x50a0 <rDpe>
+    1849:      	vmovsd	0xb697(%rip), %xmm0     # 0xcee8 <D>
+    1851:      	callq	0x1e60 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_>
+    1856:      	movq	0x384b(%rip), %rdi      # 0x50a8 <rdPb>
+    185d:      	movq	0x384c(%rip), %rsi      # 0x50b0 <rdPe>
+    1864:      	vmovsd	0xb674(%rip), %xmm0     # 0xcee0 <d>
+    186c:      	callq	0x1f70 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_>
+    1871:      	movq	0x3840(%rip), %rdi      # 0x50b8 <rDPb>
+    1878:      	movq	0x3841(%rip), %rsi      # 0x50c0 <rDPe>
+    187f:      	vmovsd	0xb661(%rip), %xmm0     # 0xcee8 <D>
+    1887:      	callq	0x2080 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_>
+    188c:      	movq	0x3835(%rip), %rdi      # 0x50c8 <rrdpb>
+    1893:      	movq	0x3836(%rip), %rsi      # 0x50d0 <rrdpe>
+    189a:      	vmovsd	0xb63e(%rip), %xmm0     # 0xcee0 <d>
+    18a2:      	callq	0x2190 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_>
+    18a7:      	movq	0x382a(%rip), %rdi      # 0x50d8 <rrDpb>
+    18ae:      	movq	0x382b(%rip), %rsi      # 0x50e0 <rrDpe>
+    18b5:      	vmovsd	0xb62b(%rip), %xmm0     # 0xcee8 <D>
+    18bd:      	callq	0x22a0 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_>
+    18c2:      	movq	0x381f(%rip), %rdi      # 0x50e8 <rrdPb>
+    18c9:      	movq	0x3820(%rip), %rsi      # 0x50f0 <rrdPe>
+    18d0:      	vmovsd	0xb608(%rip), %xmm0     # 0xcee0 <d>
+    18d8:      	callq	0x23b0 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_>
+    18dd:      	movq	0x3814(%rip), %rdi      # 0x50f8 <rrDPb>
+    18e4:      	movq	0x3815(%rip), %rsi      # 0x5100 <rrDPe>
+    18eb:      	vmovsd	0xb5f5(%rip), %xmm0     # 0xcee8 <D>
+    18f3:      	callq	0x24c0 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_>
+    18f8:      	callq	0x1190 <_Z9summarizev>
+    18fd:      	xorl	%eax, %eax
+    18ff:      	popq	%rcx
+    1900:      	retq
+    1901:      	nopw	%cs:(%rax,%rax)
+    190b:      	nopl	(%rax,%rax)
+
+0000000000001910 <_Z4testIPddEvT_S1_T0_>:
+    1910:      	pushq	%rbp
+    1911:      	pushq	%r15
+    1913:      	pushq	%r14
+    1915:      	pushq	%rbx
+    1916:      	pushq	%rax
+    1917:      	vmovsd	%xmm0, (%rsp)
+    191c:      	movq	%rsi, %rbx
+    191f:      	movq	%rdi, %r14
+    1922:      	callq	0x1040 <clock@plt>
+    1927:      	movq	%rax, 0x38a2(%rip)      # 0x51d0 <start_time>
+    192e:      	movl	0x370c(%rip), %eax      # 0x5040 <iterations>
+    1934:      	testl	%eax, %eax
+    1936:      	jle	0x19ca <_Z4testIPddEvT_S1_T0_+0xba>
+    193c:      	cmpq	%rbx, %r14
+    193f:      	je	0x1991 <_Z4testIPddEvT_S1_T0_+0x81>
+    1941:      	leaq	0x1782(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1948:      	xorl	%ebp, %ebp
+    194a:      	jmp	0x1956 <_Z4testIPddEvT_S1_T0_+0x46>
+    194c:      	nopl	(%rax)
+    1950:      	incl	%ebp
+    1952:      	cmpl	%eax, %ebp
+    1954:      	jge	0x19ca <_Z4testIPddEvT_S1_T0_+0xba>
+    1956:      	movq	%r14, %rcx
+    1959:      	vmovsd	(%rsp), %xmm0
+    195e:      	nop
+    1960:      	vaddsd	(%rcx), %xmm0, %xmm0
+    1964:      	addq	$0x8, %rcx
+    1968:      	cmpq	%rbx, %rcx
+    196b:      	jne	0x1960 <_Z4testIPddEvT_S1_T0_+0x50>
+    196d:      	vucomisd	0x16ab(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1975:      	jne	0x1979 <_Z4testIPddEvT_S1_T0_+0x69>
+    1977:      	jnp	0x1950 <_Z4testIPddEvT_S1_T0_+0x40>
+    1979:      	movl	0x37a1(%rip), %esi      # 0x5120 <current_test>
+    197f:      	movq	%r15, %rdi
+    1982:      	xorl	%eax, %eax
+    1984:      	callq	0x1030 <printf@plt>
+    1989:      	movl	0x36b1(%rip), %eax      # 0x5040 <iterations>
+    198f:      	jmp	0x1950 <_Z4testIPddEvT_S1_T0_+0x40>
+    1991:      	vmovsd	(%rsp), %xmm0
+    1996:      	vucomisd	0x1682(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    199e:      	jne	0x19a2 <_Z4testIPddEvT_S1_T0_+0x92>
+    19a0:      	jnp	0x19ca <_Z4testIPddEvT_S1_T0_+0xba>
+    19a2:      	leaq	0x1721(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    19a9:      	xorl	%ebp, %ebp
+    19ab:      	nopl	(%rax,%rax)
+    19b0:      	movl	0x376a(%rip), %esi      # 0x5120 <current_test>
+    19b6:      	movq	%rbx, %rdi
+    19b9:      	xorl	%eax, %eax
+    19bb:      	callq	0x1030 <printf@plt>
+    19c0:      	incl	%ebp
+    19c2:      	cmpl	0x3678(%rip), %ebp      # 0x5040 <iterations>
+    19c8:      	jl	0x19b0 <_Z4testIPddEvT_S1_T0_+0xa0>
+    19ca:      	callq	0x1040 <clock@plt>
+    19cf:      	movq	%rax, 0x3802(%rip)      # 0x51d8 <end_time>
+    19d6:      	subq	0x37f3(%rip), %rax      # 0x51d0 <start_time>
+    19dd:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    19e2:      	vdivsd	0x1626(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    19ea:      	vaddsd	0x1636(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    19f2:      	movslq	0x3727(%rip), %rax      # 0x5120 <current_test>
+    19f9:      	leal	0x1(%rax), %ecx
+    19fc:      	movl	%ecx, 0x371e(%rip)      # 0x5120 <current_test>
+    1a02:      	leaq	0x3727(%rip), %rcx      # 0x5130 <result_times>
+    1a09:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1a0e:      	addq	$0x8, %rsp
+    1a12:      	popq	%rbx
+    1a13:      	popq	%r14
+    1a15:      	popq	%r15
+    1a17:      	popq	%rbp
+    1a18:      	retq
+    1a19:      	nopl	(%rax)
+
+0000000000001a20 <_Z4testIP6DoubleS0_EvT_S2_T0_>:
+    1a20:      	pushq	%rbp
+    1a21:      	pushq	%r15
+    1a23:      	pushq	%r14
+    1a25:      	pushq	%rbx
+    1a26:      	pushq	%rax
+    1a27:      	vmovsd	%xmm0, (%rsp)
+    1a2c:      	movq	%rsi, %rbx
+    1a2f:      	movq	%rdi, %r14
+    1a32:      	callq	0x1040 <clock@plt>
+    1a37:      	movq	%rax, 0x3792(%rip)      # 0x51d0 <start_time>
+    1a3e:      	movl	0x35fc(%rip), %eax      # 0x5040 <iterations>
+    1a44:      	testl	%eax, %eax
+    1a46:      	jle	0x1ada <_Z4testIP6DoubleS0_EvT_S2_T0_+0xba>
+    1a4c:      	cmpq	%rbx, %r14
+    1a4f:      	je	0x1aa1 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x81>
+    1a51:      	leaq	0x1672(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1a58:      	xorl	%ebp, %ebp
+    1a5a:      	jmp	0x1a66 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x46>
+    1a5c:      	nopl	(%rax)
+    1a60:      	incl	%ebp
+    1a62:      	cmpl	%eax, %ebp
+    1a64:      	jge	0x1ada <_Z4testIP6DoubleS0_EvT_S2_T0_+0xba>
+    1a66:      	movq	%r14, %rcx
+    1a69:      	vmovsd	(%rsp), %xmm0
+    1a6e:      	nop
+    1a70:      	vaddsd	(%rcx), %xmm0, %xmm0
+    1a74:      	addq	$0x8, %rcx
+    1a78:      	cmpq	%rbx, %rcx
+    1a7b:      	jne	0x1a70 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x50>
+    1a7d:      	vucomisd	0x159b(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1a85:      	jne	0x1a89 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x69>
+    1a87:      	jnp	0x1a60 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x40>
+    1a89:      	movl	0x3691(%rip), %esi      # 0x5120 <current_test>
+    1a8f:      	movq	%r15, %rdi
+    1a92:      	xorl	%eax, %eax
+    1a94:      	callq	0x1030 <printf@plt>
+    1a99:      	movl	0x35a1(%rip), %eax      # 0x5040 <iterations>
+    1a9f:      	jmp	0x1a60 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x40>
+    1aa1:      	vmovsd	(%rsp), %xmm0
+    1aa6:      	vucomisd	0x1572(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1aae:      	jne	0x1ab2 <_Z4testIP6DoubleS0_EvT_S2_T0_+0x92>
+    1ab0:      	jnp	0x1ada <_Z4testIP6DoubleS0_EvT_S2_T0_+0xba>
+    1ab2:      	leaq	0x1611(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    1ab9:      	xorl	%ebp, %ebp
+    1abb:      	nopl	(%rax,%rax)
+    1ac0:      	movl	0x365a(%rip), %esi      # 0x5120 <current_test>
+    1ac6:      	movq	%rbx, %rdi
+    1ac9:      	xorl	%eax, %eax
+    1acb:      	callq	0x1030 <printf@plt>
+    1ad0:      	incl	%ebp
+    1ad2:      	cmpl	0x3568(%rip), %ebp      # 0x5040 <iterations>
+    1ad8:      	jl	0x1ac0 <_Z4testIP6DoubleS0_EvT_S2_T0_+0xa0>
+    1ada:      	callq	0x1040 <clock@plt>
+    1adf:      	movq	%rax, 0x36f2(%rip)      # 0x51d8 <end_time>
+    1ae6:      	subq	0x36e3(%rip), %rax      # 0x51d0 <start_time>
+    1aed:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1af2:      	vdivsd	0x1516(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    1afa:      	vaddsd	0x1526(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1b02:      	movslq	0x3617(%rip), %rax      # 0x5120 <current_test>
+    1b09:      	leal	0x1(%rax), %ecx
+    1b0c:      	movl	%ecx, 0x360e(%rip)      # 0x5120 <current_test>
+    1b12:      	leaq	0x3617(%rip), %rcx      # 0x5130 <result_times>
+    1b19:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1b1e:      	addq	$0x8, %rsp
+    1b22:      	popq	%rbx
+    1b23:      	popq	%r14
+    1b25:      	popq	%r15
+    1b27:      	popq	%rbp
+    1b28:      	retq
+    1b29:      	nopl	(%rax)
+
+0000000000001b30 <_Z4testI14double_pointerdEvT_S1_T0_>:
+    1b30:      	pushq	%rbp
+    1b31:      	pushq	%r15
+    1b33:      	pushq	%r14
+    1b35:      	pushq	%rbx
+    1b36:      	pushq	%rax
+    1b37:      	vmovsd	%xmm0, (%rsp)
+    1b3c:      	movq	%rsi, %rbx
+    1b3f:      	movq	%rdi, %r14
+    1b42:      	callq	0x1040 <clock@plt>
+    1b47:      	movq	%rax, 0x3682(%rip)      # 0x51d0 <start_time>
+    1b4e:      	movl	0x34ec(%rip), %eax      # 0x5040 <iterations>
+    1b54:      	testl	%eax, %eax
+    1b56:      	jle	0x1bea <_Z4testI14double_pointerdEvT_S1_T0_+0xba>
+    1b5c:      	cmpq	%rbx, %r14
+    1b5f:      	je	0x1bb1 <_Z4testI14double_pointerdEvT_S1_T0_+0x81>
+    1b61:      	leaq	0x1562(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1b68:      	xorl	%ebp, %ebp
+    1b6a:      	jmp	0x1b76 <_Z4testI14double_pointerdEvT_S1_T0_+0x46>
+    1b6c:      	nopl	(%rax)
+    1b70:      	incl	%ebp
+    1b72:      	cmpl	%eax, %ebp
+    1b74:      	jge	0x1bea <_Z4testI14double_pointerdEvT_S1_T0_+0xba>
+    1b76:      	movq	%r14, %rcx
+    1b79:      	vmovsd	(%rsp), %xmm0
+    1b7e:      	nop
+    1b80:      	vaddsd	(%rcx), %xmm0, %xmm0
+    1b84:      	addq	$0x8, %rcx
+    1b88:      	cmpq	%rbx, %rcx
+    1b8b:      	jne	0x1b80 <_Z4testI14double_pointerdEvT_S1_T0_+0x50>
+    1b8d:      	vucomisd	0x148b(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1b95:      	jne	0x1b99 <_Z4testI14double_pointerdEvT_S1_T0_+0x69>
+    1b97:      	jnp	0x1b70 <_Z4testI14double_pointerdEvT_S1_T0_+0x40>
+    1b99:      	movl	0x3581(%rip), %esi      # 0x5120 <current_test>
+    1b9f:      	movq	%r15, %rdi
+    1ba2:      	xorl	%eax, %eax
+    1ba4:      	callq	0x1030 <printf@plt>
+    1ba9:      	movl	0x3491(%rip), %eax      # 0x5040 <iterations>
+    1baf:      	jmp	0x1b70 <_Z4testI14double_pointerdEvT_S1_T0_+0x40>
+    1bb1:      	vmovsd	(%rsp), %xmm0
+    1bb6:      	vucomisd	0x1462(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1bbe:      	jne	0x1bc2 <_Z4testI14double_pointerdEvT_S1_T0_+0x92>
+    1bc0:      	jnp	0x1bea <_Z4testI14double_pointerdEvT_S1_T0_+0xba>
+    1bc2:      	leaq	0x1501(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    1bc9:      	xorl	%ebp, %ebp
+    1bcb:      	nopl	(%rax,%rax)
+    1bd0:      	movl	0x354a(%rip), %esi      # 0x5120 <current_test>
+    1bd6:      	movq	%rbx, %rdi
+    1bd9:      	xorl	%eax, %eax
+    1bdb:      	callq	0x1030 <printf@plt>
+    1be0:      	incl	%ebp
+    1be2:      	cmpl	0x3458(%rip), %ebp      # 0x5040 <iterations>
+    1be8:      	jl	0x1bd0 <_Z4testI14double_pointerdEvT_S1_T0_+0xa0>
+    1bea:      	callq	0x1040 <clock@plt>
+    1bef:      	movq	%rax, 0x35e2(%rip)      # 0x51d8 <end_time>
+    1bf6:      	subq	0x35d3(%rip), %rax      # 0x51d0 <start_time>
+    1bfd:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1c02:      	vdivsd	0x1406(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    1c0a:      	vaddsd	0x1416(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1c12:      	movslq	0x3507(%rip), %rax      # 0x5120 <current_test>
+    1c19:      	leal	0x1(%rax), %ecx
+    1c1c:      	movl	%ecx, 0x34fe(%rip)      # 0x5120 <current_test>
+    1c22:      	leaq	0x3507(%rip), %rcx      # 0x5130 <result_times>
+    1c29:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1c2e:      	addq	$0x8, %rsp
+    1c32:      	popq	%rbx
+    1c33:      	popq	%r14
+    1c35:      	popq	%r15
+    1c37:      	popq	%rbp
+    1c38:      	retq
+    1c39:      	nopl	(%rax)
+
+0000000000001c40 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_>:
+    1c40:      	pushq	%rbp
+    1c41:      	pushq	%r15
+    1c43:      	pushq	%r14
+    1c45:      	pushq	%rbx
+    1c46:      	pushq	%rax
+    1c47:      	vmovsd	%xmm0, (%rsp)
+    1c4c:      	movq	%rsi, %rbx
+    1c4f:      	movq	%rdi, %r14
+    1c52:      	callq	0x1040 <clock@plt>
+    1c57:      	movq	%rax, 0x3572(%rip)      # 0x51d0 <start_time>
+    1c5e:      	movl	0x33dc(%rip), %eax      # 0x5040 <iterations>
+    1c64:      	testl	%eax, %eax
+    1c66:      	jle	0x1cfa <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0xba>
+    1c6c:      	cmpq	%rbx, %r14
+    1c6f:      	je	0x1cc1 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x81>
+    1c71:      	leaq	0x1452(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1c78:      	xorl	%ebp, %ebp
+    1c7a:      	jmp	0x1c86 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x46>
+    1c7c:      	nopl	(%rax)
+    1c80:      	incl	%ebp
+    1c82:      	cmpl	%eax, %ebp
+    1c84:      	jge	0x1cfa <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0xba>
+    1c86:      	movq	%r14, %rcx
+    1c89:      	vmovsd	(%rsp), %xmm0
+    1c8e:      	nop
+    1c90:      	vaddsd	(%rcx), %xmm0, %xmm0
+    1c94:      	addq	$0x8, %rcx
+    1c98:      	cmpq	%rbx, %rcx
+    1c9b:      	jne	0x1c90 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x50>
+    1c9d:      	vucomisd	0x137b(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1ca5:      	jne	0x1ca9 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x69>
+    1ca7:      	jnp	0x1c80 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x40>
+    1ca9:      	movl	0x3471(%rip), %esi      # 0x5120 <current_test>
+    1caf:      	movq	%r15, %rdi
+    1cb2:      	xorl	%eax, %eax
+    1cb4:      	callq	0x1030 <printf@plt>
+    1cb9:      	movl	0x3381(%rip), %eax      # 0x5040 <iterations>
+    1cbf:      	jmp	0x1c80 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x40>
+    1cc1:      	vmovsd	(%rsp), %xmm0
+    1cc6:      	vucomisd	0x1352(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1cce:      	jne	0x1cd2 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0x92>
+    1cd0:      	jnp	0x1cfa <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0xba>
+    1cd2:      	leaq	0x13f1(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    1cd9:      	xorl	%ebp, %ebp
+    1cdb:      	nopl	(%rax,%rax)
+    1ce0:      	movl	0x343a(%rip), %esi      # 0x5120 <current_test>
+    1ce6:      	movq	%rbx, %rdi
+    1ce9:      	xorl	%eax, %eax
+    1ceb:      	callq	0x1030 <printf@plt>
+    1cf0:      	incl	%ebp
+    1cf2:      	cmpl	0x3348(%rip), %ebp      # 0x5040 <iterations>
+    1cf8:      	jl	0x1ce0 <_Z4testI14Double_pointer6DoubleEvT_S2_T0_+0xa0>
+    1cfa:      	callq	0x1040 <clock@plt>
+    1cff:      	movq	%rax, 0x34d2(%rip)      # 0x51d8 <end_time>
+    1d06:      	subq	0x34c3(%rip), %rax      # 0x51d0 <start_time>
+    1d0d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1d12:      	vdivsd	0x12f6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    1d1a:      	vaddsd	0x1306(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1d22:      	movslq	0x33f7(%rip), %rax      # 0x5120 <current_test>
+    1d29:      	leal	0x1(%rax), %ecx
+    1d2c:      	movl	%ecx, 0x33ee(%rip)      # 0x5120 <current_test>
+    1d32:      	leaq	0x33f7(%rip), %rcx      # 0x5130 <result_times>
+    1d39:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1d3e:      	addq	$0x8, %rsp
+    1d42:      	popq	%rbx
+    1d43:      	popq	%r14
+    1d45:      	popq	%r15
+    1d47:      	popq	%rbp
+    1d48:      	retq
+    1d49:      	nopl	(%rax)
+
+0000000000001d50 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_>:
+    1d50:      	pushq	%rbp
+    1d51:      	pushq	%r15
+    1d53:      	pushq	%r14
+    1d55:      	pushq	%rbx
+    1d56:      	pushq	%rax
+    1d57:      	vmovsd	%xmm0, (%rsp)
+    1d5c:      	movq	%rsi, %rbx
+    1d5f:      	movq	%rdi, %r14
+    1d62:      	callq	0x1040 <clock@plt>
+    1d67:      	movq	%rax, 0x3462(%rip)      # 0x51d0 <start_time>
+    1d6e:      	movl	0x32cc(%rip), %eax      # 0x5040 <iterations>
+    1d74:      	testl	%eax, %eax
+    1d76:      	jle	0x1e0a <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0xba>
+    1d7c:      	cmpq	%rbx, %r14
+    1d7f:      	je	0x1dd2 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x82>
+    1d81:      	leaq	0x1342(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1d88:      	xorl	%ebp, %ebp
+    1d8a:      	jmp	0x1d96 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x46>
+    1d8c:      	nopl	(%rax)
+    1d90:      	incl	%ebp
+    1d92:      	cmpl	%eax, %ebp
+    1d94:      	jge	0x1e0a <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0xba>
+    1d96:      	movq	%r14, %rcx
+    1d99:      	vmovsd	(%rsp), %xmm0
+    1d9e:      	nop
+    1da0:      	vaddsd	-0x8(%rcx), %xmm0, %xmm0
+    1da5:      	addq	$-0x8, %rcx
+    1da9:      	cmpq	%rbx, %rcx
+    1dac:      	jne	0x1da0 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x50>
+    1dae:      	vucomisd	0x126a(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1db6:      	jne	0x1dba <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x6a>
+    1db8:      	jnp	0x1d90 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x40>
+    1dba:      	movl	0x3360(%rip), %esi      # 0x5120 <current_test>
+    1dc0:      	movq	%r15, %rdi
+    1dc3:      	xorl	%eax, %eax
+    1dc5:      	callq	0x1030 <printf@plt>
+    1dca:      	movl	0x3270(%rip), %eax      # 0x5040 <iterations>
+    1dd0:      	jmp	0x1d90 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x40>
+    1dd2:      	vmovsd	(%rsp), %xmm0
+    1dd7:      	vucomisd	0x1241(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1ddf:      	jne	0x1de3 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0x93>
+    1de1:      	jnp	0x1e0a <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0xba>
+    1de3:      	leaq	0x12e0(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    1dea:      	xorl	%ebp, %ebp
+    1dec:      	nopl	(%rax)
+    1df0:      	movl	0x332a(%rip), %esi      # 0x5120 <current_test>
+    1df6:      	movq	%rbx, %rdi
+    1df9:      	xorl	%eax, %eax
+    1dfb:      	callq	0x1030 <printf@plt>
+    1e00:      	incl	%ebp
+    1e02:      	cmpl	0x3238(%rip), %ebp      # 0x5040 <iterations>
+    1e08:      	jl	0x1df0 <_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_+0xa0>
+    1e0a:      	callq	0x1040 <clock@plt>
+    1e0f:      	movq	%rax, 0x33c2(%rip)      # 0x51d8 <end_time>
+    1e16:      	subq	0x33b3(%rip), %rax      # 0x51d0 <start_time>
+    1e1d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1e22:      	vdivsd	0x11e6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    1e2a:      	vaddsd	0x11f6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1e32:      	movslq	0x32e7(%rip), %rax      # 0x5120 <current_test>
+    1e39:      	leal	0x1(%rax), %ecx
+    1e3c:      	movl	%ecx, 0x32de(%rip)      # 0x5120 <current_test>
+    1e42:      	leaq	0x32e7(%rip), %rcx      # 0x5130 <result_times>
+    1e49:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1e4e:      	addq	$0x8, %rsp
+    1e52:      	popq	%rbx
+    1e53:      	popq	%r14
+    1e55:      	popq	%r15
+    1e57:      	popq	%rbp
+    1e58:      	retq
+    1e59:      	nopl	(%rax)
+
+0000000000001e60 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_>:
+    1e60:      	pushq	%rbp
+    1e61:      	pushq	%r15
+    1e63:      	pushq	%r14
+    1e65:      	pushq	%rbx
+    1e66:      	pushq	%rax
+    1e67:      	vmovsd	%xmm0, (%rsp)
+    1e6c:      	movq	%rsi, %rbx
+    1e6f:      	movq	%rdi, %r14
+    1e72:      	callq	0x1040 <clock@plt>
+    1e77:      	movq	%rax, 0x3352(%rip)      # 0x51d0 <start_time>
+    1e7e:      	movl	0x31bc(%rip), %eax      # 0x5040 <iterations>
+    1e84:      	testl	%eax, %eax
+    1e86:      	jle	0x1f1a <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0xba>
+    1e8c:      	cmpq	%rbx, %r14
+    1e8f:      	je	0x1ee2 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x82>
+    1e91:      	leaq	0x1232(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1e98:      	xorl	%ebp, %ebp
+    1e9a:      	jmp	0x1ea6 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x46>
+    1e9c:      	nopl	(%rax)
+    1ea0:      	incl	%ebp
+    1ea2:      	cmpl	%eax, %ebp
+    1ea4:      	jge	0x1f1a <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0xba>
+    1ea6:      	movq	%r14, %rcx
+    1ea9:      	vmovsd	(%rsp), %xmm0
+    1eae:      	nop
+    1eb0:      	vaddsd	-0x8(%rcx), %xmm0, %xmm0
+    1eb5:      	addq	$-0x8, %rcx
+    1eb9:      	cmpq	%rbx, %rcx
+    1ebc:      	jne	0x1eb0 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x50>
+    1ebe:      	vucomisd	0x115a(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1ec6:      	jne	0x1eca <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x6a>
+    1ec8:      	jnp	0x1ea0 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x40>
+    1eca:      	movl	0x3250(%rip), %esi      # 0x5120 <current_test>
+    1ed0:      	movq	%r15, %rdi
+    1ed3:      	xorl	%eax, %eax
+    1ed5:      	callq	0x1030 <printf@plt>
+    1eda:      	movl	0x3160(%rip), %eax      # 0x5040 <iterations>
+    1ee0:      	jmp	0x1ea0 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x40>
+    1ee2:      	vmovsd	(%rsp), %xmm0
+    1ee7:      	vucomisd	0x1131(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1eef:      	jne	0x1ef3 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0x93>
+    1ef1:      	jnp	0x1f1a <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0xba>
+    1ef3:      	leaq	0x11d0(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    1efa:      	xorl	%ebp, %ebp
+    1efc:      	nopl	(%rax)
+    1f00:      	movl	0x321a(%rip), %esi      # 0x5120 <current_test>
+    1f06:      	movq	%rbx, %rdi
+    1f09:      	xorl	%eax, %eax
+    1f0b:      	callq	0x1030 <printf@plt>
+    1f10:      	incl	%ebp
+    1f12:      	cmpl	0x3128(%rip), %ebp      # 0x5040 <iterations>
+    1f18:      	jl	0x1f00 <_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_+0xa0>
+    1f1a:      	callq	0x1040 <clock@plt>
+    1f1f:      	movq	%rax, 0x32b2(%rip)      # 0x51d8 <end_time>
+    1f26:      	subq	0x32a3(%rip), %rax      # 0x51d0 <start_time>
+    1f2d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    1f32:      	vdivsd	0x10d6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    1f3a:      	vaddsd	0x10e6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    1f42:      	movslq	0x31d7(%rip), %rax      # 0x5120 <current_test>
+    1f49:      	leal	0x1(%rax), %ecx
+    1f4c:      	movl	%ecx, 0x31ce(%rip)      # 0x5120 <current_test>
+    1f52:      	leaq	0x31d7(%rip), %rcx      # 0x5130 <result_times>
+    1f59:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    1f5e:      	addq	$0x8, %rsp
+    1f62:      	popq	%rbx
+    1f63:      	popq	%r14
+    1f65:      	popq	%r15
+    1f67:      	popq	%rbp
+    1f68:      	retq
+    1f69:      	nopl	(%rax)
+
+0000000000001f70 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_>:
+    1f70:      	pushq	%rbp
+    1f71:      	pushq	%r15
+    1f73:      	pushq	%r14
+    1f75:      	pushq	%rbx
+    1f76:      	pushq	%rax
+    1f77:      	vmovsd	%xmm0, (%rsp)
+    1f7c:      	movq	%rsi, %rbx
+    1f7f:      	movq	%rdi, %r14
+    1f82:      	callq	0x1040 <clock@plt>
+    1f87:      	movq	%rax, 0x3242(%rip)      # 0x51d0 <start_time>
+    1f8e:      	movl	0x30ac(%rip), %eax      # 0x5040 <iterations>
+    1f94:      	testl	%eax, %eax
+    1f96:      	jle	0x202a <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0xba>
+    1f9c:      	cmpq	%rbx, %r14
+    1f9f:      	je	0x1ff2 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x82>
+    1fa1:      	leaq	0x1122(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    1fa8:      	xorl	%ebp, %ebp
+    1faa:      	jmp	0x1fb6 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x46>
+    1fac:      	nopl	(%rax)
+    1fb0:      	incl	%ebp
+    1fb2:      	cmpl	%eax, %ebp
+    1fb4:      	jge	0x202a <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0xba>
+    1fb6:      	movq	%r14, %rcx
+    1fb9:      	vmovsd	(%rsp), %xmm0
+    1fbe:      	nop
+    1fc0:      	vaddsd	-0x8(%rcx), %xmm0, %xmm0
+    1fc5:      	addq	$-0x8, %rcx
+    1fc9:      	cmpq	%rbx, %rcx
+    1fcc:      	jne	0x1fc0 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x50>
+    1fce:      	vucomisd	0x104a(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1fd6:      	jne	0x1fda <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x6a>
+    1fd8:      	jnp	0x1fb0 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x40>
+    1fda:      	movl	0x3140(%rip), %esi      # 0x5120 <current_test>
+    1fe0:      	movq	%r15, %rdi
+    1fe3:      	xorl	%eax, %eax
+    1fe5:      	callq	0x1030 <printf@plt>
+    1fea:      	movl	0x3050(%rip), %eax      # 0x5040 <iterations>
+    1ff0:      	jmp	0x1fb0 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x40>
+    1ff2:      	vmovsd	(%rsp), %xmm0
+    1ff7:      	vucomisd	0x1021(%rip), %xmm0     # 0x3020 <_IO_stdin_used+0x20>
+    1fff:      	jne	0x2003 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0x93>
+    2001:      	jnp	0x202a <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0xba>
+    2003:      	leaq	0x10c0(%rip), %rbx      # 0x30ca <_IO_stdin_used+0xca>
+    200a:      	xorl	%ebp, %ebp
+    200c:      	nopl	(%rax)
+    2010:      	movl	0x310a(%rip), %esi      # 0x5120 <current_test>
+    2016:      	movq	%rbx, %rdi
+    2019:      	xorl	%eax, %eax
+    201b:      	callq	0x1030 <printf@plt>
+    2020:      	incl	%ebp
+    2022:      	cmpl	0x3018(%rip), %ebp      # 0x5040 <iterations>
+    2028:      	jl	0x2010 <_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_+0xa0>
+    202a:      	callq	0x1040 <clock@plt>
+    202f:      	movq	%rax, 0x31a2(%rip)      # 0x51d8 <end_time>
+    2036:      	subq	0x3193(%rip), %rax      # 0x51d0 <start_time>
+    203d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2042:      	vdivsd	0xfc6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    204a:      	vaddsd	0xfd6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    2052:      	movslq	0x30c7(%rip), %rax      # 0x5120 <current_test>
+    2059:      	leal	0x1(%rax), %ecx
+    205c:      	movl	%ecx, 0x30be(%rip)      # 0x5120 <current_test>
+    2062:      	leaq	0x30c7(%rip), %rcx      # 0x5130 <result_times>
+    2069:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    206e:      	addq	$0x8, %rsp
+    2072:      	popq	%rbx
+    2073:      	popq	%r14
+    2075:      	popq	%r15
+    2077:      	popq	%rbp
+    2078:      	retq
+    2079:      	nopl	(%rax)
+
+0000000000002080 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_>:
+    2080:      	pushq	%rbp
+    2081:      	pushq	%r15
+    2083:      	pushq	%r14
+    2085:      	pushq	%rbx
+    2086:      	pushq	%rax
+    2087:      	vmovsd	%xmm0, (%rsp)
+    208c:      	movq	%rsi, %rbx
+    208f:      	movq	%rdi, %r14
+    2092:      	callq	0x1040 <clock@plt>
+    2097:      	movq	%rax, 0x3132(%rip)      # 0x51d0 <start_time>
+    209e:      	movl	0x2f9c(%rip), %eax      # 0x5040 <iterations>
+    20a4:      	testl	%eax, %eax
+    20a6:      	jle	0x213a <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0xba>
+    20ac:      	cmpq	%rbx, %r14
+    20af:      	je	0x2102 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x82>
+    20b1:      	leaq	0x1012(%rip), %r15      # 0x30ca <_IO_stdin_used+0xca>
+    20b8:      	xorl	%ebp, %ebp
+    20ba:      	jmp	0x20c6 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x46>
+    20bc:      	nopl	(%rax)
+    20c0:      	incl	%ebp
+    20c2:      	cmpl	%eax, %ebp
+    20c4:      	jge	0x213a <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0xba>
+    20c6:      	movq	%r14, %rcx
+    20c9:      	vmovsd	(%rsp), %xmm0
+    20ce:      	nop
+    20d0:      	vaddsd	-0x8(%rcx), %xmm0, %xmm0
+    20d5:      	addq	$-0x8, %rcx
+    20d9:      	cmpq	%rbx, %rcx
+    20dc:      	jne	0x20d0 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x50>
+    20de:      	vucomisd	0xf3a(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    20e6:      	jne	0x20ea <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x6a>
+    20e8:      	jnp	0x20c0 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x40>
+    20ea:      	movl	0x3030(%rip), %esi      # 0x5120 <current_test>
+    20f0:      	movq	%r15, %rdi
+    20f3:      	xorl	%eax, %eax
+    20f5:      	callq	0x1030 <printf@plt>
+    20fa:      	movl	0x2f40(%rip), %eax      # 0x5040 <iterations>
+    2100:      	jmp	0x20c0 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x40>
+    2102:      	vmovsd	(%rsp), %xmm0
+    2107:      	vucomisd	0xf11(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    210f:      	jne	0x2113 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0x93>
+    2111:      	jnp	0x213a <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0xba>
+    2113:      	leaq	0xfb0(%rip), %rbx       # 0x30ca <_IO_stdin_used+0xca>
+    211a:      	xorl	%ebp, %ebp
+    211c:      	nopl	(%rax)
+    2120:      	movl	0x2ffa(%rip), %esi      # 0x5120 <current_test>
+    2126:      	movq	%rbx, %rdi
+    2129:      	xorl	%eax, %eax
+    212b:      	callq	0x1030 <printf@plt>
+    2130:      	incl	%ebp
+    2132:      	cmpl	0x2f08(%rip), %ebp      # 0x5040 <iterations>
+    2138:      	jl	0x2120 <_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_+0xa0>
+    213a:      	callq	0x1040 <clock@plt>
+    213f:      	movq	%rax, 0x3092(%rip)      # 0x51d8 <end_time>
+    2146:      	subq	0x3083(%rip), %rax      # 0x51d0 <start_time>
+    214d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2152:      	vdivsd	0xeb6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    215a:      	vaddsd	0xec6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    2162:      	movslq	0x2fb7(%rip), %rax      # 0x5120 <current_test>
+    2169:      	leal	0x1(%rax), %ecx
+    216c:      	movl	%ecx, 0x2fae(%rip)      # 0x5120 <current_test>
+    2172:      	leaq	0x2fb7(%rip), %rcx      # 0x5130 <result_times>
+    2179:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    217e:      	addq	$0x8, %rsp
+    2182:      	popq	%rbx
+    2183:      	popq	%r14
+    2185:      	popq	%r15
+    2187:      	popq	%rbp
+    2188:      	retq
+    2189:      	nopl	(%rax)
+
+0000000000002190 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_>:
+    2190:      	pushq	%rbp
+    2191:      	pushq	%r15
+    2193:      	pushq	%r14
+    2195:      	pushq	%rbx
+    2196:      	pushq	%rax
+    2197:      	vmovsd	%xmm0, (%rsp)
+    219c:      	movq	%rsi, %rbx
+    219f:      	movq	%rdi, %r14
+    21a2:      	callq	0x1040 <clock@plt>
+    21a7:      	movq	%rax, 0x3022(%rip)      # 0x51d0 <start_time>
+    21ae:      	movl	0x2e8c(%rip), %eax      # 0x5040 <iterations>
+    21b4:      	testl	%eax, %eax
+    21b6:      	jle	0x224a <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0xba>
+    21bc:      	cmpq	%rbx, %r14
+    21bf:      	je	0x2211 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x81>
+    21c1:      	leaq	0xf02(%rip), %r15       # 0x30ca <_IO_stdin_used+0xca>
+    21c8:      	xorl	%ebp, %ebp
+    21ca:      	jmp	0x21d6 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x46>
+    21cc:      	nopl	(%rax)
+    21d0:      	incl	%ebp
+    21d2:      	cmpl	%eax, %ebp
+    21d4:      	jge	0x224a <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0xba>
+    21d6:      	movq	%r14, %rcx
+    21d9:      	vmovsd	(%rsp), %xmm0
+    21de:      	nop
+    21e0:      	vaddsd	(%rcx), %xmm0, %xmm0
+    21e4:      	addq	$0x8, %rcx
+    21e8:      	cmpq	%rbx, %rcx
+    21eb:      	jne	0x21e0 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x50>
+    21ed:      	vucomisd	0xe2b(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    21f5:      	jne	0x21f9 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x69>
+    21f7:      	jnp	0x21d0 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x40>
+    21f9:      	movl	0x2f21(%rip), %esi      # 0x5120 <current_test>
+    21ff:      	movq	%r15, %rdi
+    2202:      	xorl	%eax, %eax
+    2204:      	callq	0x1030 <printf@plt>
+    2209:      	movl	0x2e31(%rip), %eax      # 0x5040 <iterations>
+    220f:      	jmp	0x21d0 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x40>
+    2211:      	vmovsd	(%rsp), %xmm0
+    2216:      	vucomisd	0xe02(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    221e:      	jne	0x2222 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0x92>
+    2220:      	jnp	0x224a <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0xba>
+    2222:      	leaq	0xea1(%rip), %rbx       # 0x30ca <_IO_stdin_used+0xca>
+    2229:      	xorl	%ebp, %ebp
+    222b:      	nopl	(%rax,%rax)
+    2230:      	movl	0x2eea(%rip), %esi      # 0x5120 <current_test>
+    2236:      	movq	%rbx, %rdi
+    2239:      	xorl	%eax, %eax
+    223b:      	callq	0x1030 <printf@plt>
+    2240:      	incl	%ebp
+    2242:      	cmpl	0x2df8(%rip), %ebp      # 0x5040 <iterations>
+    2248:      	jl	0x2230 <_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_+0xa0>
+    224a:      	callq	0x1040 <clock@plt>
+    224f:      	movq	%rax, 0x2f82(%rip)      # 0x51d8 <end_time>
+    2256:      	subq	0x2f73(%rip), %rax      # 0x51d0 <start_time>
+    225d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2262:      	vdivsd	0xda6(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    226a:      	vaddsd	0xdb6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    2272:      	movslq	0x2ea7(%rip), %rax      # 0x5120 <current_test>
+    2279:      	leal	0x1(%rax), %ecx
+    227c:      	movl	%ecx, 0x2e9e(%rip)      # 0x5120 <current_test>
+    2282:      	leaq	0x2ea7(%rip), %rcx      # 0x5130 <result_times>
+    2289:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    228e:      	addq	$0x8, %rsp
+    2292:      	popq	%rbx
+    2293:      	popq	%r14
+    2295:      	popq	%r15
+    2297:      	popq	%rbp
+    2298:      	retq
+    2299:      	nopl	(%rax)
+
+00000000000022a0 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_>:
+    22a0:      	pushq	%rbp
+    22a1:      	pushq	%r15
+    22a3:      	pushq	%r14
+    22a5:      	pushq	%rbx
+    22a6:      	pushq	%rax
+    22a7:      	vmovsd	%xmm0, (%rsp)
+    22ac:      	movq	%rsi, %rbx
+    22af:      	movq	%rdi, %r14
+    22b2:      	callq	0x1040 <clock@plt>
+    22b7:      	movq	%rax, 0x2f12(%rip)      # 0x51d0 <start_time>
+    22be:      	movl	0x2d7c(%rip), %eax      # 0x5040 <iterations>
+    22c4:      	testl	%eax, %eax
+    22c6:      	jle	0x235a <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0xba>
+    22cc:      	cmpq	%rbx, %r14
+    22cf:      	je	0x2321 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x81>
+    22d1:      	leaq	0xdf2(%rip), %r15       # 0x30ca <_IO_stdin_used+0xca>
+    22d8:      	xorl	%ebp, %ebp
+    22da:      	jmp	0x22e6 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x46>
+    22dc:      	nopl	(%rax)
+    22e0:      	incl	%ebp
+    22e2:      	cmpl	%eax, %ebp
+    22e4:      	jge	0x235a <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0xba>
+    22e6:      	movq	%r14, %rcx
+    22e9:      	vmovsd	(%rsp), %xmm0
+    22ee:      	nop
+    22f0:      	vaddsd	(%rcx), %xmm0, %xmm0
+    22f4:      	addq	$0x8, %rcx
+    22f8:      	cmpq	%rbx, %rcx
+    22fb:      	jne	0x22f0 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x50>
+    22fd:      	vucomisd	0xd1b(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    2305:      	jne	0x2309 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x69>
+    2307:      	jnp	0x22e0 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x40>
+    2309:      	movl	0x2e11(%rip), %esi      # 0x5120 <current_test>
+    230f:      	movq	%r15, %rdi
+    2312:      	xorl	%eax, %eax
+    2314:      	callq	0x1030 <printf@plt>
+    2319:      	movl	0x2d21(%rip), %eax      # 0x5040 <iterations>
+    231f:      	jmp	0x22e0 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x40>
+    2321:      	vmovsd	(%rsp), %xmm0
+    2326:      	vucomisd	0xcf2(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    232e:      	jne	0x2332 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0x92>
+    2330:      	jnp	0x235a <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0xba>
+    2332:      	leaq	0xd91(%rip), %rbx       # 0x30ca <_IO_stdin_used+0xca>
+    2339:      	xorl	%ebp, %ebp
+    233b:      	nopl	(%rax,%rax)
+    2340:      	movl	0x2dda(%rip), %esi      # 0x5120 <current_test>
+    2346:      	movq	%rbx, %rdi
+    2349:      	xorl	%eax, %eax
+    234b:      	callq	0x1030 <printf@plt>
+    2350:      	incl	%ebp
+    2352:      	cmpl	0x2ce8(%rip), %ebp      # 0x5040 <iterations>
+    2358:      	jl	0x2340 <_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_+0xa0>
+    235a:      	callq	0x1040 <clock@plt>
+    235f:      	movq	%rax, 0x2e72(%rip)      # 0x51d8 <end_time>
+    2366:      	subq	0x2e63(%rip), %rax      # 0x51d0 <start_time>
+    236d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2372:      	vdivsd	0xc96(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    237a:      	vaddsd	0xca6(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    2382:      	movslq	0x2d97(%rip), %rax      # 0x5120 <current_test>
+    2389:      	leal	0x1(%rax), %ecx
+    238c:      	movl	%ecx, 0x2d8e(%rip)      # 0x5120 <current_test>
+    2392:      	leaq	0x2d97(%rip), %rcx      # 0x5130 <result_times>
+    2399:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    239e:      	addq	$0x8, %rsp
+    23a2:      	popq	%rbx
+    23a3:      	popq	%r14
+    23a5:      	popq	%r15
+    23a7:      	popq	%rbp
+    23a8:      	retq
+    23a9:      	nopl	(%rax)
+
+00000000000023b0 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_>:
+    23b0:      	pushq	%rbp
+    23b1:      	pushq	%r15
+    23b3:      	pushq	%r14
+    23b5:      	pushq	%rbx
+    23b6:      	pushq	%rax
+    23b7:      	vmovsd	%xmm0, (%rsp)
+    23bc:      	movq	%rsi, %rbx
+    23bf:      	movq	%rdi, %r14
+    23c2:      	callq	0x1040 <clock@plt>
+    23c7:      	movq	%rax, 0x2e02(%rip)      # 0x51d0 <start_time>
+    23ce:      	movl	0x2c6c(%rip), %eax      # 0x5040 <iterations>
+    23d4:      	testl	%eax, %eax
+    23d6:      	jle	0x246a <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0xba>
+    23dc:      	cmpq	%rbx, %r14
+    23df:      	je	0x2431 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x81>
+    23e1:      	leaq	0xce2(%rip), %r15       # 0x30ca <_IO_stdin_used+0xca>
+    23e8:      	xorl	%ebp, %ebp
+    23ea:      	jmp	0x23f6 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x46>
+    23ec:      	nopl	(%rax)
+    23f0:      	incl	%ebp
+    23f2:      	cmpl	%eax, %ebp
+    23f4:      	jge	0x246a <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0xba>
+    23f6:      	movq	%r14, %rcx
+    23f9:      	vmovsd	(%rsp), %xmm0
+    23fe:      	nop
+    2400:      	vaddsd	(%rcx), %xmm0, %xmm0
+    2404:      	addq	$0x8, %rcx
+    2408:      	cmpq	%rbx, %rcx
+    240b:      	jne	0x2400 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x50>
+    240d:      	vucomisd	0xc0b(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    2415:      	jne	0x2419 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x69>
+    2417:      	jnp	0x23f0 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x40>
+    2419:      	movl	0x2d01(%rip), %esi      # 0x5120 <current_test>
+    241f:      	movq	%r15, %rdi
+    2422:      	xorl	%eax, %eax
+    2424:      	callq	0x1030 <printf@plt>
+    2429:      	movl	0x2c11(%rip), %eax      # 0x5040 <iterations>
+    242f:      	jmp	0x23f0 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x40>
+    2431:      	vmovsd	(%rsp), %xmm0
+    2436:      	vucomisd	0xbe2(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    243e:      	jne	0x2442 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0x92>
+    2440:      	jnp	0x246a <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0xba>
+    2442:      	leaq	0xc81(%rip), %rbx       # 0x30ca <_IO_stdin_used+0xca>
+    2449:      	xorl	%ebp, %ebp
+    244b:      	nopl	(%rax,%rax)
+    2450:      	movl	0x2cca(%rip), %esi      # 0x5120 <current_test>
+    2456:      	movq	%rbx, %rdi
+    2459:      	xorl	%eax, %eax
+    245b:      	callq	0x1030 <printf@plt>
+    2460:      	incl	%ebp
+    2462:      	cmpl	0x2bd8(%rip), %ebp      # 0x5040 <iterations>
+    2468:      	jl	0x2450 <_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_+0xa0>
+    246a:      	callq	0x1040 <clock@plt>
+    246f:      	movq	%rax, 0x2d62(%rip)      # 0x51d8 <end_time>
+    2476:      	subq	0x2d53(%rip), %rax      # 0x51d0 <start_time>
+    247d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2482:      	vdivsd	0xb86(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    248a:      	vaddsd	0xb96(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    2492:      	movslq	0x2c87(%rip), %rax      # 0x5120 <current_test>
+    2499:      	leal	0x1(%rax), %ecx
+    249c:      	movl	%ecx, 0x2c7e(%rip)      # 0x5120 <current_test>
+    24a2:      	leaq	0x2c87(%rip), %rcx      # 0x5130 <result_times>
+    24a9:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    24ae:      	addq	$0x8, %rsp
+    24b2:      	popq	%rbx
+    24b3:      	popq	%r14
+    24b5:      	popq	%r15
+    24b7:      	popq	%rbp
+    24b8:      	retq
+    24b9:      	nopl	(%rax)
+
+00000000000024c0 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_>:
+    24c0:      	pushq	%rbp
+    24c1:      	pushq	%r15
+    24c3:      	pushq	%r14
+    24c5:      	pushq	%rbx
+    24c6:      	pushq	%rax
+    24c7:      	vmovsd	%xmm0, (%rsp)
+    24cc:      	movq	%rsi, %rbx
+    24cf:      	movq	%rdi, %r14
+    24d2:      	callq	0x1040 <clock@plt>
+    24d7:      	movq	%rax, 0x2cf2(%rip)      # 0x51d0 <start_time>
+    24de:      	movl	0x2b5c(%rip), %eax      # 0x5040 <iterations>
+    24e4:      	testl	%eax, %eax
+    24e6:      	jle	0x257a <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0xba>
+    24ec:      	cmpq	%rbx, %r14
+    24ef:      	je	0x2541 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x81>
+    24f1:      	leaq	0xbd2(%rip), %r15       # 0x30ca <_IO_stdin_used+0xca>
+    24f8:      	xorl	%ebp, %ebp
+    24fa:      	jmp	0x2506 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x46>
+    24fc:      	nopl	(%rax)
+    2500:      	incl	%ebp
+    2502:      	cmpl	%eax, %ebp
+    2504:      	jge	0x257a <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0xba>
+    2506:      	movq	%r14, %rcx
+    2509:      	vmovsd	(%rsp), %xmm0
+    250e:      	nop
+    2510:      	vaddsd	(%rcx), %xmm0, %xmm0
+    2514:      	addq	$0x8, %rcx
+    2518:      	cmpq	%rbx, %rcx
+    251b:      	jne	0x2510 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x50>
+    251d:      	vucomisd	0xafb(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    2525:      	jne	0x2529 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x69>
+    2527:      	jnp	0x2500 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x40>
+    2529:      	movl	0x2bf1(%rip), %esi      # 0x5120 <current_test>
+    252f:      	movq	%r15, %rdi
+    2532:      	xorl	%eax, %eax
+    2534:      	callq	0x1030 <printf@plt>
+    2539:      	movl	0x2b01(%rip), %eax      # 0x5040 <iterations>
+    253f:      	jmp	0x2500 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x40>
+    2541:      	vmovsd	(%rsp), %xmm0
+    2546:      	vucomisd	0xad2(%rip), %xmm0      # 0x3020 <_IO_stdin_used+0x20>
+    254e:      	jne	0x2552 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0x92>
+    2550:      	jnp	0x257a <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0xba>
+    2552:      	leaq	0xb71(%rip), %rbx       # 0x30ca <_IO_stdin_used+0xca>
+    2559:      	xorl	%ebp, %ebp
+    255b:      	nopl	(%rax,%rax)
+    2560:      	movl	0x2bba(%rip), %esi      # 0x5120 <current_test>
+    2566:      	movq	%rbx, %rdi
+    2569:      	xorl	%eax, %eax
+    256b:      	callq	0x1030 <printf@plt>
+    2570:      	incl	%ebp
+    2572:      	cmpl	0x2ac8(%rip), %ebp      # 0x5040 <iterations>
+    2578:      	jl	0x2560 <_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_+0xa0>
+    257a:      	callq	0x1040 <clock@plt>
+    257f:      	movq	%rax, 0x2c52(%rip)      # 0x51d8 <end_time>
+    2586:      	subq	0x2c43(%rip), %rax      # 0x51d0 <start_time>
+    258d:      	vcvtsi2sd	%rax, %xmm15, %xmm0
+    2592:      	vdivsd	0xa76(%rip), %xmm0, %xmm0 # 0x3010 <_IO_stdin_used+0x10>
+    259a:      	vaddsd	0xa86(%rip), %xmm0, %xmm0 # 0x3028 <_IO_stdin_used+0x28>
+    25a2:      	movslq	0x2b77(%rip), %rax      # 0x5120 <current_test>
+    25a9:      	leal	0x1(%rax), %ecx
+    25ac:      	movl	%ecx, 0x2b6e(%rip)      # 0x5120 <current_test>
+    25b2:      	leaq	0x2b77(%rip), %rcx      # 0x5130 <result_times>
+    25b9:      	vmovsd	%xmm0, (%rcx,%rax,8)
+    25be:      	addq	$0x8, %rsp
+    25c2:      	popq	%rbx
+    25c3:      	popq	%r14
+    25c5:      	popq	%r15
+    25c7:      	popq	%rbp
+    25c8:      	retq
+
+Disassembly of section .fini:
+
+00000000000025cc <_fini>:
+    25cc:      	endbr64
+    25d0:      	subq	$0x8, %rsp
+    25d4:      	addq	$0x8, %rsp
+    25d8:      	retq

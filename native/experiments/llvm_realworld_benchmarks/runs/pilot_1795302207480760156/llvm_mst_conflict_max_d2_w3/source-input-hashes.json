@@ -1,0 +1,47 @@
+[
+  {
+    "bytes": 140,
+    "path": "CMakeLists.txt",
+    "sha256": "184848ca1b1f72835a503c20951f7594148cbb34c3490d26db2e6bc81e9150ce"
+  },
+  {
+    "bytes": 198,
+    "path": "Makefile",
+    "sha256": "66d9ce52586c1302213d269ae0ebd7ed2877406cb99e28645f29a91097ecb8af"
+  },
+  {
+    "bytes": 252,
+    "path": "args.c",
+    "sha256": "e873add1aa05934557c44e5d995098012efbcb53e67d784c3db340fceedcae7f"
+  },
+  {
+    "bytes": 1982,
+    "path": "hash.c",
+    "sha256": "c77d4be99c11b698009a5f9f193da4766fe42f0b491699763ecd12d8c6aa8919"
+  },
+  {
+    "bytes": 482,
+    "path": "hash.h",
+    "sha256": "29da6a738082d39370d93e4932ae6613b9d780007dfd2f25752edc3f96a8ddec"
+  },
+  {
+    "bytes": 3386,
+    "path": "main.c",
+    "sha256": "f5ba69904f927a088aefc9a0bb195bb3bb4b0edc43083739349cec6b6986c71d"
+  },
+  {
+    "bytes": 2653,
+    "path": "makegraph.c",
+    "sha256": "78547d19f930077c1fcace4488985abca67355137ca65fc5dec2e902881ea89a"
+  },
+  {
+    "bytes": 427,
+    "path": "mst.h",
+    "sha256": "5aa0e1113151fb38a024059f0c6e84ce295d39e1d97e5479bcadc8ac26082f31"
+  },
+  {
+    "bytes": 175,
+    "path": "mst.reference_output",
+    "sha256": "e1ec306bc51c83d5c42d5ee3e6d7d589890f6bb90757a4236b9d95d5dc4b2b39"
+  }
+]

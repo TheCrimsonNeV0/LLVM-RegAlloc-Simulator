@@ -1,0 +1,27 @@
+[
+  {
+    "bytes": 127,
+    "path": "CMakeLists.txt",
+    "sha256": "3a0cba838239fea7d534f7140d7887b23fe99565fad87e3b549a41b0b0c28079"
+  },
+  {
+    "bytes": 168,
+    "path": "Makefile",
+    "sha256": "1b9d2a9e3fab58b5eda0d4eaa6082eca71d529a51fa72c725180e4e4e69a0a6c"
+  },
+  {
+    "bytes": 6784,
+    "path": "input.txt",
+    "sha256": "667c3760dbb5b6da36ce2956e8a2673cef60dbd321482aa02eb9f218410fae5a"
+  },
+  {
+    "bytes": 6832,
+    "path": "uuencode.c",
+    "sha256": "6b9583751f0491d9bab7b59de0cb8b8e85aa86c712b3506bb03923b9bd62a27b"
+  },
+  {
+    "bytes": 12,
+    "path": "uuencode.reference_output",
+    "sha256": "819e617bba4463293f95927381bbf05c95cbd64ddda777e05aa0af56589cb99e"
+  }
+]

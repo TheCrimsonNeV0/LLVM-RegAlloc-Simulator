@@ -1,0 +1,170 @@
+[
+  {
+    "address": 4304,
+    "bytes": 38,
+    "code_sha256": "31ae35fba595032d3b4dab6b178c28970d9bbd82aacdd1969910bd6d68f3862e",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 26144,
+    "bytes": 350,
+    "code_sha256": "b33634c814e7a37552b18652046d004cbc006011daad8f65e4fd45fa7f109ffc",
+    "instructions": 99,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:432",
+    "symbol": "fvecdump"
+  },
+  {
+    "address": 22896,
+    "bytes": 236,
+    "code_sha256": "15d6fb28f89d1fec1538ee2031f6e952f745094011609dfd2ab6d9c57154f8a4",
+    "instructions": 74,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:328",
+    "symbol": "get_space"
+  },
+  {
+    "address": 4544,
+    "bytes": 611,
+    "code_sha256": "7725bfe88b9311b34a24432b460f12cc6d61f3777d798f35efc2fe429cf10dc6",
+    "instructions": 150,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:36",
+    "symbol": "isamax"
+  },
+  {
+    "address": 26496,
+    "bytes": 360,
+    "code_sha256": "4382dc3733edf82d6de99fb16dc61f3dbb94cb2601f7c70e6eec16b260487f35",
+    "instructions": 104,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:465",
+    "symbol": "ivecdump"
+  },
+  {
+    "address": 12784,
+    "bytes": 884,
+    "code_sha256": "258d47634f820d9520cadfe2bce9a03f6371d487101a2a59557a2b1292cc6ea2",
+    "instructions": 218,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:25",
+    "symbol": "main"
+  },
+  {
+    "address": 24880,
+    "bytes": 1253,
+    "code_sha256": "5d95df0067acbc9b998cb74a8da19bf4807b53d2985ff23daf871fca7427e49e",
+    "instructions": 313,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:398",
+    "symbol": "matdump"
+  },
+  {
+    "address": 13680,
+    "bytes": 9201,
+    "code_sha256": "5600d2b6cfed4a097df349ee6094a40f00db8d9d56e2d95287e7c1a697b30e50",
+    "instructions": 2089,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:113",
+    "symbol": "matgen"
+  },
+  {
+    "address": 23136,
+    "bytes": 1730,
+    "code_sha256": "56bd47252dee042e236c22f3cc4fc04bcdf88387e36c7c411ba65f9ac640bdcd",
+    "instructions": 380,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/driver.c:369",
+    "symbol": "matvec"
+  },
+  {
+    "address": 10608,
+    "bytes": 242,
+    "code_sha256": "0f83c307cd80c5947a67a7d7e772baaedffd324f268feb2b8010c549c9046e88",
+    "instructions": 84,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:362",
+    "symbol": "min0"
+  },
+  {
+    "address": 10592,
+    "bytes": 9,
+    "code_sha256": "c5aec89ffa4eeed5f55536614370d40de81a13cd32c20271d1854871784a5da6",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:334",
+    "symbol": "r1mach"
+  },
+  {
+    "address": 5168,
+    "bytes": 1337,
+    "code_sha256": "2ad516ab2240443141cd5f4189424256e8efc101d550db1045d045a7cb70771b",
+    "instructions": 309,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:87",
+    "symbol": "saxpy"
+  },
+  {
+    "address": 6512,
+    "bytes": 1353,
+    "code_sha256": "84a3c2c2a265db6b180e0df5722f195109589acf445d97bc709311439074e76d",
+    "instructions": 310,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:130",
+    "symbol": "saxpyx"
+  },
+  {
+    "address": 7872,
+    "bytes": 1067,
+    "code_sha256": "1eb798ef0a017044ec7db6923e9e30c635ba4a2ae2ad4eae7482f9a74724aab8",
+    "instructions": 268,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:171",
+    "symbol": "scopy"
+  },
+  {
+    "address": 8944,
+    "bytes": 880,
+    "code_sha256": "6de72067f5cfde85de99307771162452136502b07e966c3cb62119ac964b1767",
+    "instructions": 211,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:218",
+    "symbol": "sdot"
+  },
+  {
+    "address": 26864,
+    "bytes": 1665,
+    "code_sha256": "0c62b472e2b2a6d3d03146a9acf2ae5fac536bd4a807b1a082d13fbb7947390a",
+    "instructions": 363,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/sgefa.c:48",
+    "symbol": "sgefa"
+  },
+  {
+    "address": 28544,
+    "bytes": 2166,
+    "code_sha256": "a2ee28af05aa73f2450856956de1b9a1005b1f55bac773ceecf6407c6b35ba30",
+    "instructions": 476,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/sgesl.c:42",
+    "symbol": "sgesl"
+  },
+  {
+    "address": 9824,
+    "bytes": 768,
+    "code_sha256": "43509c9b886f8d37803e6ec563a0756bd31a2f95b7e59afedfb7ec5da1abae83",
+    "instructions": 204,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:262",
+    "symbol": "snrm2"
+  },
+  {
+    "address": 10864,
+    "bytes": 501,
+    "code_sha256": "4f26cd720b7e381a4d4f3a0500c1451d2f24bfccbcec375c898425f776c88dac",
+    "instructions": 128,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:427",
+    "symbol": "sscal"
+  },
+  {
+    "address": 11376,
+    "bytes": 1198,
+    "code_sha256": "137e384e9120e325d88eae6f269c8104da366380c9e55547b09240908706aa11",
+    "instructions": 262,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:462",
+    "symbol": "vexopy"
+  },
+  {
+    "address": 12576,
+    "bytes": 208,
+    "code_sha256": "466984c05fd4070b95186e565037148d6d9246b2dc60ce298e74fb68a9724d0d",
+    "instructions": 56,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa/blas.c:484",
+    "symbol": "vfill"
+  }
+]

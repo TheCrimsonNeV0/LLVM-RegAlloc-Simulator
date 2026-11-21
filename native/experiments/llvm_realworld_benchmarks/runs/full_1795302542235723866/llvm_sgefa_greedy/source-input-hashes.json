@@ -1,0 +1,57 @@
+[
+  {
+    "bytes": 220,
+    "path": "CMakeLists.txt",
+    "sha256": "6c6900d56021a43c461da0cd124482fcb90c616bca9a182eadbacde56fe114db"
+  },
+  {
+    "bytes": 1206,
+    "path": "LICENSE.TXT",
+    "sha256": "58205a83203b1693f2d87dd2043985bd09c306d86cc9ea1c7ce2230870e5845f"
+  },
+  {
+    "bytes": 213,
+    "path": "Makefile",
+    "sha256": "a07014e2cd69343c4c35cd12b55c4434be70e251d5661c2d10f2b03007295b55"
+  },
+  {
+    "bytes": 2860,
+    "path": "READ.ME",
+    "sha256": "15722670b86b164e4296a065283beba722703b8bd678b2c98d4be77a9677dd60"
+  },
+  {
+    "bytes": 11326,
+    "path": "blas.c",
+    "sha256": "df681fadf06c5417194a55ce1e9b6fb5b476229d6642c75966da3fde99607e96"
+  },
+  {
+    "bytes": 13036,
+    "path": "driver.c",
+    "sha256": "8dbbe6ef0d7a79c3d83a9d92fbbdd5162a5519ee595f8f1b8c3ef0fa3c797205"
+  },
+  {
+    "bytes": 1974,
+    "path": "ge.h",
+    "sha256": "a1e3ec87737d6db83b6aa6e7816a0d2b28c74b5fa07d17a3c6b892dce785d24a"
+  },
+  {
+    "bytes": 2988,
+    "path": "sgefa.c",
+    "sha256": "08f3646182e7e32c82daecf112a8337f185efae00b6b200582dbe43776e99cf5"
+  },
+  {
+    "bytes": 2603,
+    "path": "sgefa.reference_output",
+    "sha256": "20550f13d3f2ac04f52bbabd837f6b9ca0c2fcae5e0380c2cb34a730ae85ca87"
+  },
+  {
+    "bytes": 13778,
+    "path": "sgefat.reference.output",
+    "sha256": "ac8c2e883a289d51b345ee287f141c72bc8414e4a71dee6c12336b53514dab55"
+  },
+  {
+    "bytes": 2832,
+    "path": "sgesl.c",
+    "sha256": "20e7164c25ebe666236b234ec6b13d1291f0bc40a6c4296aea891769053a098e"
+  }
+]

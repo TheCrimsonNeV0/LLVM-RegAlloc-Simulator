@@ -1,0 +1,26 @@
+[
+  {
+    "address": 4192,
+    "bytes": 38,
+    "code_sha256": "5feec130e72c950e133f18345923c6dd3546599fbe6247f3521f72138a53bf34",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 4432,
+    "bytes": 102,
+    "code_sha256": "8f5b6b7bd484a7226097d62d2142c153be262536d18b8e275c3469dfcd7af31b",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/c/main.c:4",
+    "symbol": "main"
+  },
+  {
+    "address": 4544,
+    "bytes": 2944,
+    "code_sha256": "0ef73dfbc0ab2f1901e5be73e59cf47e6c594335c3e459112758e7b47baae56f",
+    "instructions": 748,
+    "source_location": "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/examples/c/kernel.c:2",
+    "symbol": "mix_values"
+  }
+]
