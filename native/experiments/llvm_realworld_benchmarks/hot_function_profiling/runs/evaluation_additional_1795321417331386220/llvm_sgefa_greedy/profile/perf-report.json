@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_sgefa_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 515  of event 'cpu_core/cycles/u'\n# Event count (approx.): 4510465483\n#\n# Overhead\t     Samples\tShared Object       \tSymbol                                              \tIPC   [IPC Coverage]\n 78.86% \t 403        \tsgefa               \t[.] sgefa                                           \t-      -            \n 10.99% \t 55         \tsgefa               \t[.] matgen                                          \t-      -            \n 3.19%  \t 16         \tsgefa               \t[.] sgesl                                           \t-      -            \n 2.38%  \t 12         \tsgefa               \t[.] isamax                                          \t-      -            \n 1.57%  \t 8          \tsgefa               \t[.] main                                            \t-      -            \n 0.80%  \t 4          \tlibm.so.6           \t[.] __ieee754_pow_fma                               \t-      -            \n 0.41%  \t 3          \tpython3.12          \t[.] _PyEval_EvalFrameDefault                        \t-      -            \n 0.20%  \t 1          \tlibc.so.6           \t[.] malloc                                          \t-      -            \n 0.20%  \t 1          \tpython3.12          \t[.] deduce_unreachable.warm                         \t-      -            \n 0.20%  \t 1          \tpython3.12          \t[.] PyTuple_New                                     \t-      -            \n 0.20%  \t 1          \tlibc.so.6           \t[.] _int_malloc                                     \t-      -            \n 0.20%  \t 1          \tld-linux-x86-64.so.2\t[.] _dl_fini                                        \t-      -            \n 0.17%  \t 1          \tpython3.12          \t[.] type_new                                        \t-      -            \n 0.15%  \t 1          \tpython3.12          \t[.] dict_traverse                                   \t-      -            \n 0.14%  \t 1          \tpython3.12          \t[.] visit_reachable                                 \t-      -            \n 0.12%  \t 1          \tpython3.12          \t[.] primary_rule                                    \t-      -            \n 0.10%  \t 1          \tlibc.so.6           \t[.] __memmove_avx_unaligned_erms                    \t-      -            \n 0.04%  \t 1          \tpython3.12          \t[.] PyDict_SetDefault                               \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] PyInterpreterState_New                          \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] _PyUnicode_InternImmortal                       \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] intern_string_constants.llvm.1505437386728955317\t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03008112400129903
+}

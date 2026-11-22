@@ -1,0 +1,9 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-profiling/1795319823980613154/known-probe"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "3051784614443095848\n",
+  "wall_seconds": 0.2693038190045627
+}

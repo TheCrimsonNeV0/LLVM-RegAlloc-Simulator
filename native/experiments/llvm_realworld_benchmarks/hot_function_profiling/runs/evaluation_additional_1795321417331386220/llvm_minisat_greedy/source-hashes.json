@@ -1,0 +1,102 @@
+[
+  {
+    "bytes": 2070,
+    "path": "Alg.h",
+    "sha256": "89526225d7f11227fbe65fa0be7583abb24a4317ab1a8bbb4cf6107cc889eb1c"
+  },
+  {
+    "bytes": 3532,
+    "path": "BasicHeap.h",
+    "sha256": "e9191b619d34bff483e65a1cc48c3b75aa88bc10c14fb5cf1b03b766250dff2b"
+  },
+  {
+    "bytes": 5610,
+    "path": "BoxedVec.h",
+    "sha256": "e1c30690cc02568cba7fe97c82c44b0292819f69b3a8650318b01c8e1cebe181"
+  },
+  {
+    "bytes": 299,
+    "path": "CMakeLists.txt",
+    "sha256": "a37739550017fedfc6e63ddada8c3c4865748c32c1a4b8203f52f6bf94748244"
+  },
+  {
+    "bytes": 5297,
+    "path": "Heap.h",
+    "sha256": "1997028bc24bb5e52476da021e4fd55b25ca67c7b9e5c32f2f05cab22bba14ca"
+  },
+  {
+    "bytes": 1089,
+    "path": "LICENSE",
+    "sha256": "e402b8671bdf1688a36d285b96570dc66f537731a085ad8c7bf02f2f3defd5d8"
+  },
+  {
+    "bytes": 10909,
+    "path": "Main.cpp",
+    "sha256": "f48deacd032c0fe0b3be439ba28d8611036b5f4ab9a36d99baadc575a39307b0"
+  },
+  {
+    "bytes": 537,
+    "path": "Makefile",
+    "sha256": "55ddd745002cb9af4a38e9a8d1529035470902ae647bf9508e6b8b1f5111db4a"
+  },
+  {
+    "bytes": 4452,
+    "path": "Map.h",
+    "sha256": "7f04fd5408c6f27638518045bcf1309c19dab5a6437909ed1a97d39bb4c96ce2"
+  },
+  {
+    "bytes": 3237,
+    "path": "Queue.h",
+    "sha256": "1947313c80df50ab8f02c8f5bb6115a418885ab5594da1ea01b7d13f317f33ca"
+  },
+  {
+    "bytes": 23155,
+    "path": "Solver.cpp",
+    "sha256": "ae3a5ff9f0b2c4441ff3c326445f61ecff57e5c52d22087b97f1de6737fd8e69"
+  },
+  {
+    "bytes": 16319,
+    "path": "Solver.h",
+    "sha256": "25a6699f93b10c820f8ddeeb4ea18e1a4f641e3e4b370f2e6ded22be3339ca5a"
+  },
+  {
+    "bytes": 7677,
+    "path": "SolverTypes.h",
+    "sha256": "b4ea347458c48256bacc26cf3f84525e910551c35371405dd3f71e4bec6d4495"
+  },
+  {
+    "bytes": 3205,
+    "path": "Sort.h",
+    "sha256": "bb6aed3fc9be06fdc7a6c7cf1d9142624e0f0325b0c711a2bc81925a15b81c08"
+  },
+  {
+    "bytes": 5754,
+    "path": "Vec.h",
+    "sha256": "5288617e4b009bfa5a3cb3b3fae742e529a0df232ae09d00d217ff8fd40ced5c"
+  },
+  {
+    "bytes": 4093122,
+    "path": "long.cnf",
+    "sha256": "a3d486187612a8479c928546bf403c9a7ee7903bb0a8df0f599671b0e194f153"
+  },
+  {
+    "bytes": 579,
+    "path": "minisat.reference_output",
+    "sha256": "85b5fe226e120f2275003a6f2f4a7373ce28eebc54bc4b8f45a5da936dd87ec0"
+  },
+  {
+    "bytes": 581,
+    "path": "minisat.reference_output.small",
+    "sha256": "ecc8d3bb122c474d96c255d4fc04e199486d323ef9eea70e7389c6752ae038fe"
+  },
+  {
+    "bytes": 4076833,
+    "path": "short.cnf",
+    "sha256": "9ab7fdfde46107cf8107ec1eba4234caff83a59ea3bc0c7fd5830c0ab07290cd"
+  },
+  {
+    "bytes": 828212,
+    "path": "small.cnf",
+    "sha256": "901276396b29234802b08294ac3af7c8534ac66663117f9399e1364a4d1f4f2f"
+  }
+]

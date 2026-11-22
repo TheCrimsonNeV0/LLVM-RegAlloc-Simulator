@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_greedy/lit-verify/lit.json",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_greedy/build/MultiSource/Applications/minisat/minisat.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 0.6229,
+        "hash": "dd1000065a382133f9100406c1819ffd"
+      },
+      "name": "test-suite :: MultiSource/Applications/minisat/minisat.test"
+    }
+  ],
+  "output_sha256": {
+    "minisat.test.out": "ecc8d3bb122c474d96c255d4fc04e199486d323ef9eea70e7389c6752ae038fe"
+  },
+  "returncode": 0,
+  "runtime_seconds": 0.6324,
+  "status": "passed",
+  "system_seconds": 0.004,
+  "test_definition": "RUN: cd %S ; %S/minisat -verbosity=0 small.cnf\nVERIFY: %b/fpcmp-target -r 0.1 %o %S/minisat.reference_output.small\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_greedy/build/MultiSource/Applications/minisat/Output/minisat.test.time",
+      "real": 0.6324,
+      "sys": 0.004,
+      "user": 0.6229
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 0.6229,
+  "verification_wall_seconds": 0.7155104919947917
+}

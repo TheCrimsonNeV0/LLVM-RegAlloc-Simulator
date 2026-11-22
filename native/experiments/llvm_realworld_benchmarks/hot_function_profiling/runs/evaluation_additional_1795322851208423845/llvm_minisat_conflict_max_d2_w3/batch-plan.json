@@ -1,0 +1,16 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_max_d2_w3/build/MultiSource/Applications/minisat/minisat",
+    "-verbosity=0",
+    "small.cnf"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_max_d2_w3/build/MultiSource/Applications/minisat",
+  "env": {},
+  "expected_exit_code": 20,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 0.6265,
+  "repetitions": 2,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+}

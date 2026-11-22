@@ -1,0 +1,312 @@
+[
+  {
+    "all_user_self_sample_percent": 57.57575757575758,
+    "app_self_sample_percent": 59.7752808988764,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+    "hot": true,
+    "is_application": true,
+    "samples": 266,
+    "symbol": "HashLookup",
+    "workload": "llvm_mst"
+  },
+  {
+    "all_user_self_sample_percent": 19.48051948051948,
+    "app_self_sample_percent": 20.224719101123597,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+    "hot": true,
+    "is_application": true,
+    "samples": 90,
+    "symbol": "HashInsert",
+    "workload": "llvm_mst"
+  },
+  {
+    "all_user_self_sample_percent": 10.822510822510823,
+    "app_self_sample_percent": 11.235955056179776,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+    "hot": true,
+    "is_application": true,
+    "samples": 50,
+    "symbol": "MakeGraph",
+    "workload": "llvm_mst"
+  },
+  {
+    "all_user_self_sample_percent": 7.575757575757576,
+    "app_self_sample_percent": 7.865168539325842,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+    "hot": true,
+    "is_application": true,
+    "samples": 35,
+    "symbol": "hashfunc",
+    "workload": "llvm_mst"
+  },
+  {
+    "all_user_self_sample_percent": 43.958333333333336,
+    "app_self_sample_percent": 98.13953488372093,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+    "hot": true,
+    "is_application": true,
+    "samples": 211,
+    "symbol": "main",
+    "workload": "llvm_uuencode"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI14Double_pointer6DoubleEvT_S2_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI14double_pointerdEvT_S1_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z4testIP6DoubleS0_EvT_S2_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.63582966226138,
+    "app_self_sample_percent": 7.71513353115727,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 104,
+    "symbol": "_Z5test0PdS_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.5624082232011745,
+    "app_self_sample_percent": 7.640949554896142,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 103,
+    "symbol": "_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.5624082232011745,
+    "app_self_sample_percent": 7.640949554896142,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 103,
+    "symbol": "_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.5624082232011745,
+    "app_self_sample_percent": 7.640949554896142,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 103,
+    "symbol": "_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 7.5624082232011745,
+    "app_self_sample_percent": 7.640949554896142,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2",
+    "hot": true,
+    "is_application": true,
+    "samples": 103,
+    "symbol": "_Z4testIPddEvT_S1_T0_",
+    "workload": "llvm_stepanov"
+  },
+  {
+    "all_user_self_sample_percent": 3.386103781882146,
+    "app_self_sample_percent": 46.666666666666664,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+    "hot": true,
+    "is_application": true,
+    "samples": 231,
+    "symbol": "usqrt",
+    "workload": "llvm_basicmath"
+  },
+  {
+    "all_user_self_sample_percent": 2.125476399882732,
+    "app_self_sample_percent": 29.292929292929294,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+    "hot": true,
+    "is_application": true,
+    "samples": 145,
+    "symbol": "main",
+    "workload": "llvm_basicmath"
+  },
+  {
+    "all_user_self_sample_percent": 1.5977719143946056,
+    "app_self_sample_percent": 22.02020202020202,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+    "hot": true,
+    "is_application": true,
+    "samples": 109,
+    "symbol": "SolveCubic",
+    "workload": "llvm_basicmath"
+  },
+  {
+    "all_user_self_sample_percent": 44.99151103565365,
+    "app_self_sample_percent": 46.167247386759584,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+    "hot": true,
+    "is_application": true,
+    "samples": 265,
+    "symbol": "leval",
+    "workload": "llvm_siod"
+  },
+  {
+    "all_user_self_sample_percent": 20.882852292020374,
+    "app_self_sample_percent": 21.428571428571427,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+    "hot": true,
+    "is_application": true,
+    "samples": 123,
+    "symbol": "envlookup",
+    "workload": "llvm_siod"
+  },
+  {
+    "all_user_self_sample_percent": 9.67741935483871,
+    "app_self_sample_percent": 9.930313588850174,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+    "hot": true,
+    "is_application": true,
+    "samples": 57,
+    "symbol": "difference",
+    "workload": "llvm_siod"
+  },
+  {
+    "all_user_self_sample_percent": 5.942275042444821,
+    "app_self_sample_percent": 6.097560975609756,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+    "hot": true,
+    "is_application": true,
+    "samples": 35,
+    "symbol": "plus",
+    "workload": "llvm_siod"
+  },
+  {
+    "all_user_self_sample_percent": 78.66043613707166,
+    "app_self_sample_percent": 80.67092651757189,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_greedy/build/MultiSource/Applications/minisat/minisat",
+    "hot": true,
+    "is_application": true,
+    "samples": 505,
+    "symbol": "_ZN6Solver9propagateEv",
+    "workload": "llvm_minisat"
+  },
+  {
+    "all_user_self_sample_percent": 8.09968847352025,
+    "app_self_sample_percent": 8.30670926517572,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_greedy/build/MultiSource/Applications/minisat/minisat",
+    "hot": true,
+    "is_application": true,
+    "samples": 52,
+    "symbol": "_ZN6Solver7analyzeEP6ClauseR3vecI3LitERi",
+    "workload": "llvm_minisat"
+  },
+  {
+    "all_user_self_sample_percent": 78.43511450381679,
+    "app_self_sample_percent": 81.54761904761905,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+    "hot": true,
+    "is_application": true,
+    "samples": 411,
+    "symbol": "sgefa",
+    "workload": "llvm_sgefa"
+  },
+  {
+    "all_user_self_sample_percent": 10.877862595419847,
+    "app_self_sample_percent": 11.30952380952381,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+    "hot": true,
+    "is_application": true,
+    "samples": 57,
+    "symbol": "matgen",
+    "workload": "llvm_sgefa"
+  },
+  {
+    "all_user_self_sample_percent": 65.83679114799446,
+    "app_self_sample_percent": 68.68686868686869,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+    "hot": true,
+    "is_application": true,
+    "samples": 952,
+    "symbol": "hypre_BoomerAMGSeqRelax",
+    "workload": "llvm_amgmk"
+  },
+  {
+    "all_user_self_sample_percent": 26.970954356846473,
+    "app_self_sample_percent": 28.138528138528137,
+    "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+    "hot": true,
+    "is_application": true,
+    "samples": 390,
+    "symbol": "hypre_CSRMatrixMatvec",
+    "workload": "llvm_amgmk"
+  }
+]

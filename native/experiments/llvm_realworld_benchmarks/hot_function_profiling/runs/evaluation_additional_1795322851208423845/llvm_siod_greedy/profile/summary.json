@@ -1,0 +1,173 @@
+{
+  "application_resolved_samples": 574,
+  "application_samples": 574,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "c1c8ec0e1961c7d60ee7131488b2bed8489e94c923ed2e2d87c1d7e3d687c7af",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 44.99151103565365,
+      "app_self_sample_percent": 46.167247386759584,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 265,
+      "symbol": "leval"
+    },
+    {
+      "all_user_self_sample_percent": 20.882852292020374,
+      "app_self_sample_percent": 21.428571428571427,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 123,
+      "symbol": "envlookup"
+    },
+    {
+      "all_user_self_sample_percent": 9.67741935483871,
+      "app_self_sample_percent": 9.930313588850174,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 57,
+      "symbol": "difference"
+    },
+    {
+      "all_user_self_sample_percent": 5.942275042444821,
+      "app_self_sample_percent": 6.097560975609756,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 35,
+      "symbol": "plus"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 12,
+  "perf_data_bytes": 5015028,
+  "perf_data_sha256": "4076e7b0b605e08553ffdbb7e6f2dc9fb42a920af1818d9cf76767c1608601c5",
+  "profiled_batch_seconds": 1.161721154,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 44.99151103565365,
+      "app_self_sample_percent": 46.167247386759584,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 265,
+      "symbol": "leval"
+    },
+    {
+      "all_user_self_sample_percent": 20.882852292020374,
+      "app_self_sample_percent": 21.428571428571427,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 123,
+      "symbol": "envlookup"
+    },
+    {
+      "all_user_self_sample_percent": 9.67741935483871,
+      "app_self_sample_percent": 9.930313588850174,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 57,
+      "symbol": "difference"
+    },
+    {
+      "all_user_self_sample_percent": 5.942275042444821,
+      "app_self_sample_percent": 6.097560975609756,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 35,
+      "symbol": "plus"
+    },
+    {
+      "all_user_self_sample_percent": 4.584040747028863,
+      "app_self_sample_percent": 4.70383275261324,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": false,
+      "is_application": true,
+      "samples": 27,
+      "symbol": "lessp"
+    },
+    {
+      "all_user_self_sample_percent": 4.4142614601018675,
+      "app_self_sample_percent": 4.529616724738676,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": false,
+      "is_application": true,
+      "samples": 26,
+      "symbol": "leval_if"
+    },
+    {
+      "all_user_self_sample_percent": 3.395585738539898,
+      "app_self_sample_percent": 3.484320557491289,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": false,
+      "is_application": true,
+      "samples": 20,
+      "symbol": "gc_mark_and_sweep"
+    },
+    {
+      "all_user_self_sample_percent": 2.8862478777589136,
+      "app_self_sample_percent": 2.961672473867596,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": false,
+      "is_application": true,
+      "samples": 17,
+      "symbol": "leval_args"
+    },
+    {
+      "all_user_self_sample_percent": 0.6791171477079796,
+      "app_self_sample_percent": 0.6968641114982579,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": false,
+      "is_application": true,
+      "samples": 4,
+      "symbol": "gc_mark"
+    },
+    {
+      "all_user_self_sample_percent": 0.1697792869269949,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__strlen_avx2"
+    },
+    {
+      "all_user_self_sample_percent": 0.1697792869269949,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__times"
+    },
+    {
+      "all_user_self_sample_percent": 0.1697792869269949,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_int_malloc"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 589,
+  "unparsed_lines": []
+}

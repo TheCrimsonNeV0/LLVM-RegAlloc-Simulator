@@ -1,0 +1,73 @@
+{
+  "batch_wall_seconds": 3.7219134350016247,
+  "block": null,
+  "completed": 12,
+  "id": "llvm_basicmath_conflict_max_d2_w3",
+  "invocations": [
+    {
+      "returncode": 0,
+      "seconds": 0.314651084,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.30731012500000005,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.29033833800000003,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.28960362500000003,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.28101503,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.285961646,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.287265404,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.29012365900000003,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.290896822,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.281326518,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.28411519500000004,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.282246058,
+      "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 3.484853504,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

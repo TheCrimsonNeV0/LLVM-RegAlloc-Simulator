@@ -1,0 +1,25 @@
+{
+  "command": [
+    "perf",
+    "record",
+    "-q",
+    "-e",
+    "cpu_core/cycles/u",
+    "-F",
+    "499",
+    "--strict-freq",
+    "--call-graph",
+    "dwarf,8192",
+    "--user-callchains",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_conflict_max_d1_w2/profile/perf.data",
+    "--",
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/batch.py",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_conflict_max_d1_w2/batch.json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "{\"status\": \"passed\", \"runtime_seconds\": 9.853809325, \"batch_wall_seconds\": 9.85383436101256, \"completed\": 1, \"invocations\": [{\"seconds\": 9.853809325, \"returncode\": 0, \"stdout_sha256\": \"a9b9491c767900ec2f8e1a862038857c6c41e319182dc57f5d08695010d9774d\"}], \"timing_unit\": \"one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations\"}\n",
+  "wall_seconds": 10.115970450991881
+}

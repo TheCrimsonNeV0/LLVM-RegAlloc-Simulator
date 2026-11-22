@@ -1,0 +1,43 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 57.57575757575758,
+      "app_self_sample_percent": 59.7752808988764,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 266,
+      "symbol": "HashLookup"
+    },
+    {
+      "all_user_self_sample_percent": 19.48051948051948,
+      "app_self_sample_percent": 20.224719101123597,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 90,
+      "symbol": "HashInsert"
+    },
+    {
+      "all_user_self_sample_percent": 10.822510822510823,
+      "app_self_sample_percent": 11.235955056179776,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 50,
+      "symbol": "MakeGraph"
+    },
+    {
+      "all_user_self_sample_percent": 7.575757575757576,
+      "app_self_sample_percent": 7.865168539325842,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 35,
+      "symbol": "hashfunc"
+    }
+  ],
+  "profile_sha256": "fba5d16b59443a84d372c5bfb7fccfa43663e8b4625427ea5bf30989d9f054d4",
+  "source": "llvm_mst_greedy",
+  "status": "profiled"
+}

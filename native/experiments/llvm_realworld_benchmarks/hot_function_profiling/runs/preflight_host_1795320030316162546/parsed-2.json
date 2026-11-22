@@ -1,0 +1,36 @@
+{
+  "application_resolved_samples": 650,
+  "application_samples": 650,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "events": [
+    "cpu-clock:u"
+  ],
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 100.0,
+      "app_self_sample_percent": 100.0,
+      "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+      "hot": true,
+      "is_application": true,
+      "samples": 650,
+      "symbol": "profile_inner"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 0,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 100.0,
+      "app_self_sample_percent": 100.0,
+      "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+      "hot": true,
+      "is_application": true,
+      "samples": 650,
+      "symbol": "profile_inner"
+    }
+  ],
+  "threshold_percent": 5,
+  "total_samples": 650,
+  "unparsed_lines": []
+}

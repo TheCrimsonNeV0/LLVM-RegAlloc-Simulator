@@ -1,0 +1,17 @@
+{
+  "command": [
+    "${CHECKOUT}/build/stock-bin/clang",
+    "--driver-mode=g++",
+    "-O3",
+    "-march=x86-64-v3",
+    "-resource-dir",
+    "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "${CHECKOUT}/build/hot-function-startup/1795321374116051754/empty.cpp",
+    "-o",
+    "${CHECKOUT}/build/hot-function-startup/1795321374116051754/empty-cpp"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "",
+  "wall_seconds": 0.32882967600016855
+}

@@ -1,0 +1,8 @@
+{
+  "_start": "_start",
+  "do_encode": "do_encode",
+  "encode": "encode",
+  "encode_char": "encode_char",
+  "encode_line": "encode_line",
+  "main": "main"
+}

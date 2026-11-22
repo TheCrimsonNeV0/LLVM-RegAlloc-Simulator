@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 653  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5916983846\n#\n# Overhead\t     Samples\tShared Object       \tSymbol                                                           \tIPC   [IPC Coverage]\n 80.31% \t 517        \tminisat             \t[.] _ZN6Solver9propagateEv                                       \t-      -            \n 6.99%  \t 45         \tminisat             \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi                     \t-      -            \n 3.82%  \t 25         \tminisat             \t[.] _ZN6Solver13pickBranchLitEid                                 \t-      -            \n 3.58%  \t 23         \tminisat             \t[.] _ZN6Solver12litRedundantE3Litj                               \t-      -            \n 1.73%  \t 11         \tminisat             \t[.] _ZN6Solver6searchEii                                         \t-      -            \n 0.92%  \t 6          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi                     \t-      -            \n 0.31%  \t 2          \tminisat             \t[.] _ZN6Solver8simplifyEv                                        \t-      -            \n 0.29%  \t 3          \tpython3.12          \t[.] _PyEval_EvalFrameDefault                                     \t-      -            \n 0.27%  \t 2          \tminisat             \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE                  \t-      -            \n 0.16%  \t 1          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_\t-      -            \n 0.16%  \t 1          \t[unknown]           \t[k] 0xffffffff87e00b90                                           \t-      -            \n 0.13%  \t 1          \tlibc.so.6           \t[.] _int_malloc                                                  \t-      -            \n 0.13%  \t 1          \tld-linux-x86-64.so.2\t[.] _dl_relocate_object_no_relro                                 \t-      -            \n 0.13%  \t 1          \tpython3.12          \t[.] dict_traverse                                                \t-      -            \n 0.13%  \t 1          \tpython3.12          \t[.] type_new                                                     \t-      -            \n 0.12%  \t 1          \tlibc.so.6           \t[.] pthread_mutex_lock@@GLIBC_2.2.5                              \t-      -            \n 0.11%  \t 1          \tminisat             \t[.] _ZL8parseIntI12StreamBufferEiRT_                             \t-      -            \n 0.11%  \t 1          \tpython3.12          \t[.] _PyTuple_FromArraySteal                                      \t-      -            \n 0.11%  \t 1          \tminisat             \t[.] _Z4sortI3Lit16LessThan_defaultIS0_EEvPT_iT0_                 \t-      -            \n 0.10%  \t 1          \tpython3.12          \t[.] OPENSSL_LH_free                                              \t-      -            \n 0.10%  \t 1          \tpython3.12          \t[.] gc_collect_main.llvm.12708884480810615701                    \t-      -            \n 0.10%  \t 1          \tpython3.12          \t[.] hashtable_unicode_hash.llvm.9405799312797674166              \t-      -            \n 0.09%  \t 2          \tpython3.12          \t[.] PyDict_SetItem                                               \t-      -            \n 0.07%  \t 2          \tpython3.12          \t[.] _Py_hashtable_get_entry_generic                              \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] PyUnicode_InternFromString                                   \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] _PyStaticCode_Init                                           \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.06152715200732928
+}

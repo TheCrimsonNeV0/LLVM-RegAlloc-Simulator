@@ -1,0 +1,39 @@
+{
+  "parent": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+  "branch": "codex/llvm-hot-function-profiling",
+  "accepted_runtime_samples": 690,
+  "accepted_compilation_samples": 181,
+  "complete_comparable_cases": 23,
+  "baseline_profiled_workloads": [
+    "llvm_amgmk",
+    "llvm_basicmath",
+    "llvm_minisat",
+    "llvm_mst",
+    "llvm_sgefa",
+    "llvm_siod",
+    "llvm_stepanov",
+    "llvm_uuencode"
+  ],
+  "timed_workloads": [
+    "llvm_amgmk",
+    "llvm_basicmath",
+    "llvm_minisat",
+    "llvm_mst",
+    "llvm_stepanov",
+    "llvm_uuencode"
+  ],
+  "external_timeout_cases": [
+    "llvm_siod_conflict_max_d1_w2",
+    "llvm_siod_conflict_max_d2_w3",
+    "llvm_siod_conflict_sum_d2_w3",
+    "llvm_sgefa_conflict_max_d1_w2",
+    "llvm_sgefa_conflict_max_d2_w3",
+    "llvm_sgefa_conflict_sum_d2_w3",
+    "llvm_amgmk_conflict_sum_d2_w3"
+  ],
+  "no_confirmed_runtime_improvement": true,
+  "full_raw_perf_data_published": false,
+  "portable_decoded_export_published": true,
+  "llvm_rebuilt_for_extension": false,
+  "perf_event_paranoid_at_audit": "2"
+}

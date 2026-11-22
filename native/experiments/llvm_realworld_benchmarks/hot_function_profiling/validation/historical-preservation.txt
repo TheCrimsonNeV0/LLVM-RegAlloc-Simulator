@@ -1,0 +1,2 @@
+git diff 4ee5532 --name-only excluding only this extension: empty. Allocator, LLVM integration, Experiments 1–3 and previous Experiment 4 source/data unchanged.
+Parent dataset inventory verifies all 318 preserved files.

@@ -1,0 +1,7 @@
+{
+  "status": "excluded_contended_diagnostic_attempt",
+  "reason": "Ninja placed jobs in separate process groups. The inherited timeout helper killed the build process group but left four compiler-job sessions running. Later preflight timings and profiling overhead in this cohort were contaminated; no normal runtime samples were collected. Hardware self-sample exports are retained as diagnostic evidence, not primary evaluation. A separate exact-byte reference-capture bug affected siod. A fresh isolated repeat is required.",
+  "cleanup": "diagnostics/cleanup-owned.json",
+  "historical_parent_unchanged": true,
+  "initial_cohort_unaffected": "initial campaign completed before this cohort and had zero timeout events"
+}

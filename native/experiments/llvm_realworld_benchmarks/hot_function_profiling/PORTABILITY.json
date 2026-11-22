@@ -1,0 +1,5 @@
+{
+  "portable_decoded_samples_published": true,
+  "projection": "collector checkout/home prefixes and collector names redacted; decoded sample paths projected consistently; numeric observations unchanged; export hashes refer to committed portable archives; raw perf-data/ELF hashes unchanged",
+  "raw_perf_data_published": false
+}

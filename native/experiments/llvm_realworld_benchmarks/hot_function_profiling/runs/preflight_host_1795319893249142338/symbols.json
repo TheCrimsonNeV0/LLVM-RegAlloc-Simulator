@@ -1,0 +1,13 @@
+{
+  "command": [
+    "nm",
+    "-n",
+    "-S",
+    "--defined-only",
+    "${CHECKOUT}/build/hot-function-profiling/1795319893249142338/known-probe"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "0000000000001000 T _init\n0000000000001050 0000000000000026 T _start\n0000000000001080 t deregister_tm_clones\n00000000000010b0 t register_tm_clones\n00000000000010f0 t __do_global_dtors_aux\n0000000000001130 t frame_dummy\n0000000000001140 0000000000000053 T profile_inner\n00000000000011a0 0000000000000023 T profile_outer\n00000000000011d0 0000000000000023 T main\n00000000000011f4 T _fini\n0000000000002000 0000000000000004 R _IO_stdin_used\n000000000000200c r __GNU_EH_FRAME_HDR\n0000000000002118 r __FRAME_END__\n0000000000002140 0000000000000020 r __abi_tag\n0000000000003dd0 d __frame_dummy_init_array_entry\n0000000000003dd8 d __do_global_dtors_aux_fini_array_entry\n0000000000003de0 d _DYNAMIC\n0000000000003fe8 d _GLOBAL_OFFSET_TABLE_\n0000000000004008 D __data_start\n0000000000004008 W data_start\n0000000000004010 D __dso_handle\n0000000000004018 D __TMC_END__\n0000000000004018 B __bss_start\n0000000000004018 D _edata\n0000000000004018 0000000000000001 b completed.0\n0000000000004020 B _end\n",
+  "wall_seconds": 0.002609007991850376
+}

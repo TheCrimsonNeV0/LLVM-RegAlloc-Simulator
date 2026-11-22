@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--show-nr-samples",
+    "--call-graph",
+    "none",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/event-2.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 650  of event 'cpu-clock:u'\n# Event count (approx.): 1302605200\n#\n# Overhead\t     Samples\tShared Object\tSymbol           \tIPC   [IPC Coverage]\n 100.00%\t 650        \tknown-probe  \t[.] profile_inner\t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.015780892994371243
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 637  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5834774789\n#\n# Overhead\t     Samples\tShared Object       \tSymbol                                                           \tIPC   [IPC Coverage]\n 79.47% \t 500        \tminisat             \t[.] _ZN6Solver9propagateEv                                       \t-      -            \n 7.65%  \t 48         \tminisat             \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi                     \t-      -            \n 3.96%  \t 25         \tminisat             \t[.] _ZN6Solver12litRedundantE3Litj                               \t-      -            \n 3.81%  \t 24         \tminisat             \t[.] _ZN6Solver13pickBranchLitEid                                 \t-      -            \n 2.56%  \t 16         \tminisat             \t[.] _ZN6Solver6searchEii                                         \t-      -            \n 0.48%  \t 3          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi                     \t-      -            \n 0.25%  \t 2          \tminisat             \t[.] _ZL8parseIntI12StreamBufferEiRT_                             \t-      -            \n 0.19%  \t 2          \tpython3.12          \t[.] _PyEval_EvalFrameDefault                                     \t-      -            \n 0.16%  \t 1          \tminisat             \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE                  \t-      -            \n 0.16%  \t 1          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_\t-      -            \n 0.16%  \t 1          \tpython3.12          \t[.] gc_collect_main.llvm.12708884480810615701                    \t-      -            \n 0.13%  \t 1          \tminisat             \t[.] _Z4sortI3Lit16LessThan_defaultIS0_EEvPT_iT0_                 \t-      -            \n 0.13%  \t 1          \tld-linux-x86-64.so.2\t[.] do_lookup_x                                                  \t-      -            \n 0.13%  \t 1          \tpython3.12          \t[.] PyObject_GenericGetAttr                                      \t-      -            \n 0.13%  \t 1          \tminisat             \t[.] _ZN6Solver9addClauseER3vecI3LitE                             \t-      -            \n 0.12%  \t 1          \tpython3.12          \t[.] _PyCode_New                                                  \t-      -            \n 0.11%  \t 1          \tpython3.12          \t[.] unicode_iter                                                 \t-      -            \n 0.10%  \t 1          \tpython3.12          \t[.] PyDict_GetItemWithError                                      \t-      -            \n 0.10%  \t 1          \tlibc.so.6           \t[.] __memset_avx2_unaligned_erms                                 \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] PyImport_ImportModuleLevelObject                             \t-      -            \n 0.05%  \t 1          \tpython3.12          \t[.] PyObject_GenericSetAttr                                      \t-      -            \n 0.03%  \t 1          \tpython3.12          \t[.] hashtable_unicode_compare.llvm.9405799312797674166           \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] PyUnicode_FromString                                         \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] _PyStaticCode_Init                                           \t-      -            \n 0.02%  \t 1          \tpython3.12          \t[.] pysiphash                                                    \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.05848801200045273
+}

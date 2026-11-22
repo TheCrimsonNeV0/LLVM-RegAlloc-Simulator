@@ -1,0 +1,23 @@
+{
+  "batch_wall_seconds": 1.2447655709984247,
+  "block": null,
+  "completed": 2,
+  "id": "llvm_minisat_greedy",
+  "invocations": [
+    {
+      "returncode": 20,
+      "seconds": 0.623929766,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    },
+    {
+      "returncode": 20,
+      "seconds": 0.620778599,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 1.2447083650000001,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "address": 20224,
+    "bytes": 2936,
+    "code_sha256": "93ae1587b4454ebc931c7d10c922a62e16f3d92e4972679f79a2536bba573085",
+    "instructions": 708,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/laplace.c:45",
+    "symbol": "GenerateSeqLaplacian"
+  },
+  {
+    "address": 19600,
+    "bytes": 5,
+    "code_sha256": "f953284a91c32c8686d08f0cae8685922cd745371a4acab459204f72487ea4a5",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_error.c:51",
+    "symbol": "HYPRE_CheckError"
+  },
+  {
+    "address": 19616,
+    "bytes": 181,
+    "code_sha256": "fed1f0fbb07b232a08fdb39dbd542a54a0ad9c0d9a1b2aa3aac3e88f2195ec69",
+    "instructions": 53,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_error.c:56",
+    "symbol": "HYPRE_DescribeError"
+  },
+  {
+    "address": 19584,
+    "bytes": 7,
+    "code_sha256": "fa34d4e83453f2bca96b516729c6bbdfddad4733d9f62723899025757865bd33",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_error.c:47",
+    "symbol": "HYPRE_GetError"
+  },
+  {
+    "address": 19808,
+    "bytes": 13,
+    "code_sha256": "4ebaf36678f1fc812e7a74ffaa9a51b3a84ea9b555556af2e4b9828fbcf932cb",
+    "instructions": 5,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_error.c:75",
+    "symbol": "HYPRE_GetErrorArg"
+  },
+  {
+    "address": 4432,
+    "bytes": 38,
+    "code_sha256": "4581fd34c95c16c702472b2b9a5a235a20e55598832fde854810fd4cc4cac7c8",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 25008,
+    "bytes": 809,
+    "code_sha256": "1f594919c159606ee42a97424c715a582ad84e028ed6bbf6d1d24dd602cbe192",
+    "instructions": 203,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/relax.c:46",
+    "symbol": "hypre_BoomerAMGSeqRelax"
+  },
+  {
+    "address": 19984,
+    "bytes": 100,
+    "code_sha256": "e1ecbbf6cbd59e3bc2c7af239c7556af4667da9e1ee3276cfeaa1046876a5a38",
+    "instructions": 33,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_memory.c:124",
+    "symbol": "hypre_CAlloc"
+  },
+  {
+    "address": 7328,
+    "bytes": 1484,
+    "code_sha256": "c1748325f93d931f67b40113ac1b514c921ed21fc3cfa55f06a1e6f8b6ed76d3",
+    "instructions": 375,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:360",
+    "symbol": "hypre_CSRMatrixClone"
+  },
+  {
+    "address": 6512,
+    "bytes": 806,
+    "code_sha256": "38d74baf2e61ba8a8048bb0b0de06869474f3ba4c181252523088abd82ccf3b1",
+    "instructions": 190,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:315",
+    "symbol": "hypre_CSRMatrixCopy"
+  },
+  {
+    "address": 4672,
+    "bytes": 76,
+    "code_sha256": "df4e177f111a004fb7591a2eb54f214df5150323375cb03162932c6158f45f52",
+    "instructions": 23,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:45",
+    "symbol": "hypre_CSRMatrixCreate"
+  },
+  {
+    "address": 4752,
+    "bytes": 98,
+    "code_sha256": "9cc3be04ff15f6cdc35404f0a6586588743d314549e48376d048eb79bf3f6513",
+    "instructions": 26,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:74",
+    "symbol": "hypre_CSRMatrixDestroy"
+  },
+  {
+    "address": 4864,
+    "bytes": 118,
+    "code_sha256": "023fac3a0ce765df2b71c60fa660a5f461df0d26774d72a6b8aacbd6f063c63b",
+    "instructions": 41,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:96",
+    "symbol": "hypre_CSRMatrixInitialize"
+  },
+  {
+    "address": 13328,
+    "bytes": 2241,
+    "code_sha256": "41a569e78f96874f0b5aa697f061529d0b270aad31f0a2303797cc43dab7a5bf",
+    "instructions": 525,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matvec.c:49",
+    "symbol": "hypre_CSRMatrixMatvec"
+  },
+  {
+    "address": 15584,
+    "bytes": 1489,
+    "code_sha256": "663e808b8ab994ae1015a381ef4ccd3064b7f1fa1bdd7a83daa637fd08e80b6c",
+    "instructions": 368,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matvec.c:223",
+    "symbol": "hypre_CSRMatrixMatvecT"
+  },
+  {
+    "address": 17088,
+    "bytes": 2480,
+    "code_sha256": "f1e07af086df9ad1a5d7f76ac26538d6a7474c786f48f93c4e32e55d4fa63686",
+    "instructions": 591,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matvec.c:409",
+    "symbol": "hypre_CSRMatrixMatvec_FF"
+  },
+  {
+    "address": 6176,
+    "bytes": 332,
+    "code_sha256": "59f8eacb16a19de9bb207eca2c79274e734a7d7ab6abb645b3c82811a97881df",
+    "instructions": 92,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:252",
+    "symbol": "hypre_CSRMatrixPrint"
+  },
+  {
+    "address": 5632,
+    "bytes": 541,
+    "code_sha256": "0791501b819b41a821e4567e0bbf2e8e3c2ddaeb6f83cc44386766b59372b076",
+    "instructions": 142,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:182",
+    "symbol": "hypre_CSRMatrixRead"
+  },
+  {
+    "address": 4992,
+    "bytes": 6,
+    "code_sha256": "f497128edf4bae53db782c0a525afba17dc91deeea2195ce96c38cc41e629dfe",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:125",
+    "symbol": "hypre_CSRMatrixSetDataOwner"
+  },
+  {
+    "address": 5008,
+    "bytes": 618,
+    "code_sha256": "34aec49143a3a7feabe1199b5ef5693aa2e0633dbbad74845527fb87a562e16f",
+    "instructions": 168,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:141",
+    "symbol": "hypre_CSRMatrixSetRownnz"
+  },
+  {
+    "address": 8816,
+    "bytes": 4500,
+    "code_sha256": "95b87e25deccc0be93041409f0573a1254dffb7c709965945749ab5319d87453",
+    "instructions": 1133,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/csr_matrix.c:406",
+    "symbol": "hypre_CSRMatrixUnion"
+  },
+  {
+    "address": 20208,
+    "bytes": 10,
+    "code_sha256": "75972902ba156fceabb161b85e39a7df98b9dc0ade018c2e1dacdf760742dd47",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_memory.c:203",
+    "symbol": "hypre_Free"
+  },
+  {
+    "address": 19888,
+    "bytes": 93,
+    "code_sha256": "a3abc7f81574c9e8754a251fb561693158e7959107c9bcbe648a208ea73eba5a",
+    "instructions": 31,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_memory.c:89",
+    "symbol": "hypre_MAlloc"
+  },
+  {
+    "address": 19824,
+    "bytes": 58,
+    "code_sha256": "40e088ed39d157f8c046cf560bd02295e5e4ea7266cc6c4ee58dce3e75a0d782",
+    "instructions": 16,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_memory.c:74",
+    "symbol": "hypre_OutOfMemory"
+  },
+  {
+    "address": 20096,
+    "bytes": 111,
+    "code_sha256": "16a87971a64a0279c7726d5927f23674d65ba60605509f4ae37878434c0d3921",
+    "instructions": 35,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_memory.c:160",
+    "symbol": "hypre_ReAlloc"
+  },
+  {
+    "address": 25888,
+    "bytes": 56,
+    "code_sha256": "65eb91ca7a8f7997eb0858f2439394ef5934eade75488ba52058ef7e3099c601",
+    "instructions": 18,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:67",
+    "symbol": "hypre_SeqMultiVectorCreate"
+  },
+  {
+    "address": 28160,
+    "bytes": 518,
+    "code_sha256": "ed39cb780a4989320ac223be37262ef8f2b5a8021d2f57de6bd55d09febc708b",
+    "instructions": 108,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:381",
+    "symbol": "hypre_SeqVectorAxpy"
+  },
+  {
+    "address": 27264,
+    "bytes": 508,
+    "code_sha256": "ad32b7b4a4eafe8ee872a4a2a42f952b9357d2007117d5e5d1bcc856b7b650f1",
+    "instructions": 131,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:302",
+    "symbol": "hypre_SeqVectorCloneDeep"
+  },
+  {
+    "address": 27776,
+    "bytes": 175,
+    "code_sha256": "b9dbd76d20cebd679472e854c501ba93ea6c43fbeb1878f50f9f37b7ef28c51f",
+    "instructions": 55,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:324",
+    "symbol": "hypre_SeqVectorCloneShallow"
+  },
+  {
+    "address": 26896,
+    "bytes": 365,
+    "code_sha256": "49b4862fcbd4b7824d3648b218bc40e7781563aed86e962f0e04caa63b90c450",
+    "instructions": 90,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:287",
+    "symbol": "hypre_SeqVectorCopy"
+  },
+  {
+    "address": 25824,
+    "bytes": 51,
+    "code_sha256": "6f24d512788d727c7b1e1af213ff77fdb78cfff3005ff8e277af3739b7abbd5a",
+    "instructions": 13,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:44",
+    "symbol": "hypre_SeqVectorCreate"
+  },
+  {
+    "address": 25952,
+    "bytes": 42,
+    "code_sha256": "f35a47de3b61c0fdfeb20aed53dafdbaa51b51882603d81e219414e5317ec223",
+    "instructions": 15,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:82",
+    "symbol": "hypre_SeqVectorDestroy"
+  },
+  {
+    "address": 26000,
+    "bytes": 105,
+    "code_sha256": "78e07c21b7ad55a5946e6c2dc83de840d277744bcbfd684ef02ec88436c011fe",
+    "instructions": 37,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:100",
+    "symbol": "hypre_SeqVectorInitialize"
+  },
+  {
+    "address": 28688,
+    "bytes": 212,
+    "code_sha256": "e29805ceae969baa02e5cc24ff6c288c6a8df162cc65177d423d3122cc9da5b7",
+    "instructions": 52,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:405",
+    "symbol": "hypre_SeqVectorInnerProd"
+  },
+  {
+    "address": 26336,
+    "bytes": 368,
+    "code_sha256": "54b7fdfd0240433a56ce9e93c47ccac5c15997bd23125c8a636295abf489bfe9",
+    "instructions": 105,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:189",
+    "symbol": "hypre_SeqVectorPrint"
+  },
+  {
+    "address": 26128,
+    "bytes": 203,
+    "code_sha256": "ee1353c4349088f893bedbd266ec69e798547146d5b10ed3196d4310b3e3a86b",
+    "instructions": 58,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:147",
+    "symbol": "hypre_SeqVectorRead"
+  },
+  {
+    "address": 27952,
+    "bytes": 200,
+    "code_sha256": "9327f6af298ff52d853d87bcbef968384f74d83f693c7c29cb226a9ec0db29b8",
+    "instructions": 55,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:355",
+    "symbol": "hypre_SeqVectorScale"
+  },
+  {
+    "address": 26704,
+    "bytes": 179,
+    "code_sha256": "ae2f179d3b9d6a71585195ddb9a834d79e0e2817e636dae760b197e9c83bf2b4",
+    "instructions": 50,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:260",
+    "symbol": "hypre_SeqVectorSetConstantValues"
+  },
+  {
+    "address": 26112,
+    "bytes": 6,
+    "code_sha256": "4e46ffdd0239580b452bfa2bb2dba4dfe4ef08a95b37280dd6d076253a3806b3",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:136",
+    "symbol": "hypre_SeqVectorSetDataOwner"
+  },
+  {
+    "address": 28912,
+    "bytes": 142,
+    "code_sha256": "cca013bd239f05aba9e3a1b8f7a07bd6703ec884e5cfd19393d95da2d57594b4",
+    "instructions": 38,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/vector.c:423",
+    "symbol": "hypre_VectorSumElts"
+  },
+  {
+    "address": 19568,
+    "bytes": 7,
+    "code_sha256": "2d8347bc104be5b0ccb55fc4244d2b69104da27886ea7031b6910a35fac52914",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/hypre_error.c:36",
+    "symbol": "hypre_error_handler"
+  },
+  {
+    "address": 23168,
+    "bytes": 362,
+    "code_sha256": "38530dd0fe85a8607792773a2beb052d3c3336705e87b5bb96473ba866721e91",
+    "instructions": 76,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/main.c:35",
+    "symbol": "main"
+  },
+  {
+    "address": 24560,
+    "bytes": 435,
+    "code_sha256": "13980ac3f30c8771b330b31a331b3a5d4753076ffd5e6dcff508f17e8337a422",
+    "instructions": 104,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/main.c:240",
+    "symbol": "test_Axpy"
+  },
+  {
+    "address": 23536,
+    "bytes": 528,
+    "code_sha256": "4855ccb05b06004c33da0b257f2d7030be0b29a4eab2234e659ba6624d64ba0e",
+    "instructions": 116,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/main.c:119",
+    "symbol": "test_Matvec"
+  },
+  {
+    "address": 24064,
+    "bytes": 483,
+    "code_sha256": "54e779470d836a0f28cf983ab97a5baa4d51cf2901c533471f4f99c341ff0c33",
+    "instructions": 106,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/main.c:181",
+    "symbol": "test_Relax"
+  }
+]

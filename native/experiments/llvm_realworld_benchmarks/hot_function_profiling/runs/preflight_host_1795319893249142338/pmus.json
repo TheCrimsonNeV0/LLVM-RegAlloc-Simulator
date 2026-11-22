@@ -1,0 +1,112 @@
+{
+  "breakpoint": {
+    "type": "5"
+  },
+  "cpu_atom": {
+    "caps/max_precise": "3",
+    "cpus": "12-19",
+    "type": "10"
+  },
+  "cpu_core": {
+    "caps/max_precise": "3",
+    "cpus": "0-11",
+    "type": "4"
+  },
+  "cstate_core": {
+    "cpumask": "0,2,4,6,8,10,12-19",
+    "type": "29"
+  },
+  "cstate_pkg": {
+    "cpumask": "0",
+    "type": "30"
+  },
+  "i915": {
+    "cpumask": "0",
+    "type": "32"
+  },
+  "intel_bts": {
+    "type": "11"
+  },
+  "intel_pt": {
+    "type": "12"
+  },
+  "kprobe": {
+    "type": "8"
+  },
+  "msr": {
+    "type": "13"
+  },
+  "power": {
+    "cpumask": "0",
+    "type": "31"
+  },
+  "software": {
+    "type": "1"
+  },
+  "tracepoint": {
+    "type": "2"
+  },
+  "uncore_arb_0": {
+    "cpumask": "0",
+    "type": "22"
+  },
+  "uncore_arb_1": {
+    "cpumask": "0",
+    "type": "23"
+  },
+  "uncore_cbox_0": {
+    "cpumask": "0",
+    "type": "14"
+  },
+  "uncore_cbox_1": {
+    "cpumask": "0",
+    "type": "15"
+  },
+  "uncore_cbox_2": {
+    "cpumask": "0",
+    "type": "16"
+  },
+  "uncore_cbox_3": {
+    "cpumask": "0",
+    "type": "17"
+  },
+  "uncore_cbox_4": {
+    "cpumask": "0",
+    "type": "18"
+  },
+  "uncore_cbox_5": {
+    "cpumask": "0",
+    "type": "19"
+  },
+  "uncore_cbox_6": {
+    "cpumask": "0",
+    "type": "20"
+  },
+  "uncore_cbox_7": {
+    "cpumask": "0",
+    "type": "21"
+  },
+  "uncore_clock": {
+    "cpumask": "0",
+    "type": "24"
+  },
+  "uncore_imc_0": {
+    "cpumask": "0",
+    "type": "25"
+  },
+  "uncore_imc_1": {
+    "cpumask": "0",
+    "type": "26"
+  },
+  "uncore_imc_free_running_0": {
+    "cpumask": "0",
+    "type": "27"
+  },
+  "uncore_imc_free_running_1": {
+    "cpumask": "0",
+    "type": "28"
+  },
+  "uprobe": {
+    "type": "9"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 1K of event 'cpu_core/cycles/u'\n# Event count (approx.): 13032042577\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                             \tIPC   [IPC Coverage]\n 66.33% \t 952        \tAMGmk        \t[.] hypre_BoomerAMGSeqRelax                        \t-      -            \n 26.92% \t 390        \tAMGmk        \t[.] hypre_CSRMatrixMatvec                          \t-      -            \n 3.14%  \t 45         \tlibc.so.6    \t[.] __memset_avx2_unaligned_erms                   \t-      -            \n 2.96%  \t 43         \tAMGmk        \t[.] hypre_SeqVectorAxpy                            \t-      -            \n 0.11%  \t 2          \tpython3.12   \t[.] r_object.llvm.17711787522551294505             \t-      -            \n 0.11%  \t 2          \tpython3.12   \t[.] _PyCode_New                                    \t-      -            \n 0.10%  \t 2          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                       \t-      -            \n 0.08%  \t 2          \t[unknown]    \t[k] 0xffffffff87e00b90                             \t-      -            \n 0.06%  \t 1          \tAMGmk        \t[.] GenerateSeqLaplacian                           \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] object_dealloc                                 \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] eat_alpha_numeric                              \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _PyObject_Malloc                               \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] PyObject_GenericSetAttr                        \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] pysiphash                                      \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] mro_implementation                             \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] hashtable_unicode_hash.llvm.9405799312797674166\t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.029906534997280687
+}

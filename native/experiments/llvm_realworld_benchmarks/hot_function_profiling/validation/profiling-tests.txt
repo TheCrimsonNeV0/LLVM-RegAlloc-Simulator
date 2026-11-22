@@ -1,0 +1,27 @@
+test_all_user_denominator (test_profiling.Profiling.test_all_user_denominator) ... ok
+test_batch_preserves_crlf_bytes (test_profiling.Profiling.test_batch_preserves_crlf_bytes) ... ok
+test_bootstrap_paired_blocks (test_profiling.Profiling.test_bootstrap_paired_blocks) ... ok
+test_hash_tampering (test_profiling.Profiling.test_hash_tampering) ... ok
+test_lost_header (test_profiling.Profiling.test_lost_header) ... ok
+test_matched_rounds_only (test_profiling.Profiling.test_matched_rounds_only) ... ok
+test_missing_leaf (test_profiling.Profiling.test_missing_leaf) ... ok
+test_missing_results_explicit (test_profiling.Profiling.test_missing_results_explicit) ... ok
+test_mnemonics_not_code_equivalence (test_profiling.Profiling.test_mnemonics_not_code_equivalence) ... ok
+test_no_ci_with_one_block (test_profiling.Profiling.test_no_ci_with_one_block) ... ok
+test_offsets_only_removed (test_profiling.Profiling.test_offsets_only_removed) ... ok
+test_pinned_manifest (test_profiling.Profiling.test_pinned_manifest) ... ok
+test_probe_reject_loss (test_profiling.Profiling.test_probe_reject_loss) ... ok
+test_probe_validation (test_profiling.Profiling.test_probe_validation) ... ok
+test_sample_colon_event (test_profiling.Profiling.test_sample_colon_event) ... ok
+test_sample_not_inclusive_count (test_profiling.Profiling.test_sample_not_inclusive_count) ... ok
+test_security_fields (test_profiling.Profiling.test_security_fields) ... ok
+test_timeout_kills_ninja_style_job_group (test_profiling.Profiling.test_timeout_kills_ninja_style_job_group) ... ok
+test_unknown_lost_not_zero (test_profiling.Profiling.test_unknown_lost_not_zero) ... ok
+test_unresolved_app_in_denominator (test_profiling.Profiling.test_unresolved_app_in_denominator) ... ok
+test_unsupported_line_preserved (test_profiling.Profiling.test_unsupported_line_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.627s
+
+OK
+ANALYSIS ${TEST_TMP}/analysis

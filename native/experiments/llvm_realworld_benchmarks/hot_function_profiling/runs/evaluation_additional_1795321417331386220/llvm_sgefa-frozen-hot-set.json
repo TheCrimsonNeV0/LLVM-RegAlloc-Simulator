@@ -1,0 +1,25 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 78.25242718446601,
+      "app_self_sample_percent": 81.57894736842105,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 403,
+      "symbol": "sgefa"
+    },
+    {
+      "all_user_self_sample_percent": 10.679611650485437,
+      "app_self_sample_percent": 11.133603238866396,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 55,
+      "symbol": "matgen"
+    }
+  ],
+  "profile_sha256": "eafeaf4ee65adaaef69d42a8f9cdb27014eac52602766168a44c693dbf364bfa",
+  "source": "llvm_sgefa_greedy",
+  "status": "profiled"
+}

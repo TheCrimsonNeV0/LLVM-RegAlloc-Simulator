@@ -1,0 +1,119 @@
+{
+  "application_resolved_samples": 1351,
+  "application_samples": 1351,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "3bee2af34787cc72d11ecec283bee26c5c0d4365e0a2c759acaf5dc0b83a7946",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 66.24022743425728,
+      "app_self_sample_percent": 68.9859363434493,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 932,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 26.652452025586353,
+      "app_self_sample_percent": 27.75721687638786,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 375,
+      "symbol": "hypre_CSRMatrixMatvec"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 12,
+  "perf_data_bytes": 11909132,
+  "perf_data_sha256": "52953e0fe27156762f476bc33dc304a15102e8a4b8d1a094dc655c4b644d9aac",
+  "profiled_batch_seconds": 2.803042215,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 66.24022743425728,
+      "app_self_sample_percent": 68.9859363434493,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 932,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 26.652452025586353,
+      "app_self_sample_percent": 27.75721687638786,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 375,
+      "symbol": "hypre_CSRMatrixMatvec"
+    },
+    {
+      "all_user_self_sample_percent": 2.985074626865672,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 42,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "all_user_self_sample_percent": 2.914001421464108,
+      "app_self_sample_percent": 3.0347890451517396,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 41,
+      "symbol": "hypre_SeqVectorAxpy"
+    },
+    {
+      "all_user_self_sample_percent": 0.14214641080312723,
+      "app_self_sample_percent": 0.14803849000740193,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 2,
+      "symbol": "GenerateSeqLaplacian"
+    },
+    {
+      "all_user_self_sample_percent": 0.07107320540156362,
+      "app_self_sample_percent": 0.07401924500370097,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "hypre_SeqVectorSetConstantValues"
+    },
+    {
+      "all_user_self_sample_percent": 0.07107320540156362,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__sysconf"
+    },
+    {
+      "all_user_self_sample_percent": 0.07107320540156362,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "cfree@GLIBC_2.2.5"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 1407,
+  "unparsed_lines": []
+}

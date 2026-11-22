@@ -1,0 +1,128 @@
+{
+  "application_resolved_samples": 504,
+  "application_samples": 504,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "0a328f0e6adc6ed854db0a61423646ab0372a89476e7f94c4d8eb566b25aeacd",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 78.43511450381679,
+      "app_self_sample_percent": 81.54761904761905,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 411,
+      "symbol": "sgefa"
+    },
+    {
+      "all_user_self_sample_percent": 10.877862595419847,
+      "app_self_sample_percent": 11.30952380952381,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 57,
+      "symbol": "matgen"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 14,
+  "perf_data_bytes": 4615500,
+  "perf_data_sha256": "40624da35fefa06ded70c1b17b64fee107a12b20d8e69f5599cbcfda540e44a8",
+  "profiled_batch_seconds": 1.0712550470000002,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 78.43511450381679,
+      "app_self_sample_percent": 81.54761904761905,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 411,
+      "symbol": "sgefa"
+    },
+    {
+      "all_user_self_sample_percent": 10.877862595419847,
+      "app_self_sample_percent": 11.30952380952381,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": true,
+      "is_application": true,
+      "samples": 57,
+      "symbol": "matgen"
+    },
+    {
+      "all_user_self_sample_percent": 3.6259541984732824,
+      "app_self_sample_percent": 3.7698412698412698,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": false,
+      "is_application": true,
+      "samples": 19,
+      "symbol": "sgesl"
+    },
+    {
+      "all_user_self_sample_percent": 1.9083969465648856,
+      "app_self_sample_percent": 1.9841269841269842,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": false,
+      "is_application": true,
+      "samples": 10,
+      "symbol": "isamax"
+    },
+    {
+      "all_user_self_sample_percent": 1.1450381679389312,
+      "app_self_sample_percent": 1.1904761904761905,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": false,
+      "is_application": true,
+      "samples": 6,
+      "symbol": "main"
+    },
+    {
+      "all_user_self_sample_percent": 0.7633587786259542,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 4,
+      "symbol": "__ieee754_pow_fma"
+    },
+    {
+      "all_user_self_sample_percent": 0.19083969465648856,
+      "app_self_sample_percent": 0.1984126984126984,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/build/MultiSource/Applications/sgefa/sgefa",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "free@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.19083969465648856,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_int_free_maybe_trim"
+    },
+    {
+      "all_user_self_sample_percent": 0.19083969465648856,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "unlink_chunk.isra.0"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_sgefa_greedy/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 524,
+  "unparsed_lines": []
+}

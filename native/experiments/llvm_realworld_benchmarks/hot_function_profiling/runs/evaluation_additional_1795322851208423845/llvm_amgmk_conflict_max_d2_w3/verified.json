@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/lit-verify/lit.json",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 2.9355,
+        "hash": "c6ccdf3044585eae339201d6b9aae44d"
+      },
+      "name": "test-suite :: MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk.test"
+    }
+  ],
+  "output_sha256": {
+    "AMGmk.test.out": "92cbcfdc42c14d0785b43ebd2257330e137bb9ff2ad26bb8ea27a8251001920e"
+  },
+  "returncode": 0,
+  "runtime_seconds": 2.9452,
+  "status": "passed",
+  "system_seconds": 0.009,
+  "test_definition": "RUN: cd %S ; %S/AMGmk \nVERIFY: %b/fpcmp-target %o %S/AMGmk.reference_output\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/Output/AMGmk.test.time",
+      "real": 2.9452,
+      "sys": 0.009,
+      "user": 2.9355
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 2.9355,
+  "verification_wall_seconds": 3.0264968999981647
+}

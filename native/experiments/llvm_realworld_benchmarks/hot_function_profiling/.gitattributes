@@ -1,0 +1,4 @@
+# Matplotlib's generated SVG serializers include insignificant path whitespace.
+*.svg -whitespace linguist-generated=true
+# Python's standard CSV dialect uses CRLF record terminators.
+*.csv whitespace=cr-at-eol

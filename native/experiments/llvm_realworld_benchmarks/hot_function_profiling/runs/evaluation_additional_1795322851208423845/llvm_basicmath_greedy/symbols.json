@@ -1,0 +1,50 @@
+[
+  {
+    "address": 7088,
+    "bytes": 746,
+    "code_sha256": "6dec04d82b4e8340bcea24c208c5fb178b334137d32b091078cf526a52781e09",
+    "instructions": 169,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath/cubic.c:18",
+    "symbol": "SolveCubic"
+  },
+  {
+    "address": 4272,
+    "bytes": 38,
+    "code_sha256": "deda4eb3c282c7cab27d7ef0b69b8c1228d534696de9d7ce74bef8ff87f1a28f",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 8080,
+    "bytes": 17,
+    "code_sha256": "9e8f4517cb2ca4e651cbdafab475c0a32ce8c6fba75e6fc57fdf3ce2fa1bff10",
+    "instructions": 3,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath/rad2deg.c:20",
+    "symbol": "deg2rad"
+  },
+  {
+    "address": 4512,
+    "bytes": 2569,
+    "code_sha256": "d42eb180b7ad1640141dacfd53a2832d1ad438a5209e9063fb7341519b69c4c2",
+    "instructions": 537,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath/basicmath.c:8",
+    "symbol": "main"
+  },
+  {
+    "address": 8048,
+    "bytes": 17,
+    "code_sha256": "7b63e2dd004fb10cc1d09b1935ea5fae08e60e26a7637f7ce9bc6cc30058602e",
+    "instructions": 4,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath/rad2deg.c:15",
+    "symbol": "rad2deg"
+  },
+  {
+    "address": 7840,
+    "bytes": 197,
+    "code_sha256": "707c933b6c25f730aae6e9f77ea0d2446d332c7c1d75eb2c9ade8e21159745a2",
+    "instructions": 53,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath/isqrt.c:46",
+    "symbol": "usqrt"
+  }
+]

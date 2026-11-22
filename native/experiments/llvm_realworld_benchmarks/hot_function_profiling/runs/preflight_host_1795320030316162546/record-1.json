@@ -1,0 +1,23 @@
+{
+  "command": [
+    "perf",
+    "record",
+    "-q",
+    "-e",
+    "cycles:u",
+    "-F",
+    "499",
+    "--call-graph",
+    "dwarf,8192",
+    "--user-callchains",
+    "--strict-freq",
+    "-o",
+    "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/event-1.data",
+    "--",
+    "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "18271067158097150336\n",
+  "wall_seconds": 1.342633496999042
+}

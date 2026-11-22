@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 480  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3866951580\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                              \tIPC   [IPC Coverage]\n 44.40% \t 211        \tuuencode     \t[.] main                                            \t-      -            \n 30.66% \t 145        \tlibc.so.6    \t[.] __strcat_avx2                                   \t-      -            \n 22.05% \t 105        \tlibc.so.6    \t[.] __strlen_avx2                                   \t-      -            \n 0.86%  \t 4          \tuuencode     \t[.] strlen@plt                                      \t-      -            \n 0.37%  \t 2          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                        \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] bytes_concat                                    \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] list_dealloc                                    \t-      -            \n 0.21%  \t 1          \tlibc.so.6    \t[.] __sigaction                                     \t-      -            \n 0.20%  \t 2          \tpython3.12   \t[.] pysiphash                                       \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] _PyObject_GetMethod.warm                        \t-      -            \n 0.19%  \t 1          \tpython3.12   \t[.] gc_collect_main.llvm.12708884480810615701       \t-      -            \n 0.14%  \t 1          \tpython3.12   \t[.] tok_get_normal_mode                             \t-      -            \n 0.11%  \t 1          \tpython3.12   \t[.] type_new                                        \t-      -            \n 0.07%  \t 1          \tpython3.12   \t[.] func_traverse                                   \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _Py_hashtable_get_entry_generic                 \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] intern_string_constants.llvm.1505437386728955317\t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _Py_hashtable_set                               \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03227493099984713
+}

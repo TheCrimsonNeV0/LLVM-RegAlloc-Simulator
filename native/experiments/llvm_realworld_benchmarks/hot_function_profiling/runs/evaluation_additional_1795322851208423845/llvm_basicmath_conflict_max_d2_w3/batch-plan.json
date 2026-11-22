@@ -1,0 +1,14 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d2_w3/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d2_w3/build/MultiSource/Benchmarks/MiBench/automotive-basicmath",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 0.0884,
+  "repetitions": 12,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207"
+}

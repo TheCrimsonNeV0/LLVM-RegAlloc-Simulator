@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 639  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5767191510\n#\n# Overhead\t     Samples\tShared Object       \tSymbol                                                           \tIPC   [IPC Coverage]\n 79.19% \t 500        \tminisat             \t[.] _ZN6Solver9propagateEv                                       \t-      -            \n 8.26%  \t 52         \tminisat             \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi                     \t-      -            \n 3.42%  \t 22         \tminisat             \t[.] _ZN6Solver13pickBranchLitEid                                 \t-      -            \n 2.84%  \t 18         \tminisat             \t[.] _ZN6Solver6searchEii                                         \t-      -            \n 2.70%  \t 17         \tminisat             \t[.] _ZN6Solver12litRedundantE3Litj                               \t-      -            \n 0.96%  \t 6          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi                     \t-      -            \n 0.63%  \t 4          \tminisat             \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE                  \t-      -            \n 0.51%  \t 4          \tminisat             \t[.] _ZL8parseIntI12StreamBufferEiRT_                             \t-      -            \n 0.29%  \t 2          \tpython3.12          \t[.] visit_decref                                                 \t-      -            \n 0.27%  \t 2          \tpython3.12          \t[.] _PyEval_EvalFrameDefault                                     \t-      -            \n 0.23%  \t 2          \tpython3.12          \t[.] r_object.llvm.17711787522551294505                           \t-      -            \n 0.16%  \t 1          \tminisat             \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_\t-      -            \n 0.14%  \t 1          \tminisat             \t[.] _ZN6Solver9addClauseER3vecI3LitE                             \t-      -            \n 0.14%  \t 2          \tpython3.12          \t[.] _PyObject_Malloc                                             \t-      -            \n 0.12%  \t 1          \tpython3.12          \t[.] type_new                                                     \t-      -            \n 0.07%  \t 1          \tpython3.12          \t[.] PyObject_GenericSetAttr                                      \t-      -            \n 0.03%  \t 2          \tpython3.12          \t[.] _PyCode_Quicken                                              \t-      -            \n 0.03%  \t 1          \tlibc.so.6           \t[.] _int_malloc                                                  \t-      -            \n 0.02%  \t 1          \tld-linux-x86-64.so.2\t[.] _dl_lookup_symbol_x                                          \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.030494834994897246
+}

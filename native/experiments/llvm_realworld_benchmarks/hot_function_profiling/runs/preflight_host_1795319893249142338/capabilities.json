@@ -1,0 +1,10 @@
+{
+  "command": [
+    "capsh",
+    "--print"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "Current: cap_wake_alarm=i\nBounding set =cap_chown,cap_dac_override,cap_dac_read_search,cap_fowner,cap_fsetid,cap_kill,cap_setgid,cap_setuid,cap_setpcap,cap_linux_immutable,cap_net_bind_service,cap_net_broadcast,cap_net_admin,cap_net_raw,cap_ipc_lock,cap_ipc_owner,cap_sys_module,cap_sys_rawio,cap_sys_chroot,cap_sys_ptrace,cap_sys_pacct,cap_sys_admin,cap_sys_boot,cap_sys_nice,cap_sys_resource,cap_sys_time,cap_sys_tty_config,cap_mknod,cap_lease,cap_audit_write,cap_audit_control,cap_setfcap,cap_mac_override,cap_mac_admin,cap_syslog,cap_wake_alarm,cap_block_suspend,cap_audit_read,cap_perfmon,cap_bpf,cap_checkpoint_restore\nAmbient set =\nCurrent IAB: cap_wake_alarm\nSecurebits: 00/0x0/1'b0 (no-new-privs=0)\n secure-noroot: no (unlocked)\n secure-no-suid-fixup: no (unlocked)\n secure-keep-caps: no (unlocked)\n secure-no-ambient-raise: no (unlocked)\nuid=1000(<collector>) euid=1000(<collector>)\ngid=1000(<collector>)\ngroups=4(<collector>),24(<collector>),27(<collector>),30(<collector>),46(<collector>),111(<collector>),974(<collector>),975(<collector>),976(<collector>),1000(<collector>)\nGuessed mode: HYBRID (4)\n",
+  "wall_seconds": 0.002042521009570919
+}

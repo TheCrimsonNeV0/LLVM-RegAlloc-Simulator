@@ -1,0 +1,650 @@
+{
+  "application_resolved_samples": 471,
+  "application_samples": 471,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "02fc50cdfd1062cb7059f21bda0faf6c017a4e1aba98e3550fceecb9d7c53cba",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 3.1538800058676837,
+      "app_self_sample_percent": 45.64755838641189,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 215,
+      "symbol": "usqrt"
+    },
+    {
+      "all_user_self_sample_percent": 2.185712190112953,
+      "app_self_sample_percent": 31.634819532908704,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 149,
+      "symbol": "main"
+    },
+    {
+      "all_user_self_sample_percent": 1.422913304972862,
+      "app_self_sample_percent": 20.59447983014862,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 97,
+      "symbol": "SolveCubic"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 761,
+  "perf_data_bytes": 58191404,
+  "perf_data_sha256": "7ac00377ce03d6cb231ee195eddf6ad631e8fe658ff324604cd40cc0743fe71e",
+  "profiled_batch_seconds": 13.064596018000001,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 29.294411031245417,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1997,
+      "symbol": "__printf_fp_buffer_1.isra.0"
+    },
+    {
+      "all_user_self_sample_percent": 8.49347220184832,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 579,
+      "symbol": "__printf_buffer"
+    },
+    {
+      "all_user_self_sample_percent": 7.041220478216224,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 480,
+      "symbol": "__mpn_mul_1"
+    },
+    {
+      "all_user_self_sample_percent": 5.295584567991785,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 361,
+      "symbol": "__mpn_divrem"
+    },
+    {
+      "all_user_self_sample_percent": 5.104884846706763,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 348,
+      "symbol": "hack_digit"
+    },
+    {
+      "all_user_self_sample_percent": 4.151386240281648,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 283,
+      "symbol": "__memmove_avx_unaligned_erms"
+    },
+    {
+      "all_user_self_sample_percent": 3.7113099603931348,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 253,
+      "symbol": "__printf_buffer_write"
+    },
+    {
+      "all_user_self_sample_percent": 3.1538800058676837,
+      "app_self_sample_percent": 45.64755838641189,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 215,
+      "symbol": "usqrt"
+    },
+    {
+      "all_user_self_sample_percent": 2.8018189819568726,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 191,
+      "symbol": "__strlen_avx2"
+    },
+    {
+      "all_user_self_sample_percent": 2.537773214023764,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 173,
+      "symbol": "__printf_fp_l_buffer"
+    },
+    {
+      "all_user_self_sample_percent": 2.185712190112953,
+      "app_self_sample_percent": 31.634819532908704,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 149,
+      "symbol": "main"
+    },
+    {
+      "all_user_self_sample_percent": 2.0096816781575475,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 137,
+      "symbol": "__strchrnul_avx2"
+    },
+    {
+      "all_user_self_sample_percent": 1.422913304972862,
+      "app_self_sample_percent": 20.59447983014862,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 97,
+      "symbol": "SolveCubic"
+    },
+    {
+      "all_user_self_sample_percent": 1.2468827930174564,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 85,
+      "symbol": "__ieee754_pow_fma"
+    },
+    {
+      "all_user_self_sample_percent": 1.1735367463693707,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 80,
+      "symbol": "__mpn_rshift"
+    },
+    {
+      "all_user_self_sample_percent": 0.9975062344139651,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 68,
+      "symbol": "__mpn_cmp"
+    },
+    {
+      "all_user_self_sample_percent": 0.8948217691066451,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 61,
+      "symbol": "printf"
+    },
+    {
+      "all_user_self_sample_percent": 0.8654833504474109,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 59,
+      "symbol": "__vfprintf_internal"
+    },
+    {
+      "all_user_self_sample_percent": 0.660114419832771,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 45,
+      "symbol": "__printf_buffer_to_file_done"
+    },
+    {
+      "all_user_self_sample_percent": 0.542760745195834,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 37,
+      "symbol": "memcpy@@GLIBC_2.14@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.4547454892181311,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 31,
+      "symbol": "__mpn_extract_double"
+    },
+    {
+      "all_user_self_sample_percent": 0.440076279888514,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 30,
+      "symbol": "__mpn_mul"
+    },
+    {
+      "all_user_self_sample_percent": 0.41073786122927974,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 28,
+      "symbol": "__mpn_lshift"
+    },
+    {
+      "all_user_self_sample_percent": 0.3960686518996626,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 27,
+      "symbol": "__libc_alloca_cutoff"
+    },
+    {
+      "all_user_self_sample_percent": 0.3813994425700455,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 26,
+      "symbol": "_itoa_word"
+    },
+    {
+      "all_user_self_sample_percent": 0.36673023324042836,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 25,
+      "symbol": "__strchrnul_ifunc@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.29338418659234267,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 20,
+      "symbol": "__printf_buffer_done"
+    },
+    {
+      "all_user_self_sample_percent": 0.27871497726272554,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 19,
+      "symbol": "__syscall_cancel"
+    },
+    {
+      "all_user_self_sample_percent": 0.220038139944257,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 15,
+      "symbol": "__printf_buffer_to_file_init"
+    },
+    {
+      "all_user_self_sample_percent": 0.19069972128502274,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 13,
+      "symbol": "__printf_buffer_to_file_switch"
+    },
+    {
+      "all_user_self_sample_percent": 0.17603051195540562,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 12,
+      "symbol": "putchar"
+    },
+    {
+      "all_user_self_sample_percent": 0.16136130262578846,
+      "app_self_sample_percent": null,
+      "dso": "[vdso]",
+      "hot": false,
+      "is_application": false,
+      "samples": 11,
+      "symbol": "[unknown]"
+    },
+    {
+      "all_user_self_sample_percent": 0.14669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 10,
+      "symbol": "__printf_buffer_pad_1"
+    },
+    {
+      "all_user_self_sample_percent": 0.1320228839665542,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 9,
+      "symbol": "cfree@GLIBC_2.2.5"
+    },
+    {
+      "all_user_self_sample_percent": 0.1320228839665542,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 9,
+      "symbol": "strlen@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.11735367463693706,
+      "app_self_sample_percent": 1.6985138004246285,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": false,
+      "is_application": true,
+      "samples": 8,
+      "symbol": "printf@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.11735367463693706,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 8,
+      "symbol": "_IO_file_write@@GLIBC_2.2.5"
+    },
+    {
+      "all_user_self_sample_percent": 0.07334604664808567,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 5,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "all_user_self_sample_percent": 0.07334604664808567,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 5,
+      "symbol": "__printf_buffer_flush"
+    },
+    {
+      "all_user_self_sample_percent": 0.07334604664808567,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 5,
+      "symbol": "_int_malloc"
+    },
+    {
+      "all_user_self_sample_percent": 0.044007627988851404,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 3,
+      "symbol": "_IO_do_write@@GLIBC_2.2.5"
+    },
+    {
+      "all_user_self_sample_percent": 0.044007627988851404,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 3,
+      "symbol": "__errno_location"
+    },
+    {
+      "all_user_self_sample_percent": 0.044007627988851404,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 3,
+      "symbol": "__printf_buffer_flush_to_file"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": 0.42462845010615713,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": false,
+      "is_application": true,
+      "samples": 2,
+      "symbol": "pow@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "__GI___tunables_init"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "_dl_relocate_object_no_relro"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "_IO_file_overflow@@GLIBC_2.2.5"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "__GI___libc_write"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "__GI___pthread_self"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "_int_free_merge_chunk"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "_int_realloc"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "clock_gettime@@GLIBC_2.17"
+    },
+    {
+      "all_user_self_sample_percent": 0.029338418659234266,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 2,
+      "symbol": "pow@@GLIBC_2.29"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_dl_fini"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "get_common_indices.constprop.0"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "intel_check_word.constprop.0"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "update_active.constprop.0"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__libc_malloc2"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__overflow"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__poll"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_int_free_chunk"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "malloc"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "memset@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "realloc"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__pow_finite@GLIBC_2.15@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.014669209329617133,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_init"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_max_d1_w2/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 6817,
+  "unparsed_lines": []
+}

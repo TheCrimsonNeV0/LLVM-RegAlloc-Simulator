@@ -1,0 +1,43 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 44.99151103565365,
+      "app_self_sample_percent": 46.167247386759584,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 265,
+      "symbol": "leval"
+    },
+    {
+      "all_user_self_sample_percent": 20.882852292020374,
+      "app_self_sample_percent": 21.428571428571427,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 123,
+      "symbol": "envlookup"
+    },
+    {
+      "all_user_self_sample_percent": 9.67741935483871,
+      "app_self_sample_percent": 9.930313588850174,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 57,
+      "symbol": "difference"
+    },
+    {
+      "all_user_self_sample_percent": 5.942275042444821,
+      "app_self_sample_percent": 6.097560975609756,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+      "hot": true,
+      "is_application": true,
+      "samples": 35,
+      "symbol": "plus"
+    }
+  ],
+  "profile_sha256": "e09b00ef04b2fece5d71eceed38a0c388097d6b69b43ae95f28975c9535f9750",
+  "source": "llvm_siod_greedy",
+  "status": "profiled"
+}

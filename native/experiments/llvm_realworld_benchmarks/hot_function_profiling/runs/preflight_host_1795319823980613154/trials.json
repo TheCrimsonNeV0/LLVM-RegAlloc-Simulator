@@ -1,0 +1,29 @@
+[
+  {
+    "event": "cpu_core/cycles/u",
+    "hot_functions": null,
+    "perf_data_bytes": 0,
+    "perf_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795319823980613154/event-0.data",
+    "returncode": 255,
+    "status": "profiler_failure"
+  },
+  {
+    "event": "cycles:u",
+    "hot_functions": null,
+    "perf_data_bytes": 0,
+    "perf_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795319823980613154/event-1.data",
+    "returncode": 255,
+    "status": "profiler_failure"
+  },
+  {
+    "event": "cpu-clock:u",
+    "hot_functions": null,
+    "perf_data_bytes": 0,
+    "perf_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795319823980613154/event-2.data",
+    "returncode": 255,
+    "status": "profiler_failure"
+  }
+]

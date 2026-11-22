@@ -1,0 +1,916 @@
+
+${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_conflict_sum_d2_w3/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath:	file format elf64-x86-64
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:      	endbr64
+    1004:      	subq	$0x8, %rsp
+    1008:      	movq	0x2fc1(%rip), %rax      # 0x3fd0 <sqrt@GLIBC_2.2.5+0x3fd0>
+    100f:      	testq	%rax, %rax
+    1012:      	je	0x1016 <_init+0x16>
+    1014:      	callq	*%rax
+    1016:      	addq	$0x8, %rsp
+    101a:      	retq
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:      	pushq	0x2fca(%rip)            # 0x3ff0 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:      	jmpq	*0x2fcc(%rip)           # 0x3ff8 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:      	nopl	(%rax)
+
+0000000000001030 <putchar@plt>:
+    1030:      	jmpq	*0x2fca(%rip)           # 0x4000 <_GLOBAL_OFFSET_TABLE_+0x18>
+    1036:      	pushq	$0x0
+    103b:      	jmp	0x1020 <.plt>
+
+0000000000001040 <puts@plt>:
+    1040:      	jmpq	*0x2fc2(%rip)           # 0x4008 <_GLOBAL_OFFSET_TABLE_+0x20>
+    1046:      	pushq	$0x1
+    104b:      	jmp	0x1020 <.plt>
+
+0000000000001050 <pow@plt>:
+    1050:      	jmpq	*0x2fba(%rip)           # 0x4010 <_GLOBAL_OFFSET_TABLE_+0x28>
+    1056:      	pushq	$0x2
+    105b:      	jmp	0x1020 <.plt>
+
+0000000000001060 <printf@plt>:
+    1060:      	jmpq	*0x2fb2(%rip)           # 0x4018 <_GLOBAL_OFFSET_TABLE_+0x30>
+    1066:      	pushq	$0x3
+    106b:      	jmp	0x1020 <.plt>
+
+0000000000001070 <cos@plt>:
+    1070:      	jmpq	*0x2faa(%rip)           # 0x4020 <_GLOBAL_OFFSET_TABLE_+0x38>
+    1076:      	pushq	$0x4
+    107b:      	jmp	0x1020 <.plt>
+
+0000000000001080 <acos@plt>:
+    1080:      	jmpq	*0x2fa2(%rip)           # 0x4028 <_GLOBAL_OFFSET_TABLE_+0x40>
+    1086:      	pushq	$0x5
+    108b:      	jmp	0x1020 <.plt>
+
+0000000000001090 <sqrt@plt>:
+    1090:      	jmpq	*0x2f9a(%rip)           # 0x4030 <_GLOBAL_OFFSET_TABLE_+0x48>
+    1096:      	pushq	$0x6
+    109b:      	jmp	0x1020 <.plt>
+
+Disassembly of section .plt.got:
+
+00000000000010a0 <__cxa_finalize@plt>:
+    10a0:      	jmpq	*0x2f3a(%rip)           # 0x3fe0 <sqrt@GLIBC_2.2.5+0x3fe0>
+    10a6:      	nop
+
+Disassembly of section .text:
+
+00000000000010b0 <_start>:
+    10b0:      	endbr64
+    10b4:      	xorl	%ebp, %ebp
+    10b6:      	movq	%rdx, %r9
+    10b9:      	popq	%rsi
+    10ba:      	movq	%rsp, %rdx
+    10bd:      	andq	$-0x10, %rsp
+    10c1:      	pushq	%rax
+    10c2:      	pushq	%rsp
+    10c3:      	xorl	%r8d, %r8d
+    10c6:      	xorl	%ecx, %ecx
+    10c8:      	leaq	0xd1(%rip), %rdi        # 0x11a0 <main>
+    10cf:      	callq	*0x2eeb(%rip)           # 0x3fc0 <sqrt@GLIBC_2.2.5+0x3fc0>
+    10d5:      	hlt
+    10d6:      	nopw	%cs:(%rax,%rax)
+
+00000000000010e0 <deregister_tm_clones>:
+    10e0:      	leaq	0x2f61(%rip), %rdi      # 0x4048 <completed.0>
+    10e7:      	leaq	0x2f5a(%rip), %rax      # 0x4048 <completed.0>
+    10ee:      	cmpq	%rdi, %rax
+    10f1:      	je	0x1108 <deregister_tm_clones+0x28>
+    10f3:      	movq	0x2ece(%rip), %rax      # 0x3fc8 <sqrt@GLIBC_2.2.5+0x3fc8>
+    10fa:      	testq	%rax, %rax
+    10fd:      	je	0x1108 <deregister_tm_clones+0x28>
+    10ff:      	jmpq	*%rax
+    1101:      	nopl	(%rax)
+    1108:      	retq
+    1109:      	nopl	(%rax)
+
+0000000000001110 <register_tm_clones>:
+    1110:      	leaq	0x2f31(%rip), %rdi      # 0x4048 <completed.0>
+    1117:      	leaq	0x2f2a(%rip), %rsi      # 0x4048 <completed.0>
+    111e:      	subq	%rdi, %rsi
+    1121:      	movq	%rsi, %rax
+    1124:      	shrq	$0x3f, %rsi
+    1128:      	sarq	$0x3, %rax
+    112c:      	addq	%rax, %rsi
+    112f:      	sarq	%rsi
+    1132:      	je	0x1148 <register_tm_clones+0x38>
+    1134:      	movq	0x2e9d(%rip), %rax      # 0x3fd8 <sqrt@GLIBC_2.2.5+0x3fd8>
+    113b:      	testq	%rax, %rax
+    113e:      	je	0x1148 <register_tm_clones+0x38>
+    1140:      	jmpq	*%rax
+    1142:      	nopw	(%rax,%rax)
+    1148:      	retq
+    1149:      	nopl	(%rax)
+
+0000000000001150 <__do_global_dtors_aux>:
+    1150:      	endbr64
+    1154:      	cmpb	$0x0, 0x2eed(%rip)      # 0x4048 <completed.0>
+    115b:      	jne	0x1188 <__do_global_dtors_aux+0x38>
+    115d:      	pushq	%rbp
+    115e:      	cmpq	$0x0, 0x2e7a(%rip)      # 0x3fe0 <sqrt@GLIBC_2.2.5+0x3fe0>
+    1166:      	movq	%rsp, %rbp
+    1169:      	je	0x1177 <__do_global_dtors_aux+0x27>
+    116b:      	movq	0x2ece(%rip), %rdi      # 0x4040 <__dso_handle>
+    1172:      	callq	0x10a0 <__cxa_finalize@plt>
+    1177:      	callq	0x10e0 <deregister_tm_clones>
+    117c:      	movb	$0x1, 0x2ec5(%rip)      # 0x4048 <completed.0>
+    1183:      	popq	%rbp
+    1184:      	retq
+    1185:      	nopl	(%rax)
+    1188:      	retq
+    1189:      	nopl	(%rax)
+
+0000000000001190 <frame_dummy>:
+    1190:      	endbr64
+    1194:      	jmp	0x1110 <register_tm_clones>
+    1199:      	nopl	(%rax)
+
+00000000000011a0 <main>:
+    11a0:      	pushq	%rbp
+    11a1:      	pushq	%r15
+    11a3:      	pushq	%r14
+    11a5:      	pushq	%r13
+    11a7:      	pushq	%r12
+    11a9:      	pushq	%rbx
+    11aa:      	subq	$0x48, %rsp
+    11ae:      	leaq	0x1060(%rip), %rdi      # 0x2215 <_IO_stdin_used+0x215>
+    11b5:      	callq	0x1040 <puts@plt>
+    11ba:      	vmovsd	0xe56(%rip), %xmm0      # 0x2018 <_IO_stdin_used+0x18>
+    11c2:      	vmovsd	0xe56(%rip), %xmm1      # 0x2020 <_IO_stdin_used+0x20>
+    11ca:      	vmovsd	0xe56(%rip), %xmm2      # 0x2028 <_IO_stdin_used+0x28>
+    11d2:      	vmovsd	0xe56(%rip), %xmm3      # 0x2030 <_IO_stdin_used+0x30>
+    11da:      	leaq	0x4(%rsp), %rdi
+    11df:      	leaq	0x20(%rsp), %rsi
+    11e4:      	callq	0x1bb0 <SolveCubic>
+    11e9:      	leaq	0xfb8(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    11f0:      	xorl	%eax, %eax
+    11f2:      	callq	0x1060 <printf@plt>
+    11f7:      	cmpl	$0x0, 0x4(%rsp)
+    11fc:      	jle	0x122e <main+0x8e>
+    11fe:      	xorl	%r14d, %r14d
+    1201:      	leaq	0xfab(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1208:      	nopl	(%rax,%rax)
+    1210:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1217:      	movq	%rbx, %rdi
+    121a:      	movb	$0x1, %al
+    121c:      	callq	0x1060 <printf@plt>
+    1221:      	incq	%r14
+    1224:      	movslq	0x4(%rsp), %rax
+    1229:      	cmpq	%rax, %r14
+    122c:      	jl	0x1210 <main+0x70>
+    122e:      	movl	$0xa, %edi
+    1233:      	callq	0x1030 <putchar@plt>
+    1238:      	vmovsd	0xdd8(%rip), %xmm0      # 0x2018 <_IO_stdin_used+0x18>
+    1240:      	vmovsd	0xdf0(%rip), %xmm1      # 0x2038 <_IO_stdin_used+0x38>
+    1248:      	vmovsd	0xdf0(%rip), %xmm2      # 0x2040 <_IO_stdin_used+0x40>
+    1250:      	vmovsd	0xdd8(%rip), %xmm3      # 0x2030 <_IO_stdin_used+0x30>
+    1258:      	leaq	0x4(%rsp), %rdi
+    125d:      	leaq	0x20(%rsp), %rsi
+    1262:      	callq	0x1bb0 <SolveCubic>
+    1267:      	leaq	0xf3a(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    126e:      	xorl	%eax, %eax
+    1270:      	callq	0x1060 <printf@plt>
+    1275:      	cmpl	$0x0, 0x4(%rsp)
+    127a:      	jle	0x12ae <main+0x10e>
+    127c:      	xorl	%r14d, %r14d
+    127f:      	leaq	0xf2d(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1286:      	nopw	%cs:(%rax,%rax)
+    1290:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1297:      	movq	%rbx, %rdi
+    129a:      	movb	$0x1, %al
+    129c:      	callq	0x1060 <printf@plt>
+    12a1:      	incq	%r14
+    12a4:      	movslq	0x4(%rsp), %rax
+    12a9:      	cmpq	%rax, %r14
+    12ac:      	jl	0x1290 <main+0xf0>
+    12ae:      	movl	$0xa, %edi
+    12b3:      	callq	0x1030 <putchar@plt>
+    12b8:      	vmovsd	0xd58(%rip), %xmm0      # 0x2018 <_IO_stdin_used+0x18>
+    12c0:      	vmovsd	0xd80(%rip), %xmm1      # 0x2048 <_IO_stdin_used+0x48>
+    12c8:      	vmovsd	0xd80(%rip), %xmm2      # 0x2050 <_IO_stdin_used+0x50>
+    12d0:      	vmovsd	0xd80(%rip), %xmm3      # 0x2058 <_IO_stdin_used+0x58>
+    12d8:      	leaq	0x4(%rsp), %rdi
+    12dd:      	leaq	0x20(%rsp), %rsi
+    12e2:      	callq	0x1bb0 <SolveCubic>
+    12e7:      	leaq	0xeba(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    12ee:      	xorl	%eax, %eax
+    12f0:      	callq	0x1060 <printf@plt>
+    12f5:      	cmpl	$0x0, 0x4(%rsp)
+    12fa:      	jle	0x132e <main+0x18e>
+    12fc:      	xorl	%r14d, %r14d
+    12ff:      	leaq	0xead(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1306:      	nopw	%cs:(%rax,%rax)
+    1310:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1317:      	movq	%rbx, %rdi
+    131a:      	movb	$0x1, %al
+    131c:      	callq	0x1060 <printf@plt>
+    1321:      	incq	%r14
+    1324:      	movslq	0x4(%rsp), %rax
+    1329:      	cmpq	%rax, %r14
+    132c:      	jl	0x1310 <main+0x170>
+    132e:      	movl	$0xa, %edi
+    1333:      	callq	0x1030 <putchar@plt>
+    1338:      	vmovsd	0xd20(%rip), %xmm1      # 0x2060 <_IO_stdin_used+0x60>
+    1340:      	vmovsd	0xd20(%rip), %xmm3      # 0x2068 <_IO_stdin_used+0x68>
+    1348:      	leaq	0x4(%rsp), %rdi
+    134d:      	leaq	0x20(%rsp), %rsi
+    1352:      	vmovsd	0xcbe(%rip), %xmm0      # 0x2018 <_IO_stdin_used+0x18>
+    135a:      	vmovsd	0xcb6(%rip), %xmm2      # 0x2018 <_IO_stdin_used+0x18>
+    1362:      	callq	0x1bb0 <SolveCubic>
+    1367:      	leaq	0xe3a(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    136e:      	xorl	%eax, %eax
+    1370:      	callq	0x1060 <printf@plt>
+    1375:      	cmpl	$0x0, 0x4(%rsp)
+    137a:      	jle	0x13ae <main+0x20e>
+    137c:      	xorl	%r14d, %r14d
+    137f:      	leaq	0xe2d(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1386:      	nopw	%cs:(%rax,%rax)
+    1390:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1397:      	movq	%rbx, %rdi
+    139a:      	movb	$0x1, %al
+    139c:      	callq	0x1060 <printf@plt>
+    13a1:      	incq	%r14
+    13a4:      	movslq	0x4(%rsp), %rax
+    13a9:      	cmpq	%rax, %r14
+    13ac:      	jl	0x1390 <main+0x1f0>
+    13ae:      	movl	$0xa, %edi
+    13b3:      	callq	0x1030 <putchar@plt>
+    13b8:      	vmovsd	0xcb0(%rip), %xmm0      # 0x2070 <_IO_stdin_used+0x70>
+    13c0:      	vmovsd	0xcb0(%rip), %xmm1      # 0x2078 <_IO_stdin_used+0x78>
+    13c8:      	vmovsd	0xcb8(%rip), %xmm3      # 0x2088 <_IO_stdin_used+0x88>
+    13d0:      	leaq	0x4(%rsp), %rdi
+    13d5:      	leaq	0x20(%rsp), %rsi
+    13da:      	vmovsd	0xc9e(%rip), %xmm2      # 0x2080 <_IO_stdin_used+0x80>
+    13e2:      	callq	0x1bb0 <SolveCubic>
+    13e7:      	leaq	0xdba(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    13ee:      	xorl	%eax, %eax
+    13f0:      	callq	0x1060 <printf@plt>
+    13f5:      	cmpl	$0x0, 0x4(%rsp)
+    13fa:      	jle	0x142e <main+0x28e>
+    13fc:      	xorl	%r14d, %r14d
+    13ff:      	leaq	0xdad(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1406:      	nopw	%cs:(%rax,%rax)
+    1410:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1417:      	movq	%rbx, %rdi
+    141a:      	movb	$0x1, %al
+    141c:      	callq	0x1060 <printf@plt>
+    1421:      	incq	%r14
+    1424:      	movslq	0x4(%rsp), %rax
+    1429:      	cmpq	%rax, %r14
+    142c:      	jl	0x1410 <main+0x270>
+    142e:      	movl	$0xa, %edi
+    1433:      	callq	0x1030 <putchar@plt>
+    1438:      	vmovsd	0xc50(%rip), %xmm0      # 0x2090 <_IO_stdin_used+0x90>
+    1440:      	vmovsd	0xc50(%rip), %xmm1      # 0x2098 <_IO_stdin_used+0x98>
+    1448:      	vmovsd	0xc50(%rip), %xmm2      # 0x20a0 <_IO_stdin_used+0xa0>
+    1450:      	vmovsd	0xc50(%rip), %xmm3      # 0x20a8 <_IO_stdin_used+0xa8>
+    1458:      	leaq	0x4(%rsp), %rdi
+    145d:      	leaq	0x20(%rsp), %rsi
+    1462:      	callq	0x1bb0 <SolveCubic>
+    1467:      	leaq	0xd3a(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    146e:      	xorl	%eax, %eax
+    1470:      	callq	0x1060 <printf@plt>
+    1475:      	cmpl	$0x0, 0x4(%rsp)
+    147a:      	jle	0x14ae <main+0x30e>
+    147c:      	xorl	%r14d, %r14d
+    147f:      	leaq	0xd2d(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1486:      	nopw	%cs:(%rax,%rax)
+    1490:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1497:      	movq	%rbx, %rdi
+    149a:      	movb	$0x1, %al
+    149c:      	callq	0x1060 <printf@plt>
+    14a1:      	incq	%r14
+    14a4:      	movslq	0x4(%rsp), %rax
+    14a9:      	cmpq	%rax, %r14
+    14ac:      	jl	0x1490 <main+0x2f0>
+    14ae:      	movl	$0xa, %edi
+    14b3:      	callq	0x1030 <putchar@plt>
+    14b8:      	vmovsd	0xbf0(%rip), %xmm0      # 0x20b0 <_IO_stdin_used+0xb0>
+    14c0:      	vmovsd	0xbf0(%rip), %xmm1      # 0x20b8 <_IO_stdin_used+0xb8>
+    14c8:      	vmovsd	0xbf0(%rip), %xmm2      # 0x20c0 <_IO_stdin_used+0xc0>
+    14d0:      	vmovsd	0xbf0(%rip), %xmm3      # 0x20c8 <_IO_stdin_used+0xc8>
+    14d8:      	leaq	0x4(%rsp), %rdi
+    14dd:      	leaq	0x20(%rsp), %rsi
+    14e2:      	callq	0x1bb0 <SolveCubic>
+    14e7:      	leaq	0xcba(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    14ee:      	xorl	%eax, %eax
+    14f0:      	callq	0x1060 <printf@plt>
+    14f5:      	cmpl	$0x0, 0x4(%rsp)
+    14fa:      	jle	0x152e <main+0x38e>
+    14fc:      	xorl	%r14d, %r14d
+    14ff:      	leaq	0xcad(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1506:      	nopw	%cs:(%rax,%rax)
+    1510:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1517:      	movq	%rbx, %rdi
+    151a:      	movb	$0x1, %al
+    151c:      	callq	0x1060 <printf@plt>
+    1521:      	incq	%r14
+    1524:      	movslq	0x4(%rsp), %rax
+    1529:      	cmpq	%rax, %r14
+    152c:      	jl	0x1510 <main+0x370>
+    152e:      	movl	$0xa, %edi
+    1533:      	callq	0x1030 <putchar@plt>
+    1538:      	vmovsd	0xb90(%rip), %xmm0      # 0x20d0 <_IO_stdin_used+0xd0>
+    1540:      	vmovsd	0xb90(%rip), %xmm1      # 0x20d8 <_IO_stdin_used+0xd8>
+    1548:      	vmovsd	0xb90(%rip), %xmm2      # 0x20e0 <_IO_stdin_used+0xe0>
+    1550:      	vmovsd	0xb90(%rip), %xmm3      # 0x20e8 <_IO_stdin_used+0xe8>
+    1558:      	leaq	0x4(%rsp), %rdi
+    155d:      	leaq	0x20(%rsp), %rsi
+    1562:      	callq	0x1bb0 <SolveCubic>
+    1567:      	leaq	0xc3a(%rip), %rdi       # 0x21a8 <_IO_stdin_used+0x1a8>
+    156e:      	xorl	%eax, %eax
+    1570:      	callq	0x1060 <printf@plt>
+    1575:      	cmpl	$0x0, 0x4(%rsp)
+    157a:      	jle	0x15ae <main+0x40e>
+    157c:      	xorl	%r14d, %r14d
+    157f:      	leaq	0xc2d(%rip), %rbx       # 0x21b3 <_IO_stdin_used+0x1b3>
+    1586:      	nopw	%cs:(%rax,%rax)
+    1590:      	vmovsd	0x20(%rsp,%r14,8), %xmm0
+    1597:      	movq	%rbx, %rdi
+    159a:      	movb	$0x1, %al
+    159c:      	callq	0x1060 <printf@plt>
+    15a1:      	incq	%r14
+    15a4:      	movslq	0x4(%rsp), %rax
+    15a9:      	cmpq	%rax, %r14
+    15ac:      	jl	0x1590 <main+0x3f0>
+    15ae:      	movl	$0xa, %edi
+    15b3:      	callq	0x1030 <putchar@plt>
+    15b8:      	movl	$0x1, %ebp
+    15bd:      	leaq	0x4(%rsp), %rbx
+    15c2:      	leaq	0x20(%rsp), %r14
+    15c7:      	leaq	0xbda(%rip), %r15       # 0x21a8 <_IO_stdin_used+0x1a8>
+    15ce:      	leaq	0xbde(%rip), %r12       # 0x21b3 <_IO_stdin_used+0x1b3>
+    15d5:      	vmovsd	0xa3b(%rip), %xmm0      # 0x2018 <_IO_stdin_used+0x18>
+    15dd:      	vmovsd	%xmm0, 0x10(%rsp)
+    15e3:      	jmp	0x160f <main+0x46f>
+    15e5:      	nopw	%cs:(%rax,%rax)
+    15f0:      	vmovsd	0x10(%rsp), %xmm0
+    15f6:      	vaddsd	0xa1a(%rip), %xmm0, %xmm0 # 0x2018 <_IO_stdin_used+0x18>
+    15fe:      	vmovsd	%xmm0, 0x10(%rsp)
+    1604:      	incl	%ebp
+    1606:      	cmpl	$0xa, %ebp
+    1609:      	je	0x1a53 <main+0x8b3>
+    160f:      	vmovsd	0xad9(%rip), %xmm0      # 0x20f0 <_IO_stdin_used+0xf0>
+    1617:      	vmovsd	%xmm0, 0x18(%rsp)
+    161d:      	jmp	0x163e <main+0x49e>
+    161f:      	nop
+    1620:      	vmovsd	0x18(%rsp), %xmm1
+    1626:      	vaddsd	0xb22(%rip), %xmm1, %xmm1 # 0x2150 <_IO_stdin_used+0x150>
+    162e:      	vmovsd	%xmm1, 0x18(%rsp)
+    1634:      	vxorpd	%xmm0, %xmm0, %xmm0
+    1638:      	vucomisd	%xmm0, %xmm1
+    163c:      	jbe	0x15f0 <main+0x450>
+    163e:      	vmovsd	0xa3a(%rip), %xmm2      # 0x2080 <_IO_stdin_used+0x80>
+    1646:      	jmp	0x1676 <main+0x4d6>
+    1648:      	nopl	(%rax,%rax)
+    1650:      	movl	$0xa, %edi
+    1655:      	callq	0x1030 <putchar@plt>
+    165a:      	vmovsd	0x8(%rsp), %xmm2
+    1660:      	vaddsd	0xad8(%rip), %xmm2, %xmm2 # 0x2140 <_IO_stdin_used+0x140>
+    1668:      	vmovsd	0xad8(%rip), %xmm0      # 0x2148 <_IO_stdin_used+0x148>
+    1670:      	vucomisd	%xmm2, %xmm0
+    1674:      	jbe	0x1620 <main+0x480>
+    1676:      	vmovsd	0x10(%rsp), %xmm0
+    167c:      	vmovsd	0x18(%rsp), %xmm1
+    1682:      	vmovsd	%xmm2, 0x8(%rsp)
+    1688:      	vmovsd	0xa68(%rip), %xmm3      # 0x20f8 <_IO_stdin_used+0xf8>
+    1690:      	movq	%rbx, %rdi
+    1693:      	movq	%r14, %rsi
+    1696:      	callq	0x1bb0 <SolveCubic>
+    169b:      	movq	%r15, %rdi
+    169e:      	xorl	%eax, %eax
+    16a0:      	callq	0x1060 <printf@plt>
+    16a5:      	cmpl	$0x0, 0x4(%rsp)
+    16aa:      	jle	0x16ce <main+0x52e>
+    16ac:      	xorl	%r13d, %r13d
+    16af:      	nop
+    16b0:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    16b7:      	movq	%r12, %rdi
+    16ba:      	movb	$0x1, %al
+    16bc:      	callq	0x1060 <printf@plt>
+    16c1:      	incq	%r13
+    16c4:      	movslq	0x4(%rsp), %rax
+    16c9:      	cmpq	%rax, %r13
+    16cc:      	jl	0x16b0 <main+0x510>
+    16ce:      	movl	$0xa, %edi
+    16d3:      	callq	0x1030 <putchar@plt>
+    16d8:      	vmovsd	0x10(%rsp), %xmm0
+    16de:      	vmovsd	0x18(%rsp), %xmm1
+    16e4:      	vmovsd	0x8(%rsp), %xmm2
+    16ea:      	vmovsd	0xa0e(%rip), %xmm3      # 0x2100 <_IO_stdin_used+0x100>
+    16f2:      	movq	%rbx, %rdi
+    16f5:      	movq	%r14, %rsi
+    16f8:      	callq	0x1bb0 <SolveCubic>
+    16fd:      	movq	%r15, %rdi
+    1700:      	xorl	%eax, %eax
+    1702:      	callq	0x1060 <printf@plt>
+    1707:      	cmpl	$0x0, 0x4(%rsp)
+    170c:      	jle	0x173e <main+0x59e>
+    170e:      	xorl	%r13d, %r13d
+    1711:      	nopw	%cs:(%rax,%rax)
+    1720:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1727:      	movq	%r12, %rdi
+    172a:      	movb	$0x1, %al
+    172c:      	callq	0x1060 <printf@plt>
+    1731:      	incq	%r13
+    1734:      	movslq	0x4(%rsp), %rax
+    1739:      	cmpq	%rax, %r13
+    173c:      	jl	0x1720 <main+0x580>
+    173e:      	movl	$0xa, %edi
+    1743:      	callq	0x1030 <putchar@plt>
+    1748:      	vmovsd	0x10(%rsp), %xmm0
+    174e:      	vmovsd	0x18(%rsp), %xmm1
+    1754:      	vmovsd	0x8(%rsp), %xmm2
+    175a:      	vmovsd	0x9a6(%rip), %xmm3      # 0x2108 <_IO_stdin_used+0x108>
+    1762:      	movq	%rbx, %rdi
+    1765:      	movq	%r14, %rsi
+    1768:      	callq	0x1bb0 <SolveCubic>
+    176d:      	movq	%r15, %rdi
+    1770:      	xorl	%eax, %eax
+    1772:      	callq	0x1060 <printf@plt>
+    1777:      	cmpl	$0x0, 0x4(%rsp)
+    177c:      	jle	0x17ae <main+0x60e>
+    177e:      	xorl	%r13d, %r13d
+    1781:      	nopw	%cs:(%rax,%rax)
+    1790:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1797:      	movq	%r12, %rdi
+    179a:      	movb	$0x1, %al
+    179c:      	callq	0x1060 <printf@plt>
+    17a1:      	incq	%r13
+    17a4:      	movslq	0x4(%rsp), %rax
+    17a9:      	cmpq	%rax, %r13
+    17ac:      	jl	0x1790 <main+0x5f0>
+    17ae:      	movl	$0xa, %edi
+    17b3:      	callq	0x1030 <putchar@plt>
+    17b8:      	vmovsd	0x10(%rsp), %xmm0
+    17be:      	vmovsd	0x18(%rsp), %xmm1
+    17c4:      	vmovsd	0x8(%rsp), %xmm2
+    17ca:      	vmovsd	0x93e(%rip), %xmm3      # 0x2110 <_IO_stdin_used+0x110>
+    17d2:      	movq	%rbx, %rdi
+    17d5:      	movq	%r14, %rsi
+    17d8:      	callq	0x1bb0 <SolveCubic>
+    17dd:      	movq	%r15, %rdi
+    17e0:      	xorl	%eax, %eax
+    17e2:      	callq	0x1060 <printf@plt>
+    17e7:      	cmpl	$0x0, 0x4(%rsp)
+    17ec:      	jle	0x181e <main+0x67e>
+    17ee:      	xorl	%r13d, %r13d
+    17f1:      	nopw	%cs:(%rax,%rax)
+    1800:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1807:      	movq	%r12, %rdi
+    180a:      	movb	$0x1, %al
+    180c:      	callq	0x1060 <printf@plt>
+    1811:      	incq	%r13
+    1814:      	movslq	0x4(%rsp), %rax
+    1819:      	cmpq	%rax, %r13
+    181c:      	jl	0x1800 <main+0x660>
+    181e:      	movl	$0xa, %edi
+    1823:      	callq	0x1030 <putchar@plt>
+    1828:      	vmovsd	0x10(%rsp), %xmm0
+    182e:      	vmovsd	0x18(%rsp), %xmm1
+    1834:      	vmovsd	0x8(%rsp), %xmm2
+    183a:      	vmovsd	0x8d6(%rip), %xmm3      # 0x2118 <_IO_stdin_used+0x118>
+    1842:      	movq	%rbx, %rdi
+    1845:      	movq	%r14, %rsi
+    1848:      	callq	0x1bb0 <SolveCubic>
+    184d:      	movq	%r15, %rdi
+    1850:      	xorl	%eax, %eax
+    1852:      	callq	0x1060 <printf@plt>
+    1857:      	cmpl	$0x0, 0x4(%rsp)
+    185c:      	jle	0x188e <main+0x6ee>
+    185e:      	xorl	%r13d, %r13d
+    1861:      	nopw	%cs:(%rax,%rax)
+    1870:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1877:      	movq	%r12, %rdi
+    187a:      	movb	$0x1, %al
+    187c:      	callq	0x1060 <printf@plt>
+    1881:      	incq	%r13
+    1884:      	movslq	0x4(%rsp), %rax
+    1889:      	cmpq	%rax, %r13
+    188c:      	jl	0x1870 <main+0x6d0>
+    188e:      	movl	$0xa, %edi
+    1893:      	callq	0x1030 <putchar@plt>
+    1898:      	vmovsd	0x10(%rsp), %xmm0
+    189e:      	vmovsd	0x18(%rsp), %xmm1
+    18a4:      	vmovsd	0x8(%rsp), %xmm2
+    18aa:      	vmovsd	0x86e(%rip), %xmm3      # 0x2120 <_IO_stdin_used+0x120>
+    18b2:      	movq	%rbx, %rdi
+    18b5:      	movq	%r14, %rsi
+    18b8:      	callq	0x1bb0 <SolveCubic>
+    18bd:      	movq	%r15, %rdi
+    18c0:      	xorl	%eax, %eax
+    18c2:      	callq	0x1060 <printf@plt>
+    18c7:      	cmpl	$0x0, 0x4(%rsp)
+    18cc:      	jle	0x18fe <main+0x75e>
+    18ce:      	xorl	%r13d, %r13d
+    18d1:      	nopw	%cs:(%rax,%rax)
+    18e0:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    18e7:      	movq	%r12, %rdi
+    18ea:      	movb	$0x1, %al
+    18ec:      	callq	0x1060 <printf@plt>
+    18f1:      	incq	%r13
+    18f4:      	movslq	0x4(%rsp), %rax
+    18f9:      	cmpq	%rax, %r13
+    18fc:      	jl	0x18e0 <main+0x740>
+    18fe:      	movl	$0xa, %edi
+    1903:      	callq	0x1030 <putchar@plt>
+    1908:      	vmovsd	0x10(%rsp), %xmm0
+    190e:      	vmovsd	0x18(%rsp), %xmm1
+    1914:      	vmovsd	0x8(%rsp), %xmm2
+    191a:      	vmovsd	0x806(%rip), %xmm3      # 0x2128 <_IO_stdin_used+0x128>
+    1922:      	movq	%rbx, %rdi
+    1925:      	movq	%r14, %rsi
+    1928:      	callq	0x1bb0 <SolveCubic>
+    192d:      	movq	%r15, %rdi
+    1930:      	xorl	%eax, %eax
+    1932:      	callq	0x1060 <printf@plt>
+    1937:      	cmpl	$0x0, 0x4(%rsp)
+    193c:      	jle	0x196e <main+0x7ce>
+    193e:      	xorl	%r13d, %r13d
+    1941:      	nopw	%cs:(%rax,%rax)
+    1950:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1957:      	movq	%r12, %rdi
+    195a:      	movb	$0x1, %al
+    195c:      	callq	0x1060 <printf@plt>
+    1961:      	incq	%r13
+    1964:      	movslq	0x4(%rsp), %rax
+    1969:      	cmpq	%rax, %r13
+    196c:      	jl	0x1950 <main+0x7b0>
+    196e:      	movl	$0xa, %edi
+    1973:      	callq	0x1030 <putchar@plt>
+    1978:      	vmovsd	0x10(%rsp), %xmm0
+    197e:      	vmovsd	0x18(%rsp), %xmm1
+    1984:      	vmovsd	0x8(%rsp), %xmm2
+    198a:      	vmovsd	0x79e(%rip), %xmm3      # 0x2130 <_IO_stdin_used+0x130>
+    1992:      	movq	%rbx, %rdi
+    1995:      	movq	%r14, %rsi
+    1998:      	callq	0x1bb0 <SolveCubic>
+    199d:      	movq	%r15, %rdi
+    19a0:      	xorl	%eax, %eax
+    19a2:      	callq	0x1060 <printf@plt>
+    19a7:      	cmpl	$0x0, 0x4(%rsp)
+    19ac:      	jle	0x19de <main+0x83e>
+    19ae:      	xorl	%r13d, %r13d
+    19b1:      	nopw	%cs:(%rax,%rax)
+    19c0:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    19c7:      	movq	%r12, %rdi
+    19ca:      	movb	$0x1, %al
+    19cc:      	callq	0x1060 <printf@plt>
+    19d1:      	incq	%r13
+    19d4:      	movslq	0x4(%rsp), %rax
+    19d9:      	cmpq	%rax, %r13
+    19dc:      	jl	0x19c0 <main+0x820>
+    19de:      	movl	$0xa, %edi
+    19e3:      	callq	0x1030 <putchar@plt>
+    19e8:      	vmovsd	0x10(%rsp), %xmm0
+    19ee:      	vmovsd	0x18(%rsp), %xmm1
+    19f4:      	vmovsd	0x8(%rsp), %xmm2
+    19fa:      	vmovsd	0x736(%rip), %xmm3      # 0x2138 <_IO_stdin_used+0x138>
+    1a02:      	movq	%rbx, %rdi
+    1a05:      	movq	%r14, %rsi
+    1a08:      	callq	0x1bb0 <SolveCubic>
+    1a0d:      	movq	%r15, %rdi
+    1a10:      	xorl	%eax, %eax
+    1a12:      	callq	0x1060 <printf@plt>
+    1a17:      	cmpl	$0x0, 0x4(%rsp)
+    1a1c:      	jle	0x1650 <main+0x4b0>
+    1a22:      	xorl	%r13d, %r13d
+    1a25:      	nopw	%cs:(%rax,%rax)
+    1a30:      	vmovsd	0x20(%rsp,%r13,8), %xmm0
+    1a37:      	movq	%r12, %rdi
+    1a3a:      	movb	$0x1, %al
+    1a3c:      	callq	0x1060 <printf@plt>
+    1a41:      	incq	%r13
+    1a44:      	movslq	0x4(%rsp), %rax
+    1a49:      	cmpq	%rax, %r13
+    1a4c:      	jl	0x1a30 <main+0x890>
+    1a4e:      	jmp	0x1650 <main+0x4b0>
+    1a53:      	leaq	0x7e1(%rip), %rdi       # 0x223b <_IO_stdin_used+0x23b>
+    1a5a:      	callq	0x1040 <puts@plt>
+    1a5f:      	movl	$0xfffffffe, %ebx       # imm = 0xFFFFFFFE
+    1a64:      	leaq	0x40(%rsp), %r14
+    1a69:      	leaq	0x747(%rip), %r15       # 0x21b7 <_IO_stdin_used+0x1b7>
+    1a70:      	addl	$0x2, %ebx
+    1a73:      	movl	%ebx, %edi
+    1a75:      	movq	%r14, %rsi
+    1a78:      	callq	0x1ea0 <usqrt>
+    1a7d:      	movl	0x40(%rsp), %edx
+    1a81:      	movq	%r15, %rdi
+    1a84:      	movl	%ebx, %esi
+    1a86:      	xorl	%eax, %eax
+    1a88:      	callq	0x1060 <printf@plt>
+    1a8d:      	cmpl	$0x1869e, %ebx          # imm = 0x1869E
+    1a93:      	jb	0x1a70 <main+0x8d0>
+    1a95:      	movl	$0xa, %edi
+    1a9a:      	callq	0x1030 <putchar@plt>
+    1a9f:      	movl	$0x3fed0169, %ebx       # imm = 0x3FED0169
+    1aa4:      	leaq	0x40(%rsp), %r14
+    1aa9:      	leaq	0x718(%rip), %r15       # 0x21c8 <_IO_stdin_used+0x1c8>
+    1ab0:      	movl	%ebx, %edi
+    1ab2:      	movq	%r14, %rsi
+    1ab5:      	callq	0x1ea0 <usqrt>
+    1aba:      	movl	0x40(%rsp), %edx
+    1abe:      	movq	%r15, %rdi
+    1ac1:      	movl	%ebx, %esi
+    1ac3:      	xorl	%eax, %eax
+    1ac5:      	callq	0x1060 <printf@plt>
+    1aca:      	incl	%ebx
+    1acc:      	cmpl	$0x3fed4169, %ebx       # imm = 0x3FED4169
+    1ad2:      	jne	0x1ab0 <main+0x910>
+    1ad4:      	leaq	0x788(%rip), %rdi       # 0x2263 <_IO_stdin_used+0x263>
+    1adb:      	callq	0x1040 <puts@plt>
+    1ae0:      	vxorpd	%xmm0, %xmm0, %xmm0
+    1ae4:      	leaq	0x6ec(%rip), %rbx       # 0x21d7 <_IO_stdin_used+0x1d7>
+    1aeb:      	nopl	(%rax,%rax)
+    1af0:      	vmovsd	%xmm0, 0x8(%rsp)
+    1af6:      	vmulsd	0x65a(%rip), %xmm0, %xmm0 # 0x2158 <_IO_stdin_used+0x158>
+    1afe:      	vdivsd	0x65a(%rip), %xmm0, %xmm1 # 0x2160 <_IO_stdin_used+0x160>
+    1b06:      	movq	%rbx, %rdi
+    1b09:      	vmovsd	0x8(%rsp), %xmm0
+    1b0f:      	movb	$0x2, %al
+    1b11:      	callq	0x1060 <printf@plt>
+    1b16:      	vmovsd	0x8(%rsp), %xmm0
+    1b1c:      	vaddsd	0x644(%rip), %xmm0, %xmm0 # 0x2168 <_IO_stdin_used+0x168>
+    1b24:      	vmovsd	0x644(%rip), %xmm1      # 0x2170 <_IO_stdin_used+0x170>
+    1b2c:      	vucomisd	%xmm0, %xmm1
+    1b30:      	jae	0x1af0 <main+0x950>
+    1b32:      	movl	$0xa, %edi
+    1b37:      	callq	0x1030 <putchar@plt>
+    1b3c:      	vxorpd	%xmm0, %xmm0, %xmm0
+    1b40:      	leaq	0x6af(%rip), %rbx       # 0x21f6 <_IO_stdin_used+0x1f6>
+    1b47:      	nopw	(%rax,%rax)
+    1b50:      	vmovsd	%xmm0, 0x8(%rsp)
+    1b56:      	vmulsd	0x602(%rip), %xmm0, %xmm0 # 0x2160 <_IO_stdin_used+0x160>
+    1b5e:      	vdivsd	0x5f2(%rip), %xmm0, %xmm1 # 0x2158 <_IO_stdin_used+0x158>
+    1b66:      	movq	%rbx, %rdi
+    1b69:      	vmovsd	0x8(%rsp), %xmm0
+    1b6f:      	movb	$0x2, %al
+    1b71:      	callq	0x1060 <printf@plt>
+    1b76:      	vmovsd	0x8(%rsp), %xmm0
+    1b7c:      	vaddsd	0x5f4(%rip), %xmm0, %xmm0 # 0x2178 <_IO_stdin_used+0x178>
+    1b84:      	vmovsd	0x5f4(%rip), %xmm1      # 0x2180 <_IO_stdin_used+0x180>
+    1b8c:      	vucomisd	%xmm0, %xmm1
+    1b90:      	jae	0x1b50 <main+0x9b0>
+    1b92:      	xorl	%eax, %eax
+    1b94:      	addq	$0x48, %rsp
+    1b98:      	popq	%rbx
+    1b99:      	popq	%r12
+    1b9b:      	popq	%r13
+    1b9d:      	popq	%r14
+    1b9f:      	popq	%r15
+    1ba1:      	popq	%rbp
+    1ba2:      	retq
+    1ba3:      	nopw	%cs:(%rax,%rax)
+    1bad:      	nopl	(%rax)
+
+0000000000001bb0 <SolveCubic>:
+    1bb0:      	pushq	%rbx
+    1bb1:      	subq	$0xc0, %rsp
+    1bb8:      	movq	%rsi, %rbx
+    1bbb:      	vdivsd	%xmm0, %xmm1, %xmm1
+    1bbf:      	vmovsd	%xmm1, 0xb8(%rsp)
+    1bc8:      	fldl	0xb8(%rsp)
+    1bcf:      	vdivsd	%xmm0, %xmm2, %xmm1
+    1bd3:      	vmovsd	%xmm1, 0xb0(%rsp)
+    1bdc:      	fldl	0xb0(%rsp)
+    1be3:      	vdivsd	%xmm0, %xmm3, %xmm0
+    1be7:      	vmovsd	%xmm0, 0xa8(%rsp)
+    1bf0:      	fld	%st(0)
+    1bf2:      	fmuls	0x40c(%rip)             # 0x2004 <_IO_stdin_used+0x4>
+    1bf8:      	fldl	0xa8(%rsp)
+    1bff:      	fld	%st(3)
+    1c01:      	fmul	%st(4), %st
+    1c03:      	faddp	%st, %st(2)
+    1c05:      	flds	0x3fd(%rip)             # 0x2008 <_IO_stdin_used+0x8>
+    1c0b:      	fdivr	%st, %st(2)
+    1c0d:      	fld	%st(4)
+    1c0f:      	fadd	%st(5), %st
+    1c11:      	fmul	%st(5), %st
+    1c13:      	fxch	%st(1)
+    1c15:      	fmul	%st(5), %st
+    1c17:      	fmulp	%st, %st(4)
+    1c19:      	fld	%st(4)
+    1c1b:      	fstpt	0x24(%rsp)
+    1c1f:      	fmulp	%st, %st(4)
+    1c21:      	fmuls	0x3e5(%rip)             # 0x200c <_IO_stdin_used+0xc>
+    1c27:      	fxch	%st(3)
+    1c29:      	fsubp	%st, %st(2)
+    1c2b:      	fxch	%st(2)
+    1c2d:      	faddp	%st, %st(1)
+    1c2f:      	fdivs	0x3db(%rip)             # 0x2010 <_IO_stdin_used+0x10>
+    1c35:      	fld	%st(1)
+    1c37:      	fmul	%st(2), %st
+    1c39:      	fld	%st(2)
+    1c3b:      	fstpt	0x18(%rsp)
+    1c3f:      	fmulp	%st, %st(2)
+    1c41:      	fld	%st(0)
+    1c43:      	fmul	%st(1), %st
+    1c45:      	fsub	%st(2), %st
+    1c47:      	fstpl	0xa0(%rsp)
+    1c4e:      	vmovsd	0xa0(%rsp), %xmm0
+    1c57:      	vxorpd	%xmm1, %xmm1, %xmm1
+    1c5b:      	vucomisd	%xmm0, %xmm1
+    1c5f:      	jae	0x1c7b <SolveCubic+0xcb>
+    1c61:      	fstp	%st(1)
+    1c63:      	movl	$0x1, (%rdi)
+    1c69:      	vucomisd	%xmm1, %xmm0
+    1c6d:      	fld	%st(0)
+    1c6f:      	fstpt	0x8(%rsp)
+    1c73:      	jb	0x1ca6 <SolveCubic+0xf6>
+    1c75:      	vsqrtsd	%xmm0, %xmm0, %xmm0
+    1c79:      	jmp	0x1cb1 <SolveCubic+0x101>
+    1c7b:      	movl	$0x3, (%rdi)
+    1c81:      	fxch	%st(1)
+    1c83:      	fstpl	0x98(%rsp)
+    1c8a:      	vmovsd	0x98(%rsp), %xmm0
+    1c93:      	vucomisd	%xmm1, %xmm0
+    1c97:      	jb	0x1d25 <SolveCubic+0x175>
+    1c9d:      	vsqrtsd	%xmm0, %xmm0, %xmm0
+    1ca1:      	jmp	0x1d32 <SolveCubic+0x182>
+    1ca6:      	fstp	%st(0)
+    1ca8:      	callq	0x1090 <sqrt@plt>
+    1cad:      	fldt	0x8(%rsp)
+    1cb1:      	fstpl	0x60(%rsp)
+    1cb5:      	vmovsd	0x60(%rsp), %xmm1
+    1cbb:      	vandpd	0x5cd(%rip), %xmm1, %xmm1 # 0x2290 <_IO_stdin_used+0x290>
+    1cc3:      	vaddsd	%xmm0, %xmm1, %xmm0
+    1cc7:      	vmovsd	0x4d1(%rip), %xmm1      # 0x21a0 <_IO_stdin_used+0x1a0>
+    1ccf:      	callq	0x1050 <pow@plt>
+    1cd4:      	vmovsd	%xmm0, 0x58(%rsp)
+    1cda:      	fldl	0x58(%rsp)
+    1cde:      	fldt	0x18(%rsp)
+    1ce2:      	fdiv	%st(1), %st
+    1ce4:      	faddp	%st, %st(1)
+    1ce6:      	fstpl	0x50(%rsp)
+    1cea:      	vmovsd	0x50(%rsp), %xmm0
+    1cf0:      	fldz
+    1cf2:      	fldt	0x8(%rsp)
+    1cf6:      	fxch	%st(1)
+    1cf8:      	fucompi	%st(1), %st
+    1cfa:      	fstp	%st(0)
+    1cfc:      	ja	0x1d06 <SolveCubic+0x156>
+    1cfe:      	vxorps	0x59a(%rip), %xmm0, %xmm0 # 0x22a0 <_IO_stdin_used+0x2a0>
+    1d06:      	fldt	0x24(%rsp)
+    1d0a:      	fdivs	0x2f4(%rip)             # 0x2004 <_IO_stdin_used+0x4>
+    1d10:      	vmovsd	%xmm0, 0x48(%rsp)
+    1d16:      	faddl	0x48(%rsp)
+    1d1a:      	fstpl	(%rbx)
+    1d1c:      	addq	$0xc0, %rsp
+    1d23:      	popq	%rbx
+    1d24:      	retq
+    1d25:      	fstpt	0x8(%rsp)
+    1d29:      	callq	0x1090 <sqrt@plt>
+    1d2e:      	fldt	0x8(%rsp)
+    1d32:      	vmovsd	%xmm0, 0x90(%rsp)
+    1d3b:      	fdivl	0x90(%rsp)
+    1d42:      	fstpl	0x80(%rsp)
+    1d49:      	vmovsd	0x80(%rsp), %xmm0
+    1d52:      	callq	0x1080 <acos@plt>
+    1d57:      	vmovsd	%xmm0, 0x8(%rsp)
+    1d5d:      	fldt	0x18(%rsp)
+    1d61:      	fstpl	0x88(%rsp)
+    1d68:      	vmovsd	0x88(%rsp), %xmm0
+    1d71:      	vxorpd	%xmm1, %xmm1, %xmm1
+    1d75:      	vucomisd	%xmm1, %xmm0
+    1d79:      	vmovsd	%xmm0, 0x18(%rsp)
+    1d7f:      	jb	0x1d87 <SolveCubic+0x1d7>
+    1d81:      	vsqrtsd	%xmm0, %xmm0, %xmm0
+    1d85:      	jmp	0x1d8c <SolveCubic+0x1dc>
+    1d87:      	callq	0x1090 <sqrt@plt>
+    1d8c:      	vmulsd	0x3f4(%rip), %xmm0, %xmm0 # 0x2188 <_IO_stdin_used+0x188>
+    1d94:      	vmovsd	%xmm0, 0x30(%rsp)
+    1d9a:      	vmovsd	0x8(%rsp), %xmm0
+    1da0:      	vdivsd	0x2c8(%rip), %xmm0, %xmm0 # 0x2070 <_IO_stdin_used+0x70>
+    1da8:      	callq	0x1070 <cos@plt>
+    1dad:      	vmulsd	0x30(%rsp), %xmm0, %xmm0
+    1db3:      	vmovsd	%xmm0, 0x78(%rsp)
+    1db9:      	fldt	0x24(%rsp)
+    1dbd:      	fdivs	0x251(%rip)             # 0x2014 <_IO_stdin_used+0x14>
+    1dc3:      	fld	%st(0)
+    1dc5:      	fstpt	0x24(%rsp)
+    1dc9:      	fsubrl	0x78(%rsp)
+    1dcd:      	vmovsd	0x18(%rsp), %xmm0
+    1dd3:      	vxorpd	%xmm1, %xmm1, %xmm1
+    1dd7:      	vucomisd	%xmm1, %xmm0
+    1ddb:      	fstpt	0x30(%rsp)
+    1ddf:      	jb	0x1de7 <SolveCubic+0x237>
+    1de1:      	vsqrtsd	%xmm0, %xmm0, %xmm0
+    1de5:      	jmp	0x1dec <SolveCubic+0x23c>
+    1de7:      	callq	0x1090 <sqrt@plt>
+    1dec:      	vmulsd	0x394(%rip), %xmm0, %xmm0 # 0x2188 <_IO_stdin_used+0x188>
+    1df4:      	vmovsd	%xmm0, 0x40(%rsp)
+    1dfa:      	vmovsd	0x8(%rsp), %xmm0
+    1e00:      	vaddsd	0x388(%rip), %xmm0, %xmm0 # 0x2190 <_IO_stdin_used+0x190>
+    1e08:      	vdivsd	0x260(%rip), %xmm0, %xmm0 # 0x2070 <_IO_stdin_used+0x70>
+    1e10:      	callq	0x1070 <cos@plt>
+    1e15:      	vmulsd	0x40(%rsp), %xmm0, %xmm0
+    1e1b:      	vmovsd	%xmm0, 0x70(%rsp)
+    1e21:      	fldt	0x24(%rsp)
+    1e25:      	fsubrl	0x70(%rsp)
+    1e29:      	fstpl	0x8(%rbx)
+    1e2c:      	vxorpd	%xmm1, %xmm1, %xmm1
+    1e30:      	vmovsd	0x18(%rsp), %xmm0
+    1e36:      	vucomisd	%xmm1, %xmm0
+    1e3a:      	jb	0x1e42 <SolveCubic+0x292>
+    1e3c:      	vsqrtsd	%xmm0, %xmm0, %xmm0
+    1e40:      	jmp	0x1e47 <SolveCubic+0x297>
+    1e42:      	callq	0x1090 <sqrt@plt>
+    1e47:      	vmulsd	0x339(%rip), %xmm0, %xmm0 # 0x2188 <_IO_stdin_used+0x188>
+    1e4f:      	vmovsd	%xmm0, 0x18(%rsp)
+    1e55:      	vmovsd	0x8(%rsp), %xmm0
+    1e5b:      	vaddsd	0x335(%rip), %xmm0, %xmm0 # 0x2198 <_IO_stdin_used+0x198>
+    1e63:      	vdivsd	0x205(%rip), %xmm0, %xmm0 # 0x2070 <_IO_stdin_used+0x70>
+    1e6b:      	callq	0x1070 <cos@plt>
+    1e70:      	vmulsd	0x18(%rsp), %xmm0, %xmm0
+    1e76:      	vmovsd	%xmm0, 0x68(%rsp)
+    1e7c:      	fldt	0x24(%rsp)
+    1e80:      	fsubrl	0x68(%rsp)
+    1e84:      	fstpl	0x10(%rbx)
+    1e87:      	fldt	0x30(%rsp)
+    1e8b:      	fstpl	(%rbx)
+    1e8d:      	addq	$0xc0, %rsp
+    1e94:      	popq	%rbx
+    1e95:      	retq
+    1e96:      	nopw	%cs:(%rax,%rax)
+
+0000000000001ea0 <usqrt>:
+    1ea0:      	xorl	%eax, %eax
+    1ea2:      	movl	$0x20, %ecx
+    1ea7:      	xorl	%edx, %edx
+    1ea9:      	xorl	%r8d, %r8d
+    1eac:      	nopl	(%rax)
+    1eb0:      	shldl	$0x2, %edi, %edx
+    1eb4:      	leal	(,%r8,4), %r9d
+    1ebc:      	xorl	%r10d, %r10d
+    1ebf:      	cmpl	%r9d, %edx
+    1ec2:      	seta	%r10b
+    1ec6:      	notl	%r9d
+    1ec9:      	cmovbel	%eax, %r9d
+    1ecd:      	leal	(,%rdi,4), %r11d
+    1ed5:      	leal	(%r10,%r8,2), %r8d
+    1ed9:      	addl	%edx, %r9d
+    1edc:      	shldl	$0x2, %r11d, %r9d
+    1ee1:      	movl	%edi, %r10d
+    1ee4:      	shll	$0x4, %r10d
+    1ee8:      	leal	(,%r8,4), %edx
+    1ef0:      	xorl	%r11d, %r11d
+    1ef3:      	cmpl	%edx, %r9d
+    1ef6:      	seta	%r11b
+    1efa:      	notl	%edx
+    1efc:      	leal	(%r11,%r8,2), %r8d
+    1f00:      	cmovbel	%eax, %edx
+    1f03:      	addl	%r9d, %edx
+    1f06:      	shldl	$0x2, %r10d, %edx
+    1f0b:      	movl	%edi, %r10d
+    1f0e:      	shll	$0x6, %r10d
+    1f12:      	leal	(,%r8,4), %r9d
+    1f1a:      	xorl	%r11d, %r11d
+    1f1d:      	cmpl	%r9d, %edx
+    1f20:      	seta	%r11b
+    1f24:      	notl	%r9d
+    1f27:      	leal	(%r11,%r8,2), %r8d
+    1f2b:      	cmovbel	%eax, %r9d
+    1f2f:      	addl	%edx, %r9d
+    1f32:      	shldl	$0x2, %r10d, %r9d
+    1f37:      	shll	$0x8, %edi
+    1f3a:      	leal	(,%r8,4), %edx
+    1f42:      	xorl	%r10d, %r10d
+    1f45:      	cmpl	%edx, %r9d
+    1f48:      	seta	%r10b
+    1f4c:      	notl	%edx
+    1f4e:      	cmovbel	%eax, %edx
+    1f51:      	leal	(%r10,%r8,2), %r8d
+    1f55:      	addl	%r9d, %edx
+    1f58:      	addl	$-0x4, %ecx
+    1f5b:      	jne	0x1eb0 <usqrt+0x10>
+    1f61:      	movl	%r8d, (%rsi)
+    1f64:      	retq
+    1f65:      	nopw	%cs:(%rax,%rax)
+    1f6f:      	nop
+
+0000000000001f70 <rad2deg>:
+    1f70:      	vmulsd	0x1e8(%rip), %xmm0, %xmm0 # 0x2160 <_IO_stdin_used+0x160>
+    1f78:      	vdivsd	0x1d8(%rip), %xmm0, %xmm0 # 0x2158 <_IO_stdin_used+0x158>
+    1f80:      	retq
+    1f81:      	nopw	%cs:(%rax,%rax)
+
+0000000000001f90 <deg2rad>:
+    1f90:      	vmulsd	0x1c0(%rip), %xmm0, %xmm0 # 0x2158 <_IO_stdin_used+0x158>
+    1f98:      	vdivsd	0x1c0(%rip), %xmm0, %xmm0 # 0x2160 <_IO_stdin_used+0x160>
+    1fa0:      	retq
+
+Disassembly of section .fini:
+
+0000000000001fa4 <_fini>:
+    1fa4:      	endbr64
+    1fa8:      	subq	$0x8, %rsp
+    1fac:      	addq	$0x8, %rsp
+    1fb0:      	retq

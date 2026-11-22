@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_sum_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 664  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5982483811\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                                           \tIPC   [IPC Coverage]\n 79.02% \t 519        \tminisat      \t[.] _ZN6Solver9propagateEv                                       \t-      -            \n 7.32%  \t 48         \tminisat      \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi                     \t-      -            \n 4.28%  \t 28         \tminisat      \t[.] _ZN6Solver13pickBranchLitEid                                 \t-      -            \n 3.50%  \t 23         \tminisat      \t[.] _ZN6Solver12litRedundantE3Litj                               \t-      -            \n 2.41%  \t 16         \tminisat      \t[.] _ZN6Solver6searchEii                                         \t-      -            \n 0.59%  \t 4          \tminisat      \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE                  \t-      -            \n 0.46%  \t 3          \tminisat      \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi                     \t-      -            \n 0.39%  \t 4          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                                     \t-      -            \n 0.31%  \t 2          \tlibc.so.6    \t[.] _int_malloc                                                  \t-      -            \n 0.24%  \t 2          \tlibc.so.6    \t[.] realloc                                                      \t-      -            \n 0.18%  \t 2          \tlibc.so.6    \t[.] __memmove_avx_unaligned_erms                                 \t-      -            \n 0.15%  \t 1          \tpython3.12   \t[.] _PyModule_ClearDict                                          \t-      -            \n 0.15%  \t 1          \tminisat      \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_\t-      -            \n 0.13%  \t 1          \tminisat      \t[.] main                                                         \t-      -            \n 0.13%  \t 1          \tminisat      \t[.] _Z4sortI3Lit16LessThan_defaultIS0_EEvPT_iT0_                 \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] EVP_PKEY_asn1_get0_info                                      \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] _PyObject_Malloc                                             \t-      -            \n 0.12%  \t 1          \tpython3.12   \t[.] _PyObject_CallFunctionVa.llvm.3689151681258589488            \t-      -            \n 0.12%  \t 1          \tminisat      \t[.] _ZN6Solver12attachClauseER6Clause                            \t-      -            \n 0.11%  \t 1          \t[vdso]       \t[.] 0x0000000000000a09                                           \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] _PyType_FromMetaclass_impl.llvm.17082576680407033734         \t-      -            \n 0.02%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90                                           \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken                                              \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] pysiphash                                                    \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.034351520997006446
+}

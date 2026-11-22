@@ -1,0 +1,14 @@
+{
+  "checkpoint_type":"interim; see final REPORT.md when available",
+  "branch":"codex/llvm-hot-function-profiling",
+  "parent":"4ee55325c6554c8784d59c9d954225b0e888cb5a",
+  "initial_cohort":"runs/evaluation_initial_1795320238077877035",
+  "initial_status":"12 complete cases; 120 clean builds; 360 recorded runtime batches; 72 warmups",
+  "successful_perf_gate":"runs/preflight_host_1795320030316162546",
+  "excluded_cohort":"runs/evaluation_additional_1795321417331386220/EXCLUDED.json",
+  "clean_additional_cohort":"runs/evaluation_additional_1795322851208423845",
+  "additional_status_at_checkpoint":"correctness/profiling in progress; no new normal timing yet",
+  "resume_after_profiles_complete":"python native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/evaluate.py --gate native/experiments/llvm_realworld_benchmarks/hot_function_profiling/runs/preflight_host_1795320030316162546 --scope additional --profile-multiplier llvm_basicmath=10 --compile-pilot-workloads llvm_minisat,llvm_sgefa,llvm_amgmk --resume native/experiments/llvm_realworld_benchmarks/hot_function_profiling/runs/evaluation_additional_1795322851208423845",
+  "perf_security":"user changed paranoid 4 to 2; no agent sudo or capability changes; remind user to restore original value after profiling",
+  "code_changes":"extension tooling only; timeout session cleanup and raw-byte stdout reference fixed; allocator and parent experiments unchanged"
+}

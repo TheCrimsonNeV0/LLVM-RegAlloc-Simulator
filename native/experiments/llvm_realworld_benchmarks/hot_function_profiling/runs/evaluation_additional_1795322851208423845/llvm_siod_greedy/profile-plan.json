@@ -1,0 +1,14 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod/siod",
+    "-v1",
+    "test.scm"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/build/MultiSource/Applications/siod",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "repetitions": 2,
+  "stdin": null,
+  "stdout_sha256": "c1563ac1b0a8bfd8a7a8972bc1bb44f6b562103ad7251949c7a64b7eaea3337e"
+}

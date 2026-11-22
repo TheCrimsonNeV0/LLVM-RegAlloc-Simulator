@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 462  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3361955318\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                       \tIPC   [IPC Coverage]\n 57.87% \t 266        \tmst          \t[.] HashLookup                               \t-      -            \n 16.03% \t 73         \tmst          \t[.] HashInsert                               \t-      -            \n 11.23% \t 50         \tmst          \t[.] MakeGraph                                \t-      -            \n 7.48%  \t 35         \tmst          \t[.] hashfunc                                 \t-      -            \n 4.12%  \t 20         \t[unknown]    \t[k] 0xffffffff87e00b90                       \t-      -            \n 0.98%  \t 4          \tmst          \t[.] Do_all_BlueRule                          \t-      -            \n 0.27%  \t 1          \tpython3.12   \t[.] list_dealloc                             \t-      -            \n 0.24%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00080                       \t-      -            \n 0.24%  \t 1          \tpython3.12   \t[.] r_object.llvm.17711787522551294505       \t-      -            \n 0.23%  \t 1          \tpython3.12   \t[.] unicode_length                           \t-      -            \n 0.22%  \t 1          \tlibc.so.6    \t[.] malloc                                   \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] tupletraverse                            \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] _PyCode_New                              \t-      -            \n 0.19%  \t 1          \tlibc.so.6    \t[.] __memmove_avx_unaligned_erms             \t-      -            \n 0.16%  \t 1          \tpython3.12   \t[.] tok_get_normal_mode                      \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] type_new                                 \t-      -            \n 0.09%  \t 1          \tpython3.12   \t[.] gc_collect_main.llvm.12708884480810615701\t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] dict_dealloc                             \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken                          \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] type_ready.llvm.17082576680407033734     \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.030721590999746695
+}

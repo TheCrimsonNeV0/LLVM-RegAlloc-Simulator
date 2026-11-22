@@ -1,0 +1,4 @@
+event,status,returncode,sample_count,hot_functions,error
+cpu_core/cycles/u,validated,0,656,,
+cycles:u,validated,0,654,,
+cpu-clock:u,validated,0,650,,

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "perf",
+    "record",
+    "-q",
+    "-e",
+    "cpu_core/cycles/u",
+    "-F",
+    "499",
+    "--strict-freq",
+    "--call-graph",
+    "dwarf,8192",
+    "--user-callchains",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_max_d1_w2/profile/perf.data",
+    "--",
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/batch.py",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_conflict_max_d1_w2/profile-plan.json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "{\"status\": \"passed\", \"runtime_seconds\": 1.259201151, \"batch_wall_seconds\": 1.2592556449963013, \"completed\": 2, \"invocations\": [{\"seconds\": 0.6298780730000001, \"returncode\": 20, \"stdout_sha256\": \"5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064\"}, {\"seconds\": 0.6293230780000001, \"returncode\": 20, \"stdout_sha256\": \"5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064\"}], \"timing_unit\": \"one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations\"}\n",
+  "wall_seconds": 1.361296235001646
+}

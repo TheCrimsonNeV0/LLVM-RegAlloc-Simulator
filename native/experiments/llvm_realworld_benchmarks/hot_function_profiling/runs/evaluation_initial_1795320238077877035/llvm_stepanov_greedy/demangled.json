@@ -1,0 +1,18 @@
+{
+  "_Z4testI14Double_pointer6DoubleEvT_S2_T0_": "void test<Double_pointer, Double>(Double_pointer, Double_pointer, Double)",
+  "_Z4testI14double_pointerdEvT_S1_T0_": "void test<double_pointer, double>(double_pointer, double_pointer, double)",
+  "_Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_": "void test<reverse_iterator<Double_pointer, Double>, Double>(reverse_iterator<Double_pointer, Double>, reverse_iterator<Double_pointer, Double>, Double)",
+  "_Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_": "void test<reverse_iterator<double_pointer, double>, double>(reverse_iterator<double_pointer, double>, reverse_iterator<double_pointer, double>, double)",
+  "_Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_": "void test<reverse_iterator<Double*, Double>, Double>(reverse_iterator<Double*, Double>, reverse_iterator<Double*, Double>, Double)",
+  "_Z4testI16reverse_iteratorIPddEdEvT_S3_T0_": "void test<reverse_iterator<double*, double>, double>(reverse_iterator<double*, double>, reverse_iterator<double*, double>, double)",
+  "_Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_": "void test<reverse_iterator<reverse_iterator<Double_pointer, Double>, Double>, Double>(reverse_iterator<reverse_iterator<Double_pointer, Double>, Double>, reverse_iterator<reverse_iterator<Double_pointer, Double>, Double>, Double)",
+  "_Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_": "void test<reverse_iterator<reverse_iterator<double_pointer, double>, double>, double>(reverse_iterator<reverse_iterator<double_pointer, double>, double>, reverse_iterator<reverse_iterator<double_pointer, double>, double>, double)",
+  "_Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_": "void test<reverse_iterator<reverse_iterator<Double*, Double>, Double>, Double>(reverse_iterator<reverse_iterator<Double*, Double>, Double>, reverse_iterator<reverse_iterator<Double*, Double>, Double>, Double)",
+  "_Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_": "void test<reverse_iterator<reverse_iterator<double*, double>, double>, double>(reverse_iterator<reverse_iterator<double*, double>, double>, reverse_iterator<reverse_iterator<double*, double>, double>, double)",
+  "_Z4testIP6DoubleS0_EvT_S2_T0_": "void test<Double*, Double>(Double*, Double*, Double)",
+  "_Z4testIPddEvT_S1_T0_": "void test<double*, double>(double*, double*, double)",
+  "_Z5test0PdS_": "test0(double*, double*)",
+  "_Z9summarizev": "summarize()",
+  "_start": "_start",
+  "main": "main"
+}

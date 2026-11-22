@@ -1,0 +1,26 @@
+% Upload the desired vector PDFs from analysis/figures/ to your Overleaf project.
+% Requires \usepackage{graphicx}. This is an inclusion snippet, not a full paper.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=.49\textwidth]{C_runtime.pdf}\hfill
+  \includegraphics[width=.49\textwidth]{D_compilation.pdf}
+  \caption{Exploratory LLVM 21.1.0 comparisons against same-cohort Greedy.
+  Runtime cells show mean percentage changes and paired hierarchical 95\%
+  bootstrap intervals; negative is faster. Compilation cells show clean-build
+  time ratios on a logarithmic color scale. Gray cells retain timeouts or
+  noncomparable cases. Runtime uses 30 batch observations in three blocks;
+  MiniSAT and AMGmk compilation estimates use three observations, other timed
+  workloads ten. These are within-machine, single-session results.}
+  \label{fig:chess-runtime-compilation}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{B_llvm_mst.pdf}
+  \caption{Baseline-selected MST hot machine functions. Zero denotes a valid
+  sparse native counter with no search; it does not denote missing allocation.
+  Exact byte equality is marked ``=''; a byte difference is not evidence of a
+  speedup. Full mangled symbols, object/source associations and metrics are in
+  the reproducible dataset.}
+  \label{fig:chess-mst-functions}
+\end{figure}

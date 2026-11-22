@@ -1,0 +1,15 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_conflict_max_d2_w3/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+    "input.txt"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_conflict_max_d2_w3/build/MultiSource/Benchmarks/BitBench/uuencode",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 0.0043,
+  "repetitions": 233,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "47ad3aeedf2bb36763ebdd849855d39a14bcc258a46c4411482ca8c859d7bf5c"
+}

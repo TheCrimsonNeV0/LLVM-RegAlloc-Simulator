@@ -1,0 +1,34 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 3.386103781882146,
+      "app_self_sample_percent": 46.666666666666664,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 231,
+      "symbol": "usqrt"
+    },
+    {
+      "all_user_self_sample_percent": 2.125476399882732,
+      "app_self_sample_percent": 29.292929292929294,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 145,
+      "symbol": "main"
+    },
+    {
+      "all_user_self_sample_percent": 1.5977719143946056,
+      "app_self_sample_percent": 22.02020202020202,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_basicmath_greedy/build/MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "hot": true,
+      "is_application": true,
+      "samples": 109,
+      "symbol": "SolveCubic"
+    }
+  ],
+  "profile_sha256": "6840709d46d5ffd9e2ed72f8dc2ac5869c83659f80e27612ef52ca4d55505c91",
+  "source": "llvm_basicmath_greedy",
+  "status": "profiled"
+}

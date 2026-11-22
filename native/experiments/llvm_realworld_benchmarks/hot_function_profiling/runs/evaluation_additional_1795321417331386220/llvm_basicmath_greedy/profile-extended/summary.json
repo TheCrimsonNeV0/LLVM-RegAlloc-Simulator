@@ -1,0 +1,9 @@
+{
+  "event": "cpu_core/cycles/u",
+  "hot_functions": null,
+  "perf_data_bytes": 14426792,
+  "perf_data_sha256": "4f61da45c5fe72eb65493ee75c38ef20d38e5bb71a80b40427a52a3b142a1899",
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_basicmath_greedy/profile-extended-1795322344708935690/perf.data",
+  "returncode": 124,
+  "status": "profiler_failure"
+}

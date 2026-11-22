@@ -1,0 +1,12 @@
+{
+  "command": [
+    "perf",
+    "list",
+    "--details",
+    "hardware"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "",
+  "wall_seconds": 0.03439808599068783
+}

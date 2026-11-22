@@ -1,0 +1,25 @@
+{
+  "command": [
+    "perf",
+    "record",
+    "-q",
+    "-e",
+    "cpu_core/cycles/u",
+    "-F",
+    "499",
+    "--strict-freq",
+    "--call-graph",
+    "dwarf,8192",
+    "--user-callchains",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_basicmath_conflict_max_d1_w2/profile/perf.data",
+    "--",
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/batch.py",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_basicmath_conflict_max_d1_w2/batch.json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "{\"status\": \"passed\", \"runtime_seconds\": 1.312274844, \"batch_wall_seconds\": 1.401218972998322, \"completed\": 12, \"invocations\": [{\"seconds\": 0.11427956800000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.11280627900000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.112934906, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.11025324900000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.10656512700000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.106461812, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.10667293900000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.107184313, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.11053201100000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.10814019200000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.10953324800000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}, {\"seconds\": 0.10691120000000001, \"returncode\": 0, \"stdout_sha256\": \"76452b3c2a012b55b27acb639608a55905792a43c6cf62335ccf46ff69728207\"}], \"timing_unit\": \"one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations\"}\n",
+  "wall_seconds": 1.4954679150105221
+}

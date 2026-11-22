@@ -1,0 +1,8 @@
+{
+  "SolveCubic": "SolveCubic",
+  "_start": "_start",
+  "deg2rad": "deg2rad",
+  "main": "main",
+  "rad2deg": "rad2deg",
+  "usqrt": "usqrt"
+}

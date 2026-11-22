@@ -1,0 +1,18 @@
+{
+  "command": [
+    "${CHECKOUT}/build/stock-bin/clang",
+    "-O3",
+    "-g",
+    "-fno-omit-frame-pointer",
+    "-fno-optimize-sibling-calls",
+    "-resource-dir",
+    "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/hot_function_profiling/probe.c",
+    "-o",
+    "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "",
+  "wall_seconds": 0.045503725996240973
+}

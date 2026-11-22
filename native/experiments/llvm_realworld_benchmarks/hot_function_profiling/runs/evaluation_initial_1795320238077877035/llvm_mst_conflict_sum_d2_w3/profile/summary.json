@@ -1,0 +1,137 @@
+{
+  "application_resolved_samples": 442,
+  "application_samples": 442,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "2bb83049799204f184e87652d2f7caf6795fc36106e4a3897e358c8132ddcbbf",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 56.30434782608695,
+      "app_self_sample_percent": 58.5972850678733,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 259,
+      "symbol": "HashLookup"
+    },
+    {
+      "all_user_self_sample_percent": 20.434782608695652,
+      "app_self_sample_percent": 21.266968325791854,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 94,
+      "symbol": "HashInsert"
+    },
+    {
+      "all_user_self_sample_percent": 9.347826086956522,
+      "app_self_sample_percent": 9.728506787330316,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 43,
+      "symbol": "MakeGraph"
+    },
+    {
+      "all_user_self_sample_percent": 8.478260869565217,
+      "app_self_sample_percent": 8.823529411764707,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 39,
+      "symbol": "hashfunc"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 12,
+  "perf_data_bytes": 4792980,
+  "perf_data_sha256": "fe387118361f82cbe26bff1c192d46876cdf0d3ff64d2270aa7699271ef46a2e",
+  "profiled_batch_seconds": 1.062243744,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 56.30434782608695,
+      "app_self_sample_percent": 58.5972850678733,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 259,
+      "symbol": "HashLookup"
+    },
+    {
+      "all_user_self_sample_percent": 20.434782608695652,
+      "app_self_sample_percent": 21.266968325791854,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 94,
+      "symbol": "HashInsert"
+    },
+    {
+      "all_user_self_sample_percent": 9.347826086956522,
+      "app_self_sample_percent": 9.728506787330316,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 43,
+      "symbol": "MakeGraph"
+    },
+    {
+      "all_user_self_sample_percent": 8.478260869565217,
+      "app_self_sample_percent": 8.823529411764707,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": true,
+      "is_application": true,
+      "samples": 39,
+      "symbol": "hashfunc"
+    },
+    {
+      "all_user_self_sample_percent": 1.5217391304347827,
+      "app_self_sample_percent": 1.583710407239819,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/build/MultiSource/Benchmarks/Olden/mst/mst",
+      "hot": false,
+      "is_application": true,
+      "samples": 7,
+      "symbol": "Do_all_BlueRule"
+    },
+    {
+      "all_user_self_sample_percent": 0.8695652173913043,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 4,
+      "symbol": "_int_malloc"
+    },
+    {
+      "all_user_self_sample_percent": 0.21739130434782608,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "_dl_map_object_from_fd"
+    },
+    {
+      "all_user_self_sample_percent": 0.21739130434782608,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__memcmp_avx2_movbe"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 460,
+  "unparsed_lines": []
+}

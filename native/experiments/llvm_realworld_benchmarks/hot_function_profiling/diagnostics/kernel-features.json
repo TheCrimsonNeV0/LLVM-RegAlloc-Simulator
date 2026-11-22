@@ -1,0 +1,24 @@
+{
+  "kernel_config_path": "/boot/config-7.0.0-43-generic",
+  "available": true,
+  "options": [
+    "CONFIG_PERF_EVENTS=y",
+    "CONFIG_STACKTRACE_SUPPORT=y",
+    "CONFIG_PERF_EVENTS_INTEL_UNCORE=y",
+    "CONFIG_PERF_EVENTS_INTEL_RAPL=m",
+    "CONFIG_PERF_EVENTS_INTEL_CSTATE=m",
+    "# CONFIG_PERF_EVENTS_AMD_POWER is not set",
+    "CONFIG_PERF_EVENTS_AMD_UNCORE=m",
+    "CONFIG_PERF_EVENTS_AMD_BRS=y",
+    "# CONFIG_STACKTRACE_BUILD_ID is not set",
+    "CONFIG_FRAME_POINTER=y",
+    "CONFIG_STACKTRACE=y",
+    "# CONFIG_UNWINDER_ORC is not set",
+    "CONFIG_UNWINDER_FRAME_POINTER=y"
+  ],
+  "perf_build_options": {
+    "returncode": 0,
+    "stdout": "perf version 7.0.14\n                   aio: [ on  ]  # HAVE_AIO_SUPPORT\n                   bpf: [ on  ]  # HAVE_LIBBPF_SUPPORT\n         bpf_skeletons: [ OFF ]  # HAVE_BPF_SKEL\n            debuginfod: [ on  ]  # HAVE_DEBUGINFOD_SUPPORT\n                 dwarf: [ on  ]  # HAVE_LIBDW_SUPPORT\n    dwarf_getlocations: [ on  ]  # HAVE_LIBDW_SUPPORT\n          dwarf-unwind: [ on  ]  # HAVE_DWARF_UNWIND_SUPPORT\n                libbfd: [ OFF ]  # HAVE_LIBBFD_SUPPORT ( tip: Deprecated, license incompatibility, use BUILD_NONDISTRO=1 and install binutils-dev[el] )\n         libbabeltrace: [ OFF ]  # HAVE_LIBBABELTRACE_SUPPORT\n        libbpf-strings: [ on  ]  # HAVE_LIBBPF_STRINGS_SUPPORT\n           libcapstone: [ OFF ]  # HAVE_LIBCAPSTONE_SUPPORT\n    libdw-dwarf-unwind: [ on  ]  # HAVE_LIBDW_SUPPORT\n                libelf: [ on  ]  # HAVE_LIBELF_SUPPORT\n               libLLVM: [ OFF ]  # HAVE_LIBLLVM_SUPPORT\n               libnuma: [ on  ]  # HAVE_LIBNUMA_SUPPORT\n            libopencsd: [ OFF ]  # HAVE_CSTRACE_SUPPORT\n               libperl: [ OFF ]  # HAVE_LIBPERL_SUPPORT ( tip: Deprecated, use LIBPERL=1 and install perl-ExtUtils-Embed/libperl-dev to build with it )\n               libpfm4: [ OFF ]  # HAVE_LIBPFM\n             libpython: [ on  ]  # HAVE_LIBPYTHON_SUPPORT\n              libslang: [ on  ]  # HAVE_SLANG_SUPPORT\n         libtraceevent: [ on  ]  # HAVE_LIBTRACEEVENT\n             libunwind: [ OFF ]  # HAVE_LIBUNWIND_SUPPORT ( tip: Deprecated, use LIBUNWIND=1 and install libunwind-dev[el] to build with it )\n                  lzma: [ on  ]  # HAVE_LZMA_SUPPORT\nnuma_num_possible_cpus: [ on  ]  # HAVE_LIBNUMA_SUPPORT\n                  zlib: [ on  ]  # HAVE_ZLIB_SUPPORT\n                  zstd: [ on  ]  # HAVE_ZSTD_SUPPORT\n                  rust: [ on  ]  # HAVE_RUST_SUPPORT\n",
+    "stderr": ""
+  }
+}

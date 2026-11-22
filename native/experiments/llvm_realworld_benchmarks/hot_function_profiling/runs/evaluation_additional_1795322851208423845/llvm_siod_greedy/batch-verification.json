@@ -1,0 +1,23 @@
+{
+  "batch_wall_seconds": 1.1796991620067274,
+  "block": null,
+  "completed": 2,
+  "id": "llvm_siod_greedy",
+  "invocations": [
+    {
+      "returncode": 0,
+      "seconds": 0.595758872,
+      "stdout_sha256": "c1563ac1b0a8bfd8a7a8972bc1bb44f6b562103ad7251949c7a64b7eaea3337e"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.583912321,
+      "stdout_sha256": "c1563ac1b0a8bfd8a7a8972bc1bb44f6b562103ad7251949c7a64b7eaea3337e"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 1.179671193,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

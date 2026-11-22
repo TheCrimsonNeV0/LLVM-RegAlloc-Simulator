@@ -1,0 +1,223 @@
+{
+  "batch_wall_seconds": 1.0773791649990017,
+  "block": null,
+  "completed": 42,
+  "id": "llvm_mst_greedy",
+  "invocations": [
+    {
+      "returncode": 0,
+      "seconds": 0.027750631,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025492918000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025429368,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023662242,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.02744697,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025047779000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025289752000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023442086,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.029160628,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.028216482,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025756017000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024868955,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.027546400000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024678434000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025038928000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024706675,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.026930849000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023799197,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024658625,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025074397000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.026753152000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024712895000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024829163,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025192091000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.028067488,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023155392,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024910007,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025165132000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.027475120000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023673740000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024355380000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.027172794,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.027170463000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023478016,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024347577000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024827875000000003,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.029904141000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024372687,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.023698578,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.024786033000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.029415319000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.025215446000000002,
+      "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 1.0766758220000001,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

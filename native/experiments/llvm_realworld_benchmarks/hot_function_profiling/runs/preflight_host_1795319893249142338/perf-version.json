@@ -1,0 +1,10 @@
+{
+  "command": [
+    "perf",
+    "--version"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "perf version 7.0.14\n",
+  "wall_seconds": 0.006146052008261904
+}

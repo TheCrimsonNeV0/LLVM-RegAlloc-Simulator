@@ -1,0 +1,67 @@
+[
+  {
+    "bytes": 305,
+    "path": "CMakeLists.txt",
+    "sha256": "76b5866f2845860cfd85198d029c0ef34daff5be57ddd69d733eaf83bb4e30d9"
+  },
+  {
+    "bytes": 1304,
+    "path": "LICENSE.TXT",
+    "sha256": "8febdb32ad99896066b166d9564194d527dda352e08f6b9a445c4655e211a9e8"
+  },
+  {
+    "bytes": 649,
+    "path": "Makefile",
+    "sha256": "022dc707f2de3c0a9db1fd363fdcc89c5cc253b78cdccf39a73db76a2fe305ed"
+  },
+  {
+    "bytes": 1217,
+    "path": "README-LLVM.txt",
+    "sha256": "89259e34386091f55f9adb49c36a30e8e4e143e506eb4221ef04152dac75c690"
+  },
+  {
+    "bytes": 800,
+    "path": "siod.c",
+    "sha256": "c19849646fa77da8e480b7b7307b7ffe091be3762cd2e7dd573230b9fd63359b"
+  },
+  {
+    "bytes": 10373,
+    "path": "siod.h",
+    "sha256": "8a282d8d95d7b87e09c1e49e7086d4cfe476c0615026d6796b7010cebc9d258d"
+  },
+  {
+    "bytes": 221,
+    "path": "siod.reference_output",
+    "sha256": "41336e854744121923bc0b68b857c870fe12adbeeb1bd6fc7f7befe6823858b9"
+  },
+  {
+    "bytes": 5759,
+    "path": "siodp.h",
+    "sha256": "dbe305dadc79952387f1ec23879c3484f80e2be7d003dff18090d6c3b0ce52ca"
+  },
+  {
+    "bytes": 69773,
+    "path": "slib.c",
+    "sha256": "87e44769d157fb95ed88bde9838c0a62c03cd63d786f0f93ee1e5d9461dc5e6b"
+  },
+  {
+    "bytes": 56835,
+    "path": "sliba.c",
+    "sha256": "f54aad29a10862a997a14338bf7e64fbc41d2d71513599be922eb9da1337ddbc"
+  },
+  {
+    "bytes": 57948,
+    "path": "slibu.c",
+    "sha256": "dad27297f382b0db550d7bbacd445e47a3514b37d3cafe584a87e20d47cd0797"
+  },
+  {
+    "bytes": 2654,
+    "path": "test.scm",
+    "sha256": "80e83d41ff47a47004f785b7940f671a2ddcf593635cde735cb1e9b4956ef843"
+  },
+  {
+    "bytes": 3789,
+    "path": "trace.c",
+    "sha256": "b8418433c5dc3bd938e5f3955f53a6ad31313f74f1a96fc7780ad7bcaf569595"
+  }
+]

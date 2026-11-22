@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 462  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3356337034\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                              \tIPC   [IPC Coverage]\n 59.37% \t 273        \tmst          \t[.] HashLookup                                      \t-      -            \n 20.16% \t 92         \tmst          \t[.] HashInsert                                      \t-      -            \n 7.34%  \t 33         \tmst          \t[.] hashfunc                                        \t-      -            \n 6.71%  \t 31         \tmst          \t[.] MakeGraph                                       \t-      -            \n 3.10%  \t 14         \t[unknown]    \t[k] 0xffffffff87e00b90                              \t-      -            \n 1.01%  \t 4          \tmst          \t[.] Do_all_BlueRule                                 \t-      -            \n 0.52%  \t 3          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                        \t-      -            \n 0.27%  \t 1          \tpython3.12   \t[.] _PyObject_Free                                  \t-      -            \n 0.24%  \t 1          \tpython3.12   \t[.] OSError_new                                     \t-      -            \n 0.23%  \t 1          \tpython3.12   \t[.] dict_dealloc                                    \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] _PyDict_GetItem_KnownHash                       \t-      -            \n 0.21%  \t 1          \tlibc.so.6    \t[.] _int_malloc                                     \t-      -            \n 0.19%  \t 1          \tpython3.12   \t[.] _PyCode_New                                     \t-      -            \n 0.17%  \t 1          \tlibc.so.6    \t[.] __memmove_avx_unaligned_erms                    \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] PyDict_SetItem                                  \t-      -            \n 0.04%  \t 1          \tpython3.12   \t[.] PyDict_Contains                                 \t-      -            \n 0.03%  \t 1          \tlibc.so.6    \t[.] pthread_key_create@@GLIBC_2.34                  \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken                                 \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] intern_string_constants.llvm.1505437386728955317\t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03155552499811165
+}

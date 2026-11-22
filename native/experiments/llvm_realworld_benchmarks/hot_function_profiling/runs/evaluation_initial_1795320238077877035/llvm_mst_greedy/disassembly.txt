@@ -1,0 +1,727 @@
+
+${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst:	file format elf64-x86-64
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:      	endbr64
+    1004:      	subq	$0x8, %rsp
+    1008:      	movq	0x2fc1(%rip), %rax      # 0x3fd0 <puts@GLIBC_2.2.5+0x3fd0>
+    100f:      	testq	%rax, %rax
+    1012:      	je	0x1016 <_init+0x16>
+    1014:      	callq	*%rax
+    1016:      	addq	$0x8, %rsp
+    101a:      	retq
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:      	pushq	0x2fca(%rip)            # 0x3ff0 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:      	jmpq	*0x2fcc(%rip)           # 0x3ff8 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:      	nopl	(%rax)
+
+0000000000001030 <puts@plt>:
+    1030:      	jmpq	*0x2fca(%rip)           # 0x4000 <_GLOBAL_OFFSET_TABLE_+0x18>
+    1036:      	pushq	$0x0
+    103b:      	jmp	0x1020 <.plt>
+
+0000000000001040 <printf@plt>:
+    1040:      	jmpq	*0x2fc2(%rip)           # 0x4008 <_GLOBAL_OFFSET_TABLE_+0x20>
+    1046:      	pushq	$0x1
+    104b:      	jmp	0x1020 <.plt>
+
+0000000000001050 <memset@plt>:
+    1050:      	jmpq	*0x2fba(%rip)           # 0x4010 <_GLOBAL_OFFSET_TABLE_+0x28>
+    1056:      	pushq	$0x2
+    105b:      	jmp	0x1020 <.plt>
+
+0000000000001060 <malloc@plt>:
+    1060:      	jmpq	*0x2fb2(%rip)           # 0x4018 <_GLOBAL_OFFSET_TABLE_+0x30>
+    1066:      	pushq	$0x3
+    106b:      	jmp	0x1020 <.plt>
+
+0000000000001070 <atoi@plt>:
+    1070:      	jmpq	*0x2faa(%rip)           # 0x4020 <_GLOBAL_OFFSET_TABLE_+0x38>
+    1076:      	pushq	$0x4
+    107b:      	jmp	0x1020 <.plt>
+
+0000000000001080 <exit@plt>:
+    1080:      	jmpq	*0x2fa2(%rip)           # 0x4028 <_GLOBAL_OFFSET_TABLE_+0x40>
+    1086:      	pushq	$0x5
+    108b:      	jmp	0x1020 <.plt>
+
+Disassembly of section .plt.got:
+
+0000000000001090 <__cxa_finalize@plt>:
+    1090:      	jmpq	*0x2f4a(%rip)           # 0x3fe0 <puts@GLIBC_2.2.5+0x3fe0>
+    1096:      	nop
+
+Disassembly of section .text:
+
+00000000000010a0 <_start>:
+    10a0:      	endbr64
+    10a4:      	xorl	%ebp, %ebp
+    10a6:      	movq	%rdx, %r9
+    10a9:      	popq	%rsi
+    10aa:      	movq	%rsp, %rdx
+    10ad:      	andq	$-0x10, %rsp
+    10b1:      	pushq	%rax
+    10b2:      	pushq	%rsp
+    10b3:      	xorl	%r8d, %r8d
+    10b6:      	xorl	%ecx, %ecx
+    10b8:      	leaq	0x401(%rip), %rdi       # 0x14c0 <main>
+    10bf:      	callq	*0x2efb(%rip)           # 0x3fc0 <puts@GLIBC_2.2.5+0x3fc0>
+    10c5:      	hlt
+    10c6:      	nopw	%cs:(%rax,%rax)
+
+00000000000010d0 <deregister_tm_clones>:
+    10d0:      	leaq	0x2f71(%rip), %rdi      # 0x4048 <completed.0>
+    10d7:      	leaq	0x2f6a(%rip), %rax      # 0x4048 <completed.0>
+    10de:      	cmpq	%rdi, %rax
+    10e1:      	je	0x10f8 <deregister_tm_clones+0x28>
+    10e3:      	movq	0x2ede(%rip), %rax      # 0x3fc8 <puts@GLIBC_2.2.5+0x3fc8>
+    10ea:      	testq	%rax, %rax
+    10ed:      	je	0x10f8 <deregister_tm_clones+0x28>
+    10ef:      	jmpq	*%rax
+    10f1:      	nopl	(%rax)
+    10f8:      	retq
+    10f9:      	nopl	(%rax)
+
+0000000000001100 <register_tm_clones>:
+    1100:      	leaq	0x2f41(%rip), %rdi      # 0x4048 <completed.0>
+    1107:      	leaq	0x2f3a(%rip), %rsi      # 0x4048 <completed.0>
+    110e:      	subq	%rdi, %rsi
+    1111:      	movq	%rsi, %rax
+    1114:      	shrq	$0x3f, %rsi
+    1118:      	sarq	$0x3, %rax
+    111c:      	addq	%rax, %rsi
+    111f:      	sarq	%rsi
+    1122:      	je	0x1138 <register_tm_clones+0x38>
+    1124:      	movq	0x2ead(%rip), %rax      # 0x3fd8 <puts@GLIBC_2.2.5+0x3fd8>
+    112b:      	testq	%rax, %rax
+    112e:      	je	0x1138 <register_tm_clones+0x38>
+    1130:      	jmpq	*%rax
+    1132:      	nopw	(%rax,%rax)
+    1138:      	retq
+    1139:      	nopl	(%rax)
+
+0000000000001140 <__do_global_dtors_aux>:
+    1140:      	endbr64
+    1144:      	cmpb	$0x0, 0x2efd(%rip)      # 0x4048 <completed.0>
+    114b:      	jne	0x1178 <__do_global_dtors_aux+0x38>
+    114d:      	pushq	%rbp
+    114e:      	cmpq	$0x0, 0x2e8a(%rip)      # 0x3fe0 <puts@GLIBC_2.2.5+0x3fe0>
+    1156:      	movq	%rsp, %rbp
+    1159:      	je	0x1167 <__do_global_dtors_aux+0x27>
+    115b:      	movq	0x2ed6(%rip), %rdi      # 0x4038 <__dso_handle>
+    1162:      	callq	0x1090 <__cxa_finalize@plt>
+    1167:      	callq	0x10d0 <deregister_tm_clones>
+    116c:      	movb	$0x1, 0x2ed5(%rip)      # 0x4048 <completed.0>
+    1173:      	popq	%rbp
+    1174:      	retq
+    1175:      	nopl	(%rax)
+    1178:      	retq
+    1179:      	nopl	(%rax)
+
+0000000000001180 <frame_dummy>:
+    1180:      	endbr64
+    1184:      	jmp	0x1100 <register_tm_clones>
+    1189:      	nopl	(%rax)
+
+0000000000001190 <dealwithargs>:
+    1190:      	cmpl	$0x2, %edi
+    1193:      	jl	0x119e <dealwithargs+0xe>
+    1195:      	movq	0x8(%rsi), %rdi
+    1199:      	jmp	0x1070 <atoi@plt>
+    119e:      	movl	$0x40, %eax
+    11a3:      	retq
+    11a4:      	nopw	%cs:(%rax,%rax)
+    11ae:      	nop
+
+00000000000011b0 <MakeHash>:
+    11b0:      	pushq	%rbp
+    11b1:      	pushq	%r15
+    11b3:      	pushq	%r14
+    11b5:      	pushq	%r12
+    11b7:      	pushq	%rbx
+    11b8:      	movq	%rsi, %rbx
+    11bb:      	movl	%edi, %r14d
+    11be:      	movl	0x2e8c(%rip), %ebp      # 0x4050 <remaining>
+    11c4:      	cmpl	$0x17, %ebp
+    11c7:      	jg	0x11f0 <MakeHash+0x40>
+    11c9:      	movl	$0x8000, %edi           # imm = 0x8000
+    11ce:      	callq	0x1060 <malloc@plt>
+    11d3:      	movq	%rax, 0x2e7e(%rip)      # 0x4058 <temp>
+    11da:      	movl	$0x8000, %ebp           # imm = 0x8000
+    11df:      	testq	%rax, %rax
+    11e2:      	jne	0x11f0 <MakeHash+0x40>
+    11e4:      	leaq	0xe37(%rip), %rdi       # 0x2022 <_IO_stdin_used+0x22>
+    11eb:      	callq	0x1030 <puts@plt>
+    11f0:      	movq	0x2e61(%rip), %r15      # 0x4058 <temp>
+    11f7:      	addl	$-0x18, %ebp
+    11fa:      	movl	%ebp, 0x2e50(%rip)      # 0x4050 <remaining>
+    1200:      	leal	(,%r14,8), %r12d
+    1208:      	cmpl	%ebp, %r12d
+    120b:      	jle	0x122d <MakeHash+0x7d>
+    120d:      	movl	$0x8000, %edi           # imm = 0x8000
+    1212:      	callq	0x1060 <malloc@plt>
+    1217:      	movq	%rax, 0x2e3a(%rip)      # 0x4058 <temp>
+    121e:      	movl	$0x8000, %ebp           # imm = 0x8000
+    1223:      	testq	%rax, %rax
+    1226:      	je	0x1233 <MakeHash+0x83>
+    1228:      	movq	%rax, %rdi
+    122b:      	jmp	0x1246 <MakeHash+0x96>
+    122d:      	leaq	0x18(%r15), %rdi
+    1231:      	jmp	0x1246 <MakeHash+0x96>
+    1233:      	leaq	0xde8(%rip), %rdi       # 0x2022 <_IO_stdin_used+0x22>
+    123a:      	callq	0x1030 <puts@plt>
+    123f:      	movq	0x2e12(%rip), %rdi      # 0x4058 <temp>
+    1246:      	movslq	%r12d, %rax
+    1249:      	addq	%rdi, %rax
+    124c:      	movq	%rax, 0x2e05(%rip)      # 0x4058 <temp>
+    1253:      	subl	%r12d, %ebp
+    1256:      	movl	%ebp, 0x2df4(%rip)      # 0x4050 <remaining>
+    125c:      	movq	%rdi, (%r15)
+    125f:      	testl	%r14d, %r14d
+    1262:      	jle	0x1272 <MakeHash+0xc2>
+    1264:      	movl	%r14d, %edx
+    1267:      	shlq	$0x3, %rdx
+    126b:      	xorl	%esi, %esi
+    126d:      	callq	0x1050 <memset@plt>
+    1272:      	movq	%rbx, 0x8(%r15)
+    1276:      	movl	%r14d, 0x10(%r15)
+    127a:      	movq	%r15, %rax
+    127d:      	popq	%rbx
+    127e:      	popq	%r12
+    1280:      	popq	%r14
+    1282:      	popq	%r15
+    1284:      	popq	%rbp
+    1285:      	retq
+    1286:      	nopw	%cs:(%rax,%rax)
+
+0000000000001290 <HashLookup>:
+    1290:      	pushq	%r14
+    1292:      	pushq	%rbx
+    1293:      	pushq	%rax
+    1294:      	movq	%rsi, %r14
+    1297:      	movl	%edi, %ebx
+    1299:      	callq	*0x8(%rsi)
+    129c:      	testl	%eax, %eax
+    129e:      	js	0x12e1 <HashLookup+0x51>
+    12a0:      	cmpl	0x10(%r14), %eax
+    12a4:      	jge	0x12fe <HashLookup+0x6e>
+    12a6:      	movq	(%r14), %rcx
+    12a9:      	movl	%eax, %eax
+    12ab:      	movq	(%rcx,%rax,8), %rcx
+    12af:      	xorl	%eax, %eax
+    12b1:      	testq	%rcx, %rcx
+    12b4:      	je	0x12cd <HashLookup+0x3d>
+    12b6:      	nopw	%cs:(%rax,%rax)
+    12c0:      	cmpl	%ebx, (%rcx)
+    12c2:      	je	0x12d5 <HashLookup+0x45>
+    12c4:      	movq	0x10(%rcx), %rcx
+    12c8:      	testq	%rcx, %rcx
+    12cb:      	jne	0x12c0 <HashLookup+0x30>
+    12cd:      	addq	$0x8, %rsp
+    12d1:      	popq	%rbx
+    12d2:      	popq	%r14
+    12d4:      	retq
+    12d5:      	movq	0x8(%rcx), %rax
+    12d9:      	addq	$0x8, %rsp
+    12dd:      	popq	%rbx
+    12de:      	popq	%r14
+    12e0:      	retq
+    12e1:      	leaq	0xd1c(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    12e8:      	movl	$0x1, %esi
+    12ed:      	xorl	%eax, %eax
+    12ef:      	callq	0x1040 <printf@plt>
+    12f4:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    12f9:      	callq	0x1080 <exit@plt>
+    12fe:      	leaq	0xcff(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    1305:      	movl	$0x2, %esi
+    130a:      	xorl	%eax, %eax
+    130c:      	callq	0x1040 <printf@plt>
+    1311:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    1316:      	callq	0x1080 <exit@plt>
+    131b:      	nopl	(%rax,%rax)
+
+0000000000001320 <HashInsert>:
+    1320:      	pushq	%rbp
+    1321:      	pushq	%r15
+    1323:      	pushq	%r14
+    1325:      	pushq	%r12
+    1327:      	pushq	%rbx
+    1328:      	movq	%rdx, %r14
+    132b:      	movl	%esi, %ebp
+    132d:      	movq	%rdi, %rbx
+    1330:      	movl	%esi, %edi
+    1332:      	callq	*0x8(%rdx)
+    1335:      	testl	%eax, %eax
+    1337:      	js	0x13f6 <HashInsert+0xd6>
+    133d:      	cmpl	0x10(%r14), %eax
+    1341:      	jge	0x1413 <HashInsert+0xf3>
+    1347:      	movq	(%r14), %rcx
+    134a:      	movl	%eax, %eax
+    134c:      	movq	(%rcx,%rax,8), %rax
+    1350:      	testq	%rax, %rax
+    1353:      	je	0x137a <HashInsert+0x5a>
+    1355:      	nopw	%cs:(%rax,%rax)
+    1360:      	cmpl	%ebp, (%rax)
+    1362:      	je	0x136f <HashInsert+0x4f>
+    1364:      	movq	0x10(%rax), %rax
+    1368:      	testq	%rax, %rax
+    136b:      	jne	0x1360 <HashInsert+0x40>
+    136d:      	jmp	0x137a <HashInsert+0x5a>
+    136f:      	cmpq	$0x0, 0x8(%rax)
+    1374:      	jne	0x1430 <HashInsert+0x110>
+    137a:      	movl	%ebp, %edi
+    137c:      	callq	*0x8(%r14)
+    1380:      	movl	%eax, %r15d
+    1383:      	movl	0x2cc6(%rip), %r12d     # 0x4050 <remaining>
+    138a:      	cmpl	$0x17, %r12d
+    138e:      	jg	0x13b8 <HashInsert+0x98>
+    1390:      	movl	$0x8000, %edi           # imm = 0x8000
+    1395:      	callq	0x1060 <malloc@plt>
+    139a:      	movq	%rax, 0x2cb7(%rip)      # 0x4058 <temp>
+    13a1:      	movl	$0x8000, %r12d          # imm = 0x8000
+    13a7:      	testq	%rax, %rax
+    13aa:      	jne	0x13b8 <HashInsert+0x98>
+    13ac:      	leaq	0xc6f(%rip), %rdi       # 0x2022 <_IO_stdin_used+0x22>
+    13b3:      	callq	0x1030 <puts@plt>
+    13b8:      	movq	0x2c99(%rip), %rax      # 0x4058 <temp>
+    13bf:      	leaq	0x18(%rax), %rcx
+    13c3:      	movq	%rcx, 0x2c8e(%rip)      # 0x4058 <temp>
+    13ca:      	addl	$-0x18, %r12d
+    13ce:      	movl	%r12d, 0x2c7b(%rip)     # 0x4050 <remaining>
+    13d5:      	movq	(%r14), %rcx
+    13d8:      	movslq	%r15d, %rdx
+    13db:      	movq	(%rcx,%rdx,8), %rsi
+    13df:      	movq	%rsi, 0x10(%rax)
+    13e3:      	movq	%rax, (%rcx,%rdx,8)
+    13e7:      	movl	%ebp, (%rax)
+    13e9:      	movq	%rbx, 0x8(%rax)
+    13ed:      	popq	%rbx
+    13ee:      	popq	%r12
+    13f0:      	popq	%r14
+    13f2:      	popq	%r15
+    13f4:      	popq	%rbp
+    13f5:      	retq
+    13f6:      	leaq	0xc07(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    13fd:      	movl	$0x1, %esi
+    1402:      	xorl	%eax, %eax
+    1404:      	callq	0x1040 <printf@plt>
+    1409:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    140e:      	callq	0x1080 <exit@plt>
+    1413:      	leaq	0xbea(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    141a:      	movl	$0x2, %esi
+    141f:      	xorl	%eax, %eax
+    1421:      	callq	0x1040 <printf@plt>
+    1426:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    142b:      	callq	0x1080 <exit@plt>
+    1430:      	leaq	0xbcd(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    1437:      	movl	$0x3, %esi
+    143c:      	xorl	%eax, %eax
+    143e:      	callq	0x1040 <printf@plt>
+    1443:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    1448:      	callq	0x1080 <exit@plt>
+    144d:      	nopl	(%rax)
+
+0000000000001450 <HashDelete>:
+    1450:      	pushq	%r14
+    1452:      	pushq	%rbx
+    1453:      	pushq	%rax
+    1454:      	movq	%rsi, %r14
+    1457:      	movl	%edi, %ebx
+    1459:      	callq	*0x8(%rsi)
+    145c:      	movq	(%r14), %rcx
+    145f:      	movslq	%eax, %rdx
+    1462:      	movq	(%rcx,%rdx,8), %rax
+    1466:      	testq	%rax, %rax
+    1469:      	je	0x14a3 <HashDelete+0x53>
+    146b:      	cmpl	%ebx, (%rax)
+    146d:      	jne	0x1480 <HashDelete+0x30>
+    146f:      	leaq	(%rcx,%rdx,8), %rcx
+    1473:      	jmp	0x1494 <HashDelete+0x44>
+    1475:      	nopw	%cs:(%rax,%rax)
+    1480:      	movq	%rax, %rcx
+    1483:      	movq	0x10(%rax), %rax
+    1487:      	testq	%rax, %rax
+    148a:      	je	0x14a3 <HashDelete+0x53>
+    148c:      	cmpl	%ebx, (%rax)
+    148e:      	jne	0x1480 <HashDelete+0x30>
+    1490:      	addq	$0x10, %rcx
+    1494:      	movq	0x10(%rax), %rax
+    1498:      	movq	%rax, (%rcx)
+    149b:      	addq	$0x8, %rsp
+    149f:      	popq	%rbx
+    14a0:      	popq	%r14
+    14a2:      	retq
+    14a3:      	leaq	0xb5a(%rip), %rdi       # 0x2004 <_IO_stdin_used+0x4>
+    14aa:      	movl	$0x4, %esi
+    14af:      	xorl	%eax, %eax
+    14b1:      	callq	0x1040 <printf@plt>
+    14b6:      	movl	$0xffffffff, %edi       # imm = 0xFFFFFFFF
+    14bb:      	callq	0x1080 <exit@plt>
+
+00000000000014c0 <main>:
+    14c0:      	pushq	%r15
+    14c2:      	pushq	%r14
+    14c4:      	pushq	%rbx
+    14c5:      	callq	0x1190 <dealwithargs>
+    14ca:      	movl	%eax, %ebx
+    14cc:      	leaq	0xb6a(%rip), %rdi       # 0x203d <_IO_stdin_used+0x3d>
+    14d3:      	movl	%eax, %esi
+    14d5:      	xorl	%eax, %eax
+    14d7:      	callq	0x1040 <printf@plt>
+    14dc:      	leaq	0x2b5d(%rip), %r15      # 0x4040 <NumNodes>
+    14e3:      	movl	(%r15), %esi
+    14e6:      	movl	%ebx, %edi
+    14e8:      	callq	0x16e0 <MakeGraph>
+    14ed:      	movq	%rax, %r14
+    14f0:      	leaq	0xb70(%rip), %rdi       # 0x2067 <_IO_stdin_used+0x67>
+    14f7:      	callq	0x1030 <puts@plt>
+    14fc:      	leaq	0xb74(%rip), %rdi       # 0x2077 <_IO_stdin_used+0x77>
+    1503:      	callq	0x1030 <puts@plt>
+    1508:      	movl	(%r15), %esi
+    150b:      	movq	%r14, %rdi
+    150e:      	movl	%ebx, %edx
+    1510:      	callq	0x1530 <ComputeMst>
+    1515:      	leaq	0xb3a(%rip), %rdi       # 0x2056 <_IO_stdin_used+0x56>
+    151c:      	movl	%eax, %esi
+    151e:      	xorl	%eax, %eax
+    1520:      	callq	0x1040 <printf@plt>
+    1525:      	xorl	%edi, %edi
+    1527:      	callq	0x1080 <exit@plt>
+    152c:      	nopl	(%rax)
+
+0000000000001530 <ComputeMst>:
+    1530:      	pushq	%rbp
+    1531:      	pushq	%r15
+    1533:      	pushq	%r14
+    1535:      	pushq	%rbx
+    1536:      	pushq	%rax
+    1537:      	movl	%edx, %ebx
+    1539:      	movl	%esi, %ebp
+    153b:      	movq	%rdi, %r14
+    153e:      	leaq	0xb48(%rip), %rdi       # 0x208d <_IO_stdin_used+0x8d>
+    1545:      	callq	0x1030 <puts@plt>
+    154a:      	movq	(%r14), %rax
+    154d:      	movq	%rax, %r15
+    1550:      	movq	0x8(%rax), %rax
+    1554:      	movq	%rax, (%r14)
+    1557:      	movq	%rax, 0x2b02(%rip)      # 0x4060 <MyVertexList>
+    155e:      	leaq	0xb38(%rip), %rdi       # 0x209d <_IO_stdin_used+0x9d>
+    1565:      	callq	0x1030 <puts@plt>
+    156a:      	xorl	%r14d, %r14d
+    156d:      	decl	%ebx
+    156f:      	je	0x1593 <ComputeMst+0x63>
+    1571:      	movq	%r15, %rax
+    1574:      	nopw	%cs:(%rax,%rax)
+    1580:      	movq	%rax, %rdi
+    1583:      	movl	%ebp, %esi
+    1585:      	xorl	%edx, %edx
+    1587:      	callq	0x15b0 <Do_all_BlueRule>
+    158c:      	addl	%edx, %r14d
+    158f:      	decl	%ebx
+    1591:      	jne	0x1580 <ComputeMst+0x50>
+    1593:      	movl	%r14d, %eax
+    1596:      	addq	$0x8, %rsp
+    159a:      	popq	%rbx
+    159b:      	popq	%r14
+    159d:      	popq	%r15
+    159f:      	popq	%rbp
+    15a0:      	retq
+    15a1:      	nopw	%cs:(%rax,%rax)
+
+00000000000015b0 <Do_all_BlueRule>:
+    15b0:      	pushq	%rbp
+    15b1:      	pushq	%r15
+    15b3:      	pushq	%r14
+    15b5:      	pushq	%r13
+    15b7:      	pushq	%r12
+    15b9:      	pushq	%rbx
+    15ba:      	pushq	%rax
+    15bb:      	movq	%rdi, %r14
+    15be:      	cmpl	$0x2, %esi
+    15c1:      	jl	0x15ff <Do_all_BlueRule+0x4f>
+    15c3:      	movl	%edx, %ebx
+    15c5:      	movl	%esi, %r15d
+    15c8:      	shrl	%r15d
+    15cb:      	leal	(%rbx,%r15), %edx
+    15cf:      	movq	%r14, %rdi
+    15d2:      	movl	%r15d, %esi
+    15d5:      	callq	0x15b0 <Do_all_BlueRule>
+    15da:      	movq	%rax, %r12
+    15dd:      	movl	%edx, %r13d
+    15e0:      	movq	%r14, %rdi
+    15e3:      	movl	%r15d, %esi
+    15e6:      	movl	%ebx, %edx
+    15e8:      	callq	0x15b0 <Do_all_BlueRule>
+    15ed:      	movq	%rax, %rbx
+    15f0:      	movl	%edx, %ebp
+    15f2:      	cmpl	%edx, %r13d
+    15f5:      	cmovll	%r13d, %ebp
+    15f9:      	cmovlq	%r12, %rbx
+    15fd:      	jmp	0x164a <Do_all_BlueRule+0x9a>
+    15ff:      	movq	0x2a5a(%rip), %rbx      # 0x4060 <MyVertexList>
+    1606:      	cmpq	%rbx, %r14
+    1609:      	je	0x1635 <Do_all_BlueRule+0x85>
+    160b:      	testq	%rbx, %rbx
+    160e:      	je	0x1645 <Do_all_BlueRule+0x95>
+    1610:      	movl	(%rbx), %ebp
+    1612:      	movq	0x10(%rbx), %rsi
+    1616:      	movl	%r14d, %edi
+    1619:      	callq	0x1290 <HashLookup>
+    161e:      	testl	%eax, %eax
+    1620:      	je	0x165e <Do_all_BlueRule+0xae>
+    1622:      	cmpl	%eax, %ebp
+    1624:      	jle	0x162a <Do_all_BlueRule+0x7a>
+    1626:      	movl	%eax, (%rbx)
+    1628:      	movl	%eax, %ebp
+    162a:      	movq	0x8(%rbx), %r12
+    162e:      	testq	%r12, %r12
+    1631:      	jne	0x1673 <Do_all_BlueRule+0xc3>
+    1633:      	jmp	0x164a <Do_all_BlueRule+0x9a>
+    1635:      	movq	0x8(%rbx), %rbx
+    1639:      	movq	%rbx, 0x2a20(%rip)      # 0x4060 <MyVertexList>
+    1640:      	testq	%rbx, %rbx
+    1643:      	jne	0x1610 <Do_all_BlueRule+0x60>
+    1645:      	movl	$0xf423f, %ebp          # imm = 0xF423F
+    164a:      	movq	%rbx, %rax
+    164d:      	movl	%ebp, %edx
+    164f:      	addq	$0x8, %rsp
+    1653:      	popq	%rbx
+    1654:      	popq	%r12
+    1656:      	popq	%r13
+    1658:      	popq	%r14
+    165a:      	popq	%r15
+    165c:      	popq	%rbp
+    165d:      	retq
+    165e:      	leaq	0xa48(%rip), %rdi       # 0x20ad <_IO_stdin_used+0xad>
+    1665:      	callq	0x1030 <puts@plt>
+    166a:      	movq	0x8(%rbx), %r12
+    166e:      	testq	%r12, %r12
+    1671:      	je	0x164a <Do_all_BlueRule+0x9a>
+    1673:      	leaq	0x8(%rbx), %rax
+    1677:      	leaq	0xa2f(%rip), %r15       # 0x20ad <_IO_stdin_used+0xad>
+    167e:      	jmp	0x16a7 <Do_all_BlueRule+0xf7>
+    1680:      	movq	%r15, %rdi
+    1683:      	callq	0x1030 <puts@plt>
+    1688:      	cmpl	%ebp, %r13d
+    168b:      	cmovlq	%r12, %rbx
+    168f:      	cmovll	%r13d, %ebp
+    1693:      	movq	0x8(%r12), %rcx
+    1698:      	movq	%r12, %rax
+    169b:      	addq	$0x8, %rax
+    169f:      	movq	%rcx, %r12
+    16a2:      	testq	%rcx, %rcx
+    16a5:      	je	0x164a <Do_all_BlueRule+0x9a>
+    16a7:      	cmpq	%r14, %r12
+    16aa:      	je	0x16d0 <Do_all_BlueRule+0x120>
+    16ac:      	movq	0x10(%r12), %rsi
+    16b1:      	movl	(%r12), %r13d
+    16b5:      	movl	%r14d, %edi
+    16b8:      	callq	0x1290 <HashLookup>
+    16bd:      	testl	%eax, %eax
+    16bf:      	je	0x1680 <Do_all_BlueRule+0xd0>
+    16c1:      	cmpl	%eax, %r13d
+    16c4:      	jle	0x1688 <Do_all_BlueRule+0xd8>
+    16c6:      	movl	%eax, (%r12)
+    16ca:      	movl	%eax, %r13d
+    16cd:      	jmp	0x1688 <Do_all_BlueRule+0xd8>
+    16cf:      	nop
+    16d0:      	movq	0x8(%r12), %rcx
+    16d5:      	movq	%rcx, (%rax)
+    16d8:      	jmp	0x1698 <Do_all_BlueRule+0xe8>
+    16da:      	nopw	(%rax,%rax)
+
+00000000000016e0 <MakeGraph>:
+    16e0:      	pushq	%rbp
+    16e1:      	pushq	%r15
+    16e3:      	pushq	%r14
+    16e5:      	pushq	%r13
+    16e7:      	pushq	%r12
+    16e9:      	pushq	%rbx
+    16ea:      	subq	$0x38, %rsp
+    16ee:      	movl	%esi, %r14d
+    16f1:      	movl	%edi, %ebx
+    16f3:      	movl	%edi, %eax
+    16f5:      	cltd
+    16f6:      	idivl	%esi
+    16f8:      	movl	%eax, %ebp
+    16fa:      	movl	$0x8, %edi
+    16ff:      	callq	0x1060 <malloc@plt>
+    1704:      	movq	%rax, (%rsp)
+    1708:      	movq	$0x0, (%rax)
+    170f:      	leaq	0x9a1(%rip), %rdi       # 0x20b7 <_IO_stdin_used+0xb7>
+    1716:      	callq	0x1030 <puts@plt>
+    171b:      	testl	%r14d, %r14d
+    171e:      	jle	0x17ef <MakeGraph+0x10f>
+    1724:      	leal	-0x1(%r14), %eax
+    1728:      	leal	0x3(%rbx), %r12d
+    172c:      	testl	%ebx, %ebx
+    172e:      	movq	%rbx, 0x30(%rsp)
+    1733:      	cmovnsl	%ebx, %r12d
+    1737:      	movl	%eax, %edx
+    1739:      	testl	%ebp, %ebp
+    173b:      	movl	%ebp, %r15d
+    173e:      	movq	%rdx, 0x8(%rsp)
+    1743:      	jle	0x1800 <MakeGraph+0x120>
+    1749:      	movslq	%ebp, %rax
+    174c:      	leaq	(,%rax,8), %rcx
+    1754:      	leaq	(%rcx,%rcx,2), %rcx
+    1758:      	movq	%rcx, 0x20(%rsp)
+    175d:      	sarl	$0x2, %r12d
+    1761:      	movl	%ebp, %ecx
+    1763:      	movq	%rcx, 0x18(%rsp)
+    1768:      	leaq	(%rax,%rax,2), %rax
+    176c:      	leaq	-0x18(,%rax,8), %rax
+    1774:      	movq	%rax, 0x10(%rsp)
+    1779:      	movq	%rdx, %rax
+    177c:      	nopl	(%rax)
+    1780:      	movq	%rax, 0x28(%rsp)
+    1785:      	movq	0x20(%rsp), %rdi
+    178a:      	callq	0x1060 <malloc@plt>
+    178f:      	addq	0x10(%rsp), %rax
+    1794:      	movq	0x18(%rsp), %rbp
+    1799:      	xorl	%ebx, %ebx
+    179b:      	nopl	(%rax,%rax)
+    17a0:      	movq	%rax, %r13
+    17a3:      	movl	%r12d, 0x28be(%rip)     # 0x4068 <HashRange>
+    17aa:      	movl	$0x98967f, (%rax)       # imm = 0x98967F
+    17b0:      	movl	%r12d, %edi
+    17b3:      	leaq	0x1a6(%rip), %rsi       # 0x1960 <hashfunc>
+    17ba:      	callq	0x11b0 <MakeHash>
+    17bf:      	movq	%rax, 0x10(%r13)
+    17c3:      	movq	%rbx, 0x8(%r13)
+    17c7:      	leaq	-0x18(%r13), %rax
+    17cb:      	movq	%r13, %rbx
+    17ce:      	decq	%rbp
+    17d1:      	jne	0x17a0 <MakeGraph+0xc0>
+    17d3:      	addq	$0x18, %rax
+    17d7:      	movq	(%rsp), %rcx
+    17db:      	movq	0x28(%rsp), %rdx
+    17e0:      	movq	%rax, (%rcx,%rdx,8)
+    17e4:      	testq	%rdx, %rdx
+    17e7:      	leaq	-0x1(%rdx), %rax
+    17eb:      	jg	0x1780 <MakeGraph+0xa0>
+    17ed:      	jmp	0x1812 <MakeGraph+0x132>
+    17ef:      	leaq	0x8ce(%rip), %rdi       # 0x20c4 <_IO_stdin_used+0xc4>
+    17f6:      	callq	0x1030 <puts@plt>
+    17fb:      	jmp	0x1932 <MakeGraph+0x252>
+    1800:      	movl	%r14d, %edx
+    1803:      	shlq	$0x3, %rdx
+    1807:      	movq	(%rsp), %rdi
+    180b:      	xorl	%esi, %esi
+    180d:      	callq	0x1050 <memset@plt>
+    1812:      	leaq	0x8ab(%rip), %rdi       # 0x20c4 <_IO_stdin_used+0xc4>
+    1819:      	callq	0x1030 <puts@plt>
+    181e:      	imull	%r15d, %r14d
+    1822:      	testl	%r14d, %r14d
+    1825:      	movq	0x8(%rsp), %rcx
+    182a:      	jle	0x1932 <MakeGraph+0x252>
+    1830:      	movl	%r15d, %r8d
+    1833:      	movq	(%rsp), %rax
+    1837:      	movq	(%rax,%rcx,8), %rbx
+    183b:      	jmp	0x1852 <MakeGraph+0x172>
+    183d:      	nopl	(%rax)
+    1840:      	movq	0x8(%rsp), %rax
+    1845:      	testq	%rax, %rax
+    1848:      	leaq	-0x1(%rax), %rcx
+    184c:      	jle	0x1932 <MakeGraph+0x252>
+    1852:      	movq	(%rsp), %rax
+    1856:      	movq	%rcx, 0x8(%rsp)
+    185b:      	movq	(%rax,%rcx,8), %r13
+    185f:      	testq	%r13, %r13
+    1862:      	je	0x1840 <MakeGraph+0x160>
+    1864:      	movl	%r8d, %ebp
+    1867:      	imull	0x8(%rsp), %ebp
+    186c:      	jmp	0x187b <MakeGraph+0x19b>
+    186e:      	nop
+    1870:      	incl	%ebp
+    1872:      	movq	0x8(%r13), %r13
+    1876:      	testq	%r13, %r13
+    1879:      	je	0x1840 <MakeGraph+0x160>
+    187b:      	xorl	%r12d, %r12d
+    187e:      	jmp	0x1888 <MakeGraph+0x1a8>
+    1880:      	incl	%r12d
+    1883:      	cmpl	%r12d, %r14d
+    1886:      	je	0x1870 <MakeGraph+0x190>
+    1888:      	cmpl	%r12d, %ebp
+    188b:      	je	0x1880 <MakeGraph+0x1a0>
+    188d:      	movl	%ebp, %eax
+    188f:      	cmovgl	%r12d, %eax
+    1893:      	movl	%ebp, %ecx
+    1895:      	cmovll	%r12d, %ecx
+    1899:      	imull	0x30(%rsp), %eax
+    189e:      	addl	%ecx, %eax
+    18a0:      	cltq
+    18a2:      	imulq	$0x68db8bad, %rax, %rcx # imm = 0x68DB8BAD
+    18a9:      	movq	%rcx, %rdx
+    18ac:      	shrq	$0x3f, %rdx
+    18b0:      	sarq	$0x2c, %rcx
+    18b4:      	addl	%edx, %ecx
+    18b6:      	imull	$0x2710, %ecx, %edx     # imm = 0x2710
+    18bc:      	subl	%edx, %eax
+    18be:      	imull	$0xc45, %eax, %edx      # imm = 0xC45
+    18c4:      	imull	$0x16bd, %ecx, %ecx     # imm = 0x16BD
+    18ca:      	addl	%edx, %ecx
+    18cc:      	movslq	%ecx, %rcx
+    18cf:      	imulq	$0x68db8bad, %rcx, %rdx # imm = 0x68DB8BAD
+    18d6:      	movq	%rdx, %rsi
+    18d9:      	shrq	$0x3f, %rsi
+    18dd:      	sarq	$0x2c, %rdx
+    18e1:      	addl	%esi, %edx
+    18e3:      	imull	$0x2710, %edx, %edx     # imm = 0x2710
+    18e9:      	subl	%edx, %ecx
+    18eb:      	imull	$0x2710, %ecx, %ecx     # imm = 0x2710
+    18f1:      	imull	$0x16bd, %eax, %eax     # imm = 0x16BD
+    18f7:      	leal	(%rax,%rcx), %edi
+    18fa:      	incl	%edi
+    18fc:      	addl	%ecx, %eax
+    18fe:      	addl	$0x800, %eax            # imm = 0x800
+    1903:      	testl	%edi, %edi
+    1905:      	cmovnsl	%edi, %eax
+    1908:      	andl	$0xfffff800, %eax       # imm = 0xFFFFF800
+    190d:      	subl	%eax, %edi
+    190f:      	incl	%edi
+    1911:      	movl	%r12d, %eax
+    1914:      	cltd
+    1915:      	idivl	%r8d
+    1918:      	leal	(%rdx,%rdx,2), %eax
+    191b:      	leal	(%rbx,%rax,8), %esi
+    191e:      	movq	0x10(%r13), %rdx
+    1922:      	movslq	%edi, %rdi
+    1925:      	callq	0x1320 <HashInsert>
+    192a:      	movl	%r15d, %r8d
+    192d:      	jmp	0x1880 <MakeGraph+0x1a0>
+    1932:      	leaq	0x798(%rip), %rdi       # 0x20d1 <_IO_stdin_used+0xd1>
+    1939:      	callq	0x1030 <puts@plt>
+    193e:      	leaq	0x799(%rip), %rdi       # 0x20de <_IO_stdin_used+0xde>
+    1945:      	callq	0x1030 <puts@plt>
+    194a:      	movq	(%rsp), %rax
+    194e:      	addq	$0x38, %rsp
+    1952:      	popq	%rbx
+    1953:      	popq	%r12
+    1955:      	popq	%r13
+    1957:      	popq	%r14
+    1959:      	popq	%r15
+    195b:      	popq	%rbp
+    195c:      	retq
+    195d:      	nopl	(%rax)
+
+0000000000001960 <hashfunc>:
+    1960:      	movl	%edi, %eax
+    1962:      	shrl	$0x3, %eax
+    1965:      	xorl	%edx, %edx
+    1967:      	divl	0x26fb(%rip)            # 0x4068 <HashRange>
+    196d:      	movl	%edx, %eax
+    196f:      	retq
+
+Disassembly of section .fini:
+
+0000000000001970 <_fini>:
+    1970:      	endbr64
+    1974:      	subq	$0x8, %rsp
+    1978:      	addq	$0x8, %rsp
+    197c:      	retq

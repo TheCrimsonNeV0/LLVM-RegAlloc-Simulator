@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 480  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3840787615\n#\n# Overhead\t     Samples\tShared Object\tSymbol                       \tIPC   [IPC Coverage]\n 44.75% \t 212        \tuuencode     \t[.] main                     \t-      -            \n 29.40% \t 140        \tlibc.so.6    \t[.] __strcat_avx2            \t-      -            \n 22.69% \t 108        \tlibc.so.6    \t[.] __strlen_avx2            \t-      -            \n 0.81%  \t 4          \tuuencode     \t[.] strlen@plt               \t-      -            \n 0.63%  \t 3          \tuuencode     \t[.] strcat@plt               \t-      -            \n 0.22%  \t 2          \tpython3.12   \t[.] PyDict_SetDefault        \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] _PyObject_Free           \t-      -            \n 0.21%  \t 1          \tpython3.12   \t[.] memchr@plt               \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] _PyCode_New              \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] PyNumber_InPlaceXor      \t-      -            \n 0.19%  \t 1          \tpython3.12   \t[.] type_new                 \t-      -            \n 0.16%  \t 1          \tpython3.12   \t[.] _PyObject_Realloc        \t-      -            \n 0.14%  \t 1          \tpython3.12   \t[.] os_listdir               \t-      -            \n 0.11%  \t 1          \tpython3.12   \t[.] PyDict_SetItem           \t-      -            \n 0.03%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90       \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken          \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] _PyUnicode_InternImmortal\t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.033346652999171056
+}

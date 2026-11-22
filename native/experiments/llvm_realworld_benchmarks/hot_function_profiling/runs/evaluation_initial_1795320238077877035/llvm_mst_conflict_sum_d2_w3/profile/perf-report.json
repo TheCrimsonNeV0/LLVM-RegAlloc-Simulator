@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_sum_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 460  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3343015523\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                                   \tIPC   [IPC Coverage]\n 56.65% \t 259        \tmst          \t[.] HashLookup                                           \t-      -            \n 17.38% \t 78         \tmst          \t[.] HashInsert                                           \t-      -            \n 9.59%  \t 43         \tmst          \t[.] MakeGraph                                            \t-      -            \n 8.48%  \t 39         \tmst          \t[.] hashfunc                                             \t-      -            \n 4.19%  \t 20         \t[unknown]    \t[k] 0xffffffff87e00b90                                   \t-      -            \n 1.45%  \t 7          \tmst          \t[.] Do_all_BlueRule                                      \t-      -            \n 0.43%  \t 2          \tlibc.so.6    \t[.] _int_malloc                                          \t-      -            \n 0.32%  \t 2          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                             \t-      -            \n 0.27%  \t 1          \tpython3.12   \t[.] _PyObject_GetMethod.warm                             \t-      -            \n 0.23%  \t 1          \tpython3.12   \t[.] object_recursive_isinstance.llvm.18282080855049916420\t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] _PyDict_GetItem_KnownHash                            \t-      -            \n 0.21%  \t 1          \tpython3.12   \t[.] do_mkvalue.llvm.10906651524911351510                 \t-      -            \n 0.19%  \t 1          \tpython3.12   \t[.] _PyCode_New                                          \t-      -            \n 0.17%  \t 1          \tpython3.12   \t[.] os_listdir                                           \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] hashtable_unicode_hash.llvm.9405799312797674166      \t-      -            \n 0.05%  \t 1          \tlibc.so.6    \t[.] __memcmp_avx2_movbe                                  \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken                                      \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _PyTuple_FromArray                                   \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.02995707400259562
+}

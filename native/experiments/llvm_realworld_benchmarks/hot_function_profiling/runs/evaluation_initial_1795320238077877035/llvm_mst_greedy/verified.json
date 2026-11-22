@@ -1,0 +1,41 @@
+{
+  "command": [
+    "${CHECKOUT}/build/depth-width-python/bin/python",
+    "${CHECKOUT}/build/llvm-download/llvm-project-llvmorg-21.1.0/llvm/utils/lit/lit.py",
+    "-j",
+    "1",
+    "-v",
+    "-o",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/lit-verify/lit.json",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/mst.test"
+  ],
+  "lit_tests": [
+    {
+      "code": "PASS",
+      "metrics": {
+        "exec_time": 0.0138,
+        "hash": "63db8b13ed2c85f7e5e67760b6ad7537"
+      },
+      "name": "test-suite :: MultiSource/Benchmarks/Olden/mst/mst.test"
+    }
+  ],
+  "output_sha256": {
+    "mst.test.out": "e1ec306bc51c83d5c42d5ee3e6d7d589890f6bb90757a4236b9d95d5dc4b2b39"
+  },
+  "returncode": 0,
+  "runtime_seconds": 0.0228,
+  "status": "passed",
+  "system_seconds": 0.0089,
+  "test_definition": "RUN: cd %S ; %S/mst 1000\nVERIFY: %b/fpcmp-target %o %S/mst.reference_output\n",
+  "timeit_summaries": [
+    {
+      "file": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_greedy/build/MultiSource/Benchmarks/Olden/mst/Output/mst.test.time",
+      "real": 0.0228,
+      "sys": 0.0089,
+      "user": 0.0138
+    }
+  ],
+  "timing_method": "LLVM test-suite timeit real (4 decimal seconds); lit/user CPU metric stored separately",
+  "user_seconds": 0.0138,
+  "verification_wall_seconds": 0.11595401899830904
+}

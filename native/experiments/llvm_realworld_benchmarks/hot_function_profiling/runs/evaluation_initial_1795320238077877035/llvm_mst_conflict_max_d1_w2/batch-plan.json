@@ -1,0 +1,15 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_max_d1_w2/build/MultiSource/Benchmarks/Olden/mst/mst",
+    "1000"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_mst_conflict_max_d1_w2/build/MultiSource/Benchmarks/Olden/mst",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 0.0241,
+  "repetitions": 42,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "d1585e1218075cd6a33b758512882a3d0180fe0edaa60aa57d8aba3f375f934d"
+}

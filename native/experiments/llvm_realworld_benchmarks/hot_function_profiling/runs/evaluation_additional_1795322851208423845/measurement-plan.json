@@ -1,0 +1,19 @@
+{
+  "blocks": 3,
+  "compile_pilot_workloads": [
+    "llvm_amgmk",
+    "llvm_minisat",
+    "llvm_sgefa"
+  ],
+  "default_compile_per_block": [
+    4,
+    3,
+    3
+  ],
+  "pilot_compile_per_block": [
+    1,
+    1,
+    1
+  ],
+  "runtime_batches_per_block": 10
+}

@@ -1,0 +1,16 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 43.958333333333336,
+      "app_self_sample_percent": 98.13953488372093,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+      "hot": true,
+      "is_application": true,
+      "samples": 211,
+      "symbol": "main"
+    }
+  ],
+  "profile_sha256": "80b6972c655cd6283a5b024e89759ffc167ca456025ba605fcf3caf9b85df4e3",
+  "source": "llvm_uuencode_greedy",
+  "status": "profiled"
+}

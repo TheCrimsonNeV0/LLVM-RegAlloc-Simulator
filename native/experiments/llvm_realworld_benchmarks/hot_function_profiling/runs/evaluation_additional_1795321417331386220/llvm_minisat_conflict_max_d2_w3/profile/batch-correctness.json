@@ -1,0 +1,19 @@
+{
+  "batch_wall_seconds": 2.568219346998376,
+  "completed": 2,
+  "invocations": [
+    {
+      "returncode": 20,
+      "seconds": 1.2807457660000001,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    },
+    {
+      "returncode": 20,
+      "seconds": 1.28744213,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    }
+  ],
+  "runtime_seconds": 2.5681878960000004,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

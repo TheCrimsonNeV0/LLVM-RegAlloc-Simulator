@@ -1,0 +1,7 @@
+{
+  "baseline_hot_functions": null,
+  "downstream_allowed": true,
+  "probe_exit_code": 0,
+  "status": "passed",
+  "symbols_present": true
+}

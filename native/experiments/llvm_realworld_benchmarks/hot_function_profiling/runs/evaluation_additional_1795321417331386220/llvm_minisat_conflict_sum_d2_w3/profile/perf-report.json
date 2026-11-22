@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_sum_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 696  of event 'cpu_core/cycles/u'\n# Event count (approx.): 6295385847\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                         \tIPC   [IPC Coverage]\n 82.33% \t 567        \tminisat      \t[.] _ZN6Solver9propagateEv                     \t-      -            \n 5.13%  \t 35         \tminisat      \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi   \t-      -            \n 4.20%  \t 29         \tminisat      \t[.] _ZN6Solver12litRedundantE3Litj             \t-      -            \n 2.60%  \t 18         \tminisat      \t[.] _ZN6Solver13pickBranchLitEid               \t-      -            \n 2.33%  \t 16         \tminisat      \t[.] _ZN6Solver6searchEii                       \t-      -            \n 0.87%  \t 6          \tminisat      \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi   \t-      -            \n 0.43%  \t 3          \tminisat      \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE\t-      -            \n 0.34%  \t 3          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                   \t-      -            \n 0.25%  \t 2          \tlibc.so.6    \t[.] _int_malloc                                \t-      -            \n 0.15%  \t 1          \tminisat      \t[.] _ZN6Solver8simplifyEv                      \t-      -            \n 0.15%  \t 1          \tpython3.12   \t[.] gc_collect_main.llvm.12708884480810615701  \t-      -            \n 0.15%  \t 1          \tlibc.so.6    \t[.] realloc                                    \t-      -            \n 0.14%  \t 1          \tlibc.so.6    \t[.] _int_realloc                               \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] slot_tp_init                               \t-      -            \n 0.12%  \t 1          \tpython3.12   \t[.] meth_dealloc                               \t-      -            \n 0.11%  \t 1          \tlibc.so.6    \t[.] _int_free_chunk                            \t-      -            \n 0.11%  \t 1          \tminisat      \t[.] _ZL8parseIntI12StreamBufferEiRT_           \t-      -            \n 0.11%  \t 2          \tpython3.12   \t[.] PyDict_SetDefault                          \t-      -            \n 0.11%  \t 1          \tpython3.12   \t[.] _PyFunction_Vectorcall                     \t-      -            \n 0.07%  \t 1          \tpython3.12   \t[.] list_extend.llvm.18239732057725992939      \t-      -            \n 0.07%  \t 1          \tpython3.12   \t[.] dictresize.llvm.18175593275982470466       \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] PyDescr_NewMethod                          \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] type_ready.llvm.17082576680407033734       \t-      -            \n 0.02%  \t 1          \tlibc.so.6    \t[.] __libc_calloc                              \t-      -            \n 0.02%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90                         \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.12814832000003662
+}

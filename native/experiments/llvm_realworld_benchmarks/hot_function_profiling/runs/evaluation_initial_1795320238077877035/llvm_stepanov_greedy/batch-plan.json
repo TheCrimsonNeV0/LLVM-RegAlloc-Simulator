@@ -1,0 +1,14 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++/stepanov_v1p2"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/build/SingleSource/Benchmarks/Misc-C++",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 2.7167,
+  "repetitions": 1,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "e4788e6d423adad1fc84774eafcee8efd63be99c2779d5505e3a9eb54570a2c3"
+}

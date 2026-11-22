@@ -1,0 +1,164 @@
+{
+  "application_resolved_samples": 622,
+  "application_samples": 622,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "c6c700dc6f1a5119010c78d225ce82ecb984f26c16a725702fe4a9d302719495",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 78.49293563579278,
+      "app_self_sample_percent": 80.38585209003216,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": true,
+      "is_application": true,
+      "samples": 500,
+      "symbol": "_ZN6Solver9propagateEv"
+    },
+    {
+      "all_user_self_sample_percent": 7.535321821036106,
+      "app_self_sample_percent": 7.717041800643087,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": true,
+      "is_application": true,
+      "samples": 48,
+      "symbol": "_ZN6Solver7analyzeEP6ClauseR3vecI3LitERi"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 13,
+  "perf_data_bytes": 5431340,
+  "perf_data_sha256": "7b8f04828319bac072be1898f7fb15bdf1beff9ec7e1717846191d3e95008bb4",
+  "profiled_batch_seconds": 2.5123576940000003,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 78.49293563579278,
+      "app_self_sample_percent": 80.38585209003216,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": true,
+      "is_application": true,
+      "samples": 500,
+      "symbol": "_ZN6Solver9propagateEv"
+    },
+    {
+      "all_user_self_sample_percent": 7.535321821036106,
+      "app_self_sample_percent": 7.717041800643087,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": true,
+      "is_application": true,
+      "samples": 48,
+      "symbol": "_ZN6Solver7analyzeEP6ClauseR3vecI3LitERi"
+    },
+    {
+      "all_user_self_sample_percent": 3.924646781789639,
+      "app_self_sample_percent": 4.019292604501608,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 25,
+      "symbol": "_ZN6Solver12litRedundantE3Litj"
+    },
+    {
+      "all_user_self_sample_percent": 3.767660910518053,
+      "app_self_sample_percent": 3.8585209003215435,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 24,
+      "symbol": "_ZN6Solver13pickBranchLitEid"
+    },
+    {
+      "all_user_self_sample_percent": 2.511773940345369,
+      "app_self_sample_percent": 2.572347266881029,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 16,
+      "symbol": "_ZN6Solver6searchEii"
+    },
+    {
+      "all_user_self_sample_percent": 0.47095761381475665,
+      "app_self_sample_percent": 0.48231511254019294,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 3,
+      "symbol": "_ZN4HeapIN6Solver10VarOrderLtEE6insertEi"
+    },
+    {
+      "all_user_self_sample_percent": 0.3139717425431711,
+      "app_self_sample_percent": 0.3215434083601286,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 2,
+      "symbol": "_ZL8parseIntI12StreamBufferEiRT_"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": 0.1607717041800643,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "_Z4sortI3Lit16LessThan_defaultIS0_EEvPT_iT0_"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": 0.1607717041800643,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "_ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": 0.1607717041800643,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "_ZN6Solver15removeSatisfiedER3vecIP6ClauseE"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": 0.1607717041800643,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/build/MultiSource/Applications/minisat/minisat",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "_ZN6Solver9addClauseER3vecI3LitE"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "do_lookup_x"
+    },
+    {
+      "all_user_self_sample_percent": 0.15698587127158556,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__memset_avx2_unaligned_erms"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_minisat_conflict_max_d1_w2/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 637,
+  "unparsed_lines": []
+}

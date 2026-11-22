@@ -1,0 +1,143 @@
+{
+  "batch_wall_seconds": 1.0476714480028022,
+  "block": null,
+  "completed": 26,
+  "id": "llvm_sgefa_greedy",
+  "invocations": [
+    {
+      "returncode": 0,
+      "seconds": 0.041132439,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.038754116000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.041066589,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.042076144,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039499741000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040984939000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.043529844000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039757900000000006,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039438932,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040400342000000006,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.037443103000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039912011000000004,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.038232988,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.037105368,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039824518,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039462869000000005,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.039784084000000004,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040793568,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040585459000000004,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.041798288,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040968726000000004,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.04079416,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.04129714,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040830378,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.041058164,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    },
+    {
+      "returncode": 0,
+      "seconds": 0.040789751,
+      "stdout_sha256": "f7ffc43226f75d5de605d238bf7c2cc37ac95f092fcf710b9617ef03e687c0e0"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 1.0473215610000002,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

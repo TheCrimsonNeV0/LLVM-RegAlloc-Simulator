@@ -1,0 +1,9 @@
+{
+  "baseline_first": true,
+  "event": "cpu_core/cycles/u",
+  "multiplier": 10,
+  "reason": "Stock-only first attempt had 45 application samples; fix profiling duration at ten original batches for every policy before new runtime comparisons, preserving original inputs and failed attempt.",
+  "source_sha256": "1b4386c2b0c9224fe61372c6bd5f664c2b03ec077cfc93ce5cda322ae434bf27",
+  "unchanged_original_inputs": true,
+  "workload": "llvm_basicmath"
+}

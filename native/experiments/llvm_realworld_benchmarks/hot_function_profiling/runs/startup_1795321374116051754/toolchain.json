@@ -1,0 +1,18 @@
+{
+  "clang": "${CHECKOUT}/build/llvm-release/bin/clang",
+  "llc": "${CHECKOUT}/build/llvm-release/bin/llc",
+  "objdump": "${CHECKOUT}/build/llvm-release/bin/llvm-objdump",
+  "origin": "hash-verified Experiment 2 artifacts",
+  "resource_dir": "${CHECKOUT}/build/llvm-release/lib/clang/21",
+  "sha256": {
+    "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+    "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+    "objdump": "1fdcb76a7969b3087bd6d9c6249c8e7e078bae0332be67397c5028bad255861a",
+    "size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+    "stock_clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+    "stock_llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2"
+  },
+  "size": "${CHECKOUT}/build/llvm-release/bin/llvm-size",
+  "stock_clang": "${CHECKOUT}/build/stock-bin/clang",
+  "stock_llc": "${CHECKOUT}/build/stock-bin/llc"
+}

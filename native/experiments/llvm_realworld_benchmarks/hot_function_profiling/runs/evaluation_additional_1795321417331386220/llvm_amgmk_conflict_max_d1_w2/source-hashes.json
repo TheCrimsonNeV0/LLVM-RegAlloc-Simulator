@@ -1,0 +1,82 @@
+[
+  {
+    "bytes": 239,
+    "path": "AMGmk.reference_output",
+    "sha256": "92cbcfdc42c14d0785b43ebd2257330e137bb9ff2ad26bb8ea27a8251001920e"
+  },
+  {
+    "bytes": 49,
+    "path": "CMakeLists.txt",
+    "sha256": "e30707e73a78ef77017d8eadd762d90abd2066ebd935f9c9249fa6680c92f26e"
+  },
+  {
+    "bytes": 1745,
+    "path": "COPYRIGHT_and_DISCLAIMER",
+    "sha256": "8b1d272b623f201e30fb555b5ef58d3e716d06c7116b31d5d82e32f6ffbf01ef"
+  },
+  {
+    "bytes": 209,
+    "path": "Makefile",
+    "sha256": "5612400f0fb6cae9d619a0464c3eea661beae763aa87b47afbd47563bd4c6af0"
+  },
+  {
+    "bytes": 15759,
+    "path": "csr_matrix.c",
+    "sha256": "e0b6ceb573a5f147afaf65260b6805b87228001a4c682116cc8faec2b0ff32b5"
+  },
+  {
+    "bytes": 3951,
+    "path": "csr_matrix.h",
+    "sha256": "3472d628ae6a3cea3849836d66579eaa4950e406d2e58612ea092ba7ca99dbf0"
+  },
+  {
+    "bytes": 17891,
+    "path": "csr_matvec.c",
+    "sha256": "b6f13d3d18537d2d4cc264b3aeb70ab03cf3b25db508bc8f40704b9ce9ef1e12"
+  },
+  {
+    "bytes": 1411,
+    "path": "headers.h",
+    "sha256": "e798c0a987ead2f9c874e256332d0488854ffd160f3e396817766127a51c949f"
+  },
+  {
+    "bytes": 2356,
+    "path": "hypre_error.c",
+    "sha256": "cce1fd519ab9efc32095bace3400b9e7c2f0dfd844d2c6ff8906776b3a4fe96a"
+  },
+  {
+    "bytes": 8703,
+    "path": "hypre_memory.c",
+    "sha256": "2922622419b370d5123acd36be28baddd565ce556416eff197df3a0a416719f3"
+  },
+  {
+    "bytes": 4809,
+    "path": "laplace.c",
+    "sha256": "d147082c5f3f752ad4dbed272225226fb626deda7aacfede175bcfa4f7706f23"
+  },
+  {
+    "bytes": 6297,
+    "path": "main.c",
+    "sha256": "18cf48dd632073e42a767d4f7bb4086214c671a614462f2934bc2c441490aea5"
+  },
+  {
+    "bytes": 5314,
+    "path": "relax.c",
+    "sha256": "ae32cb51d81139400dbbea905ba6c0d44b3fd07a795aa5c8415a2e42d659f3f1"
+  },
+  {
+    "bytes": 7321,
+    "path": "seq_mv.h",
+    "sha256": "461f6382e89274ebaa5d398871069a54ba2cb9f07fd1e3b9b8df4251fca066fa"
+  },
+  {
+    "bytes": 13251,
+    "path": "utilities.h",
+    "sha256": "618d867d0e069ba8a3cbc8c8842083e6f0f31af1b572762556aa9596b520d977"
+  },
+  {
+    "bytes": 11498,
+    "path": "vector.c",
+    "sha256": "935d4ceb6ed37898c175f211afe98c8a68582116c5a5a4afa710181d0ea9cd5b"
+  }
+]

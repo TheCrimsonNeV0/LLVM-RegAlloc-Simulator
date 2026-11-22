@@ -1,0 +1,16 @@
+{
+  "command": [
+    "${CHECKOUT}/build/stock-bin/clang",
+    "-O3",
+    "-march=x86-64-v3",
+    "-resource-dir",
+    "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "${CHECKOUT}/build/hot-function-startup/1795321374116051754/empty.c",
+    "-o",
+    "${CHECKOUT}/build/hot-function-startup/1795321374116051754/empty-c"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "",
+  "wall_seconds": 0.022784422006225213
+}

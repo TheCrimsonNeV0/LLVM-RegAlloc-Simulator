@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_minisat_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 642  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5799215373\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                              \tIPC   [IPC Coverage]\n 79.62% \t 505        \tminisat      \t[.] _ZN6Solver9propagateEv                          \t-      -            \n 8.13%  \t 52         \tminisat      \t[.] _ZN6Solver7analyzeEP6ClauseR3vecI3LitERi        \t-      -            \n 3.80%  \t 24         \tminisat      \t[.] _ZN6Solver12litRedundantE3Litj                  \t-      -            \n 3.61%  \t 23         \tminisat      \t[.] _ZN6Solver13pickBranchLitEid                    \t-      -            \n 2.04%  \t 13         \tminisat      \t[.] _ZN6Solver6searchEii                            \t-      -            \n 0.47%  \t 3          \tminisat      \t[.] _ZN4HeapIN6Solver10VarOrderLtEE6insertEi        \t-      -            \n 0.30%  \t 2          \tminisat      \t[.] _ZN6Solver15removeSatisfiedER3vecIP6ClauseE     \t-      -            \n 0.25%  \t 2          \tminisat      \t[.] _ZN6Solver9addClauseER3vecI3LitE                \t-      -            \n 0.25%  \t 2          \tlibc.so.6    \t[.] _int_malloc                                     \t-      -            \n 0.16%  \t 1          \tpython3.12   \t[.] deduce_unreachable.warm                         \t-      -            \n 0.16%  \t 1          \tminisat      \t[.] _ZN6Solver8simplifyEv                           \t-      -            \n 0.16%  \t 1          \tlibc.so.6    \t[.] unlink_chunk.isra.0                             \t-      -            \n 0.14%  \t 1          \tminisat      \t[.] _ZN6Solver12attachClauseER6Clause               \t-      -            \n 0.14%  \t 1          \tpython3.12   \t[.] _PyArg_UnpackKeywords                           \t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] intern_string_constants.llvm.1505437386728955317\t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] _Py_hashtable_get_entry_generic                 \t-      -            \n 0.12%  \t 1          \tpython3.12   \t[.] PyUnicode_FromString                            \t-      -            \n 0.11%  \t 1          \tpython3.12   \t[.] _PyCode_New                                     \t-      -            \n 0.09%  \t 1          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                        \t-      -            \n 0.07%  \t 1          \tpython3.12   \t[.] _PyObject_Free                                  \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] long_dealloc                                    \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _Py_DecodeLocaleEx.warm                         \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] PyDict_SetItem                                  \t-      -            \n 0.02%  \t 1          \tlibc.so.6    \t[.] malloc                                          \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] _Py_hashtable_set                               \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03231912400224246
+}

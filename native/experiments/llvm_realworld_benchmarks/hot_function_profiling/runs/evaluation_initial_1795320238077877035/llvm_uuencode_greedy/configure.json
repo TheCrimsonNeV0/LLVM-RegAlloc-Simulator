@@ -1,0 +1,32 @@
+{
+  "command": [
+    "cmake",
+    "-G",
+    "Ninja",
+    "-S",
+    "${CHECKOUT}/build/realworld-test-suite",
+    "-B",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+    "-DCMAKE_C_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+    "-DCMAKE_CXX_COMPILER=${CHECKOUT}/build/stock-bin/clang",
+    "-DCMAKE_CXX_COMPILER_ARG1=--driver-mode=g++",
+    "-DCMAKE_CXX_STANDARD=17",
+    "-DCMAKE_C_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "-DCMAKE_CXX_FLAGS=-O3 -target x86_64-unknown-linux-gnu -march=x86-64-v3 -gline-tables-only -resource-dir ${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "-DCMAKE_C_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/launcher.json;--",
+    "-DCMAKE_CXX_COMPILER_LAUNCHER=${CHECKOUT}/build/depth-width-python/bin/python;${CHECKOUT}/native/experiments/llvm_realworld_benchmarks/tools/compiler_launcher.py;--config;${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/launcher.json;--",
+    "-DTEST_SUITE_SUBDIRS=MultiSource;SingleSource",
+    "-DTEST_SUITE_BENCHMARKING_ONLY=ON",
+    "-DTEST_SUITE_RUN_TYPE=ref",
+    "-DSMALL_PROBLEM_SIZE=ON",
+    "-DTEST_SUITE_COLLECT_CODE_SIZE=OFF",
+    "-DTEST_SUITE_COLLECT_COMPILE_TIME=OFF",
+    "-DTEST_SUITE_COLLECT_STATS=OFF"
+  ],
+  "returncode": 0,
+  "status": "passed",
+  "stderr": "",
+  "wall_seconds": 0.697217302993522
+}

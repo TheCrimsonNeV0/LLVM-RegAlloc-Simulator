@@ -1,0 +1,25 @@
+{
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 66.24022743425728,
+      "app_self_sample_percent": 68.9859363434493,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 932,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 26.652452025586353,
+      "app_self_sample_percent": 27.75721687638786,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 375,
+      "symbol": "hypre_CSRMatrixMatvec"
+    }
+  ],
+  "profile_sha256": "6b1e5a1c68af91b4b5202ee94ff19b0dd6116891bd320be521140e1e5ea7792e",
+  "source": "llvm_amgmk_greedy",
+  "status": "profiled"
+}

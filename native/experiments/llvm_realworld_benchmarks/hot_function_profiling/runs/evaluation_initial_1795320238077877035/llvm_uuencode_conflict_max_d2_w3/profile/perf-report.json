@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_conflict_max_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 481  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3914155849\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                  \tIPC   [IPC Coverage]\n 46.12% \t 219        \tuuencode     \t[.] main                                \t-      -            \n 29.43% \t 140        \tlibc.so.6    \t[.] __strcat_avx2                       \t-      -            \n 21.62% \t 103        \tlibc.so.6    \t[.] __strlen_avx2                       \t-      -            \n 0.63%  \t 3          \tuuencode     \t[.] strcat@plt                          \t-      -            \n 0.43%  \t 2          \tuuencode     \t[.] strlen@plt                          \t-      -            \n 0.33%  \t 2          \tpython3.12   \t[.] _PyEval_EvalFrameDefault            \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] dict_dealloc                        \t-      -            \n 0.21%  \t 1          \tpython3.12   \t[.] PyUnicode_DecodeUTF8Stateful        \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] PyDict_GetItemWithError             \t-      -            \n 0.20%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90                  \t-      -            \n 0.19%  \t 1          \tpython3.12   \t[.] r_object.llvm.17711787522551294505  \t-      -            \n 0.14%  \t 1          \tpython3.12   \t[.] PyObject_GenericSetAttr             \t-      -            \n 0.11%  \t 1          \tpython3.12   \t[.] thread_get_ident                    \t-      -            \n 0.07%  \t 1          \tpython3.12   \t[.] type_ready.llvm.17082576680407033734\t-      -            \n 0.05%  \t 2          \tpython3.12   \t[.] _PyUnicode_InternImmortal           \t-      -            \n 0.05%  \t 1          \tlibc.so.6    \t[.] __memcmp_avx2_movbe                 \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] pysiphash                           \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.032604216001345776
+}

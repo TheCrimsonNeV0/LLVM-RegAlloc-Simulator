@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "parent_revision": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+  "test_suite_revision": "2834619c5f535a36498daffc470cf3f4ae12a4f9",
+  "event": "cpu_core/cycles/u",
+  "diagnostic_events": ["cycles:u", "cpu-clock:u"],
+  "frequency_hz": 499,
+  "call_graph": "dwarf,8192",
+  "minimum_samples": 200,
+  "hot_threshold_percent": 5,
+  "denominator": "application executable self samples; all-user-DSO share reported separately; no inclusive/sample-share-as-wall-time inference",
+  "initial_workloads": ["llvm_mst", "llvm_uuencode", "llvm_stepanov"],
+  "additional_workloads": ["llvm_basicmath", "llvm_siod", "llvm_minisat", "llvm_sgefa", "llvm_amgmk"],
+  "policies": ["greedy", "conflict_max_d1_w2", "conflict_max_d2_w3", "conflict_sum_d2_w3"],
+  "planned_measurement": {
+    "blocks": 3, "runtime_observations_per_block": 10,
+    "clean_compilation_observations_per_block": [4, 3, 3],
+    "warmups_per_block": 2, "batch_target_seconds": 1.0,
+    "batch_selection": "fixed before new comparisons from stock-only duration: max(1, ceil(target / reference_duration)); reject zero reference durations",
+    "status": "planned; downstream runner gated on successful Stage A, not claimed executed"
+  },
+  "process_timeout_seconds": 20,
+  "automatic_security_changes": false
+}

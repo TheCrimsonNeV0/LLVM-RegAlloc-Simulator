@@ -1,0 +1,83 @@
+{
+  "application_resolved_samples": 215,
+  "application_samples": 215,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "d3ed37cea53684488ed6baff14e1f5975ec684e4055254f329b4633a9a777334",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 43.958333333333336,
+      "app_self_sample_percent": 98.13953488372093,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+      "hot": true,
+      "is_application": true,
+      "samples": 211,
+      "symbol": "main"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 14,
+  "perf_data_bytes": 5141036,
+  "perf_data_sha256": "3eea2e52d6804579bddd30f510536d3c881f1e50504f4d4aa46ebba4ec42f76c",
+  "profiled_batch_seconds": 1.3534988350000001,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 43.958333333333336,
+      "app_self_sample_percent": 98.13953488372093,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+      "hot": true,
+      "is_application": true,
+      "samples": 211,
+      "symbol": "main"
+    },
+    {
+      "all_user_self_sample_percent": 30.208333333333332,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 145,
+      "symbol": "__strcat_avx2"
+    },
+    {
+      "all_user_self_sample_percent": 21.875,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 105,
+      "symbol": "__strlen_avx2"
+    },
+    {
+      "all_user_self_sample_percent": 0.8333333333333334,
+      "app_self_sample_percent": 1.8604651162790697,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/build/MultiSource/Benchmarks/BitBench/uuencode/uuencode",
+      "hot": false,
+      "is_application": true,
+      "samples": 4,
+      "symbol": "strlen@plt"
+    },
+    {
+      "all_user_self_sample_percent": 0.20833333333333334,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "__sigaction"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_greedy/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 480,
+  "unparsed_lines": []
+}

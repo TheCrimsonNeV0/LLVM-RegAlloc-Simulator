@@ -1,0 +1,26 @@
+{
+  "hash_checked_files": 773,
+  "cohorts": [
+    {
+      "run": "evaluation_additional_1795321417331386220",
+      "cases": 20,
+      "complete": 0,
+      "compile_rows": 0,
+      "runtime_rows_including_warmups": 0
+    },
+    {
+      "run": "evaluation_additional_1795322851208423845",
+      "cases": 20,
+      "complete": 11,
+      "compile_rows": 61,
+      "runtime_rows_including_warmups": 396
+    },
+    {
+      "run": "evaluation_initial_1795320238077877035",
+      "cases": 12,
+      "complete": 12,
+      "compile_rows": 120,
+      "runtime_rows_including_warmups": 432
+    }
+  ]
+}

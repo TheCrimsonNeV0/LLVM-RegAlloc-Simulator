@@ -1,0 +1,5 @@
+{
+  "diagnostic_only": true,
+  "executable_sha256": "8d5b9264f3997da4580907c2f4d9ca00b89acb8e798f4abfbf59e4686520e4ce",
+  "source": "int main(void){return 0;}\n"
+}

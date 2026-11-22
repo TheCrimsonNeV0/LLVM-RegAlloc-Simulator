@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_stepanov_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 1K of event 'cpu_core/cycles/u'\n# Event count (approx.): 12600842031\n#\n# Overhead\t     Samples\tShared Object       \tSymbol                                                                      \tIPC   [IPC Coverage]\n 7.70%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIP6DoubleS1_ES1_EvT_S4_T0_                    \t-      -            \n 7.69%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIS0_IPddEdEdEvT_S4_T0_                        \t-      -            \n 7.68%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI14double_pointerdEvT_S1_T0_                                     \t-      -            \n 7.66%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorI14Double_pointer6DoubleES2_EvT_S4_T0_        \t-      -            \n 7.66%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIS0_I14Double_pointer6DoubleES2_ES2_EvT_S5_T0_\t-      -            \n 7.66%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI14Double_pointer6DoubleEvT_S2_T0_                               \t-      -            \n 7.65%  \t 104        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIS0_IP6DoubleS1_ES1_ES1_EvT_S5_T0_            \t-      -            \n 7.65%  \t 104        \tstepanov_v1p2       \t[.] _Z4testIP6DoubleS0_EvT_S2_T0_                                           \t-      -            \n 7.64%  \t 103        \tstepanov_v1p2       \t[.] _Z4testIPddEvT_S1_T0_                                                   \t-      -            \n 7.62%  \t 103        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorI14double_pointerdEdEvT_S3_T0_                \t-      -            \n 7.62%  \t 103        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIS0_I14double_pointerdEdEdEvT_S4_T0_          \t-      -            \n 7.61%  \t 104        \tstepanov_v1p2       \t[.] _Z5test0PdS_                                                            \t-      -            \n 7.59%  \t 103        \tstepanov_v1p2       \t[.] _Z4testI16reverse_iteratorIPddEdEvT_S3_T0_                              \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] code_dealloc                                                            \t-      -            \n 0.06%  \t 1          \tld-linux-x86-64.so.2\t[.] _dl_relocate_object_no_relro                                            \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] _PyCode_New                                                             \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] _PyObject_Free                                                          \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] slot_tp_init                                                            \t-      -            \n 0.06%  \t 1          \tpython3.12          \t[.] visit_reachable                                                         \t-      -            \n 0.05%  \t 1          \tpython3.12          \t[.] update_code_filenames                                                   \t-      -            \n 0.04%  \t 1          \tpython3.12          \t[.] factor_rule                                                             \t-      -            \n 0.04%  \t 1          \tlibc.so.6           \t[.] __memmove_avx_unaligned_erms                                            \t-      -            \n 0.02%  \t 1          \tlibc.so.6           \t[.] __strlen_avx2                                                           \t-      -            \n 0.01%  \t 1          \tpython3.12          \t[.] merge_at                                                                \t-      -            \n 0.01%  \t 1          \tpython3.12          \t[.] _Py_hashtable_get_entry_generic                                         \t-      -            \n 0.01%  \t 1          \tpython3.12          \t[.] _PyCode_Quicken                                                         \t-      -            \n 0.01%  \t 1          \tpython3.12          \t[.] _PyStaticCode_Init                                                      \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.029763313999865204
+}

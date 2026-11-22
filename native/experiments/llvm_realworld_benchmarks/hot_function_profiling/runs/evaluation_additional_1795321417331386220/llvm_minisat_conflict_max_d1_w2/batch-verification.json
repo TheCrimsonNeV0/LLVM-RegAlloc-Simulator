@@ -1,0 +1,23 @@
+{
+  "batch_wall_seconds": 2.513533354998799,
+  "block": null,
+  "completed": 2,
+  "id": "llvm_minisat_conflict_max_d1_w2",
+  "invocations": [
+    {
+      "returncode": 20,
+      "seconds": 1.2641834900000002,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    },
+    {
+      "returncode": 20,
+      "seconds": 1.2493167950000001,
+      "stdout_sha256": "5c4eb4a24ced9b4b6bcb5f0e7b81e4b63d0b78d6721e3c924d3aec49ec96e064"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 2.513500285,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

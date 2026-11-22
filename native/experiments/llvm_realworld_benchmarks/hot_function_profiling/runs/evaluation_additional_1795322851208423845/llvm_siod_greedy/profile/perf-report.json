@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_siod_greedy/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 589  of event 'cpu_core/cycles/u'\n# Event count (approx.): 5382819128\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                                  \tIPC   [IPC Coverage]\n 45.51% \t 265        \tsiod         \t[.] leval                                               \t-      -            \n 21.09% \t 123        \tsiod         \t[.] envlookup                                           \t-      -            \n 9.79%  \t 57         \tsiod         \t[.] difference                                          \t-      -            \n 5.99%  \t 35         \tsiod         \t[.] plus                                                \t-      -            \n 4.64%  \t 27         \tsiod         \t[.] lessp                                               \t-      -            \n 4.44%  \t 26         \tsiod         \t[.] leval_if                                            \t-      -            \n 3.42%  \t 20         \tsiod         \t[.] gc_mark_and_sweep                                   \t-      -            \n 2.95%  \t 17         \tsiod         \t[.] leval_args                                          \t-      -            \n 0.69%  \t 4          \tsiod         \t[.] gc_mark                                             \t-      -            \n 0.17%  \t 1          \tpython3.12   \t[.] tupledealloc                                        \t-      -            \n 0.17%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00ef0                                  \t-      -            \n 0.17%  \t 2          \tpython3.12   \t[.] type_new                                            \t-      -            \n 0.15%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90                                  \t-      -            \n 0.14%  \t 1          \tlibc.so.6    \t[.] _int_malloc                                         \t-      -            \n 0.14%  \t 1          \tpython3.12   \t[.] cfunction_vectorcall_NOARGS.llvm.2305966719422422379\t-      -            \n 0.13%  \t 1          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                            \t-      -            \n 0.12%  \t 1          \tpython3.12   \t[.] Py_BuildValue                                       \t-      -            \n 0.10%  \t 1          \tpython3.12   \t[.] _Py_UniversalNewlineFgetsWithSize                   \t-      -            \n 0.08%  \t 1          \tpython3.12   \t[.] _Py_Specialize_LoadAttr                             \t-      -            \n 0.06%  \t 1          \tlibc.so.6    \t[.] __strlen_avx2                                       \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] type_ready.llvm.17082576680407033734                \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] PyConfig_SetString                                  \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] _PyStaticCode_Init                                  \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03716286699636839
+}

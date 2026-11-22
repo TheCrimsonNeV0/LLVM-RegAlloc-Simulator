@@ -1,0 +1,101 @@
+{
+  "application_resolved_samples": 1431,
+  "application_samples": 1431,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "b14c6309c011c34a79ba2aafcfa97d68e1003aae6f3154bb9a8c128359eaa8c2",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 62.98527443105756,
+      "app_self_sample_percent": 65.75821104122991,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 941,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 29.852744310575638,
+      "app_self_sample_percent": 31.16701607267645,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 446,
+      "symbol": "hypre_CSRMatrixMatvec"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 13,
+  "perf_data_bytes": 12642820,
+  "perf_data_sha256": "f15ed3076df6d4d6a319038448c1db9d97756ca2fe0a9170b3af667c6185c551",
+  "profiled_batch_seconds": 2.977556571,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 62.98527443105756,
+      "app_self_sample_percent": 65.75821104122991,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 941,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 29.852744310575638,
+      "app_self_sample_percent": 31.16701607267645,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 446,
+      "symbol": "hypre_CSRMatrixMatvec"
+    },
+    {
+      "all_user_self_sample_percent": 3.2797858099062918,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 49,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "all_user_self_sample_percent": 2.8112449799196786,
+      "app_self_sample_percent": 2.9350104821802936,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 42,
+      "symbol": "hypre_SeqVectorAxpy"
+    },
+    {
+      "all_user_self_sample_percent": 0.13386880856760375,
+      "app_self_sample_percent": 0.13976240391334732,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 2,
+      "symbol": "GenerateSeqLaplacian"
+    },
+    {
+      "all_user_self_sample_percent": 0.06693440428380187,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 1,
+      "symbol": "cfree@GLIBC_2.2.5"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d2_w3/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 1494,
+  "unparsed_lines": []
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 1K of event 'cpu_core/cycles/u'\n# Event count (approx.): 14733329586\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                \tIPC   [IPC Coverage]\n 60.86% \t 993        \tAMGmk        \t[.] hypre_BoomerAMGSeqRelax           \t-      -            \n 32.34% \t 532        \tAMGmk        \t[.] hypre_CSRMatrixMatvec             \t-      -            \n 3.54%  \t 58         \tlibc.so.6    \t[.] __memset_avx2_unaligned_erms      \t-      -            \n 2.55%  \t 42         \tAMGmk        \t[.] hypre_SeqVectorAxpy               \t-      -            \n 0.07%  \t 2          \tpython3.12   \t[.] _PyObject_Malloc                  \t-      -            \n 0.06%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00b90                \t-      -            \n 0.06%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00ef0                \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] dict_traverse                     \t-      -            \n 0.05%  \t 1          \tAMGmk        \t[.] hypre_SeqVectorSetConstantValues  \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] _PyStaticCode_Fini                \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] OBJ_nid2obj                       \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] add_subclass                      \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] PyDict_Contains                   \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] r_object.llvm.17711787522551294505\t-      -            \n 0.04%  \t 1          \tpython3.12   \t[.] _PyEval_EvalFrameDefault          \t-      -            \n 0.04%  \t 1          \tpython3.12   \t[.] _PyCode_New                       \t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] PyDict_SetItem                    \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] PyUnicode_RichCompare             \t-      -            \n 0.01%  \t 1          \tlibc.so.6    \t[.] __strlen_avx2                     \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] PyDict_SetDefault                 \t-      -            \n 0.01%  \t 1          \tlibc.so.6    \t[.] __vsnprintf_chk                   \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] _PyStaticCode_Init                \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.11502267999458127
+}

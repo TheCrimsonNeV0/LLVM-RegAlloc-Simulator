@@ -1,0 +1,18 @@
+{
+  "batch_wall_seconds": 9.149489806994097,
+  "block": null,
+  "completed": 1,
+  "id": "llvm_amgmk_conflict_max_d1_w2",
+  "invocations": [
+    {
+      "returncode": 0,
+      "seconds": 9.149467168000001,
+      "stdout_sha256": "a9b9491c767900ec2f8e1a862038857c6c41e319182dc57f5d08695010d9774d"
+    }
+  ],
+  "phase": "batch-validation",
+  "runtime_seconds": 9.149467168000001,
+  "sample": null,
+  "status": "passed",
+  "timing_unit": "one batch; sum executable-launch wall durations including startup/output capture, excludes parent verification between invocations"
+}

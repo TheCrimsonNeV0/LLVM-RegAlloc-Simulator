@@ -1,0 +1,92 @@
+{
+  "application_resolved_samples": 1386,
+  "application_samples": 1386,
+  "application_symbol_resolution_fraction": 1.0,
+  "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+  "event": "cpu_core/cycles/u",
+  "events": [
+    "cpu_core/cycles/u"
+  ],
+  "export_returncode": 0,
+  "export_sha256": "3a02fd736be88b57f243bac026e0c287d1f95a2d1ef227c204e5a504b4f28d8a",
+  "export_stderr": "",
+  "hot_functions": [
+    {
+      "all_user_self_sample_percent": 65.83679114799446,
+      "app_self_sample_percent": 68.68686868686869,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 952,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 26.970954356846473,
+      "app_self_sample_percent": 28.138528138528137,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 390,
+      "symbol": "hypre_CSRMatrixMatvec"
+    }
+  ],
+  "lost_samples": 0,
+  "missing_leaf_samples": 14,
+  "perf_data_bytes": 12237988,
+  "perf_data_sha256": "410c3d25b7f1dbd8ef45eb8d81ef233a368bad375d3e7ccf7ad4c2459b8d3522",
+  "profiled_batch_seconds": 2.8807690320000003,
+  "rankings": [
+    {
+      "all_user_self_sample_percent": 65.83679114799446,
+      "app_self_sample_percent": 68.68686868686869,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 952,
+      "symbol": "hypre_BoomerAMGSeqRelax"
+    },
+    {
+      "all_user_self_sample_percent": 26.970954356846473,
+      "app_self_sample_percent": 28.138528138528137,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": true,
+      "is_application": true,
+      "samples": 390,
+      "symbol": "hypre_CSRMatrixMatvec"
+    },
+    {
+      "all_user_self_sample_percent": 3.18118948824343,
+      "app_self_sample_percent": null,
+      "dso": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "hot": false,
+      "is_application": false,
+      "samples": 46,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "all_user_self_sample_percent": 2.9737206085753805,
+      "app_self_sample_percent": 3.1024531024531026,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 43,
+      "symbol": "hypre_SeqVectorAxpy"
+    },
+    {
+      "all_user_self_sample_percent": 0.06915629322268327,
+      "app_self_sample_percent": 0.07215007215007214,
+      "dso": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "hot": false,
+      "is_application": true,
+      "samples": 1,
+      "symbol": "GenerateSeqLaplacian"
+    }
+  ],
+  "raw_retention": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_greedy/profile/perf.data",
+  "report_returncode": 0,
+  "returncode": 0,
+  "status": "profiled",
+  "threshold_percent": 5,
+  "total_samples": 1446,
+  "unparsed_lines": []
+}

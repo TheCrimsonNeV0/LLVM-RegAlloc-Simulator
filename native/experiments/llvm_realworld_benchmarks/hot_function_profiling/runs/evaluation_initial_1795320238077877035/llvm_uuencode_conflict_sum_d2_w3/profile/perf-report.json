@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_initial_1795320238077877035/llvm_uuencode_conflict_sum_d2_w3/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 481  of event 'cpu_core/cycles/u'\n# Event count (approx.): 3849505735\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                   \tIPC   [IPC Coverage]\n 48.18% \t 229        \tuuencode     \t[.] main                                 \t-      -            \n 29.91% \t 142        \tlibc.so.6    \t[.] __strcat_avx2                        \t-      -            \n 17.99% \t 86         \tlibc.so.6    \t[.] __strlen_avx2                        \t-      -            \n 1.70%  \t 8          \tuuencode     \t[.] strcat@plt                           \t-      -            \n 0.55%  \t 3          \tpython3.12   \t[.] _PyEval_EvalFrameDefault             \t-      -            \n 0.41%  \t 2          \tuuencode     \t[.] strlen@plt                           \t-      -            \n 0.30%  \t 2          \tpython3.12   \t[.] type_ready.llvm.17082576680407033734 \t-      -            \n 0.22%  \t 1          \tpython3.12   \t[.] code_dealloc                         \t-      -            \n 0.21%  \t 1          \tpython3.12   \t[.] _PyObject_GetMethod                  \t-      -            \n 0.20%  \t 1          \tpython3.12   \t[.] PyUnicode_Contains                   \t-      -            \n 0.14%  \t 1          \tlibc.so.6    \t[.] __memmove_avx_unaligned_erms         \t-      -            \n 0.08%  \t 1          \tpython3.12   \t[.] visit_decref                         \t-      -            \n 0.05%  \t 2          \t[unknown]    \t[k] 0xffffffff87e00b90                   \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] make_new_set.llvm.5648124119968110382\t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] _Py_hashtable_set                    \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03342292600427754
+}

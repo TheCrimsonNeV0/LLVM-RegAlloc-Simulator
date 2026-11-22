@@ -1,0 +1,26 @@
+[
+  {
+    "error": "",
+    "event": "cpu_core/cycles/u",
+    "hot_functions": null,
+    "returncode": 0,
+    "sample_count": 656,
+    "status": "validated"
+  },
+  {
+    "error": "",
+    "event": "cycles:u",
+    "hot_functions": null,
+    "returncode": 0,
+    "sample_count": 654,
+    "status": "validated"
+  },
+  {
+    "error": "",
+    "event": "cpu-clock:u",
+    "hot_functions": null,
+    "returncode": 0,
+    "sample_count": 650,
+    "status": "validated"
+  }
+]

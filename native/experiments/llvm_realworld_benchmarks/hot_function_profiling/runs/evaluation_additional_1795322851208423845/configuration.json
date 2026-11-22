@@ -1,0 +1,248 @@
+{
+  "build_limit": 60.0,
+  "cpu": 0,
+  "manifest": {
+    "additional_workloads": [
+      "llvm_basicmath",
+      "llvm_siod",
+      "llvm_minisat",
+      "llvm_sgefa",
+      "llvm_amgmk"
+    ],
+    "automatic_security_changes": false,
+    "call_graph": "dwarf,8192",
+    "denominator": "application executable self samples; all-user-DSO share reported separately; no inclusive/sample-share-as-wall-time inference",
+    "diagnostic_events": [
+      "cycles:u",
+      "cpu-clock:u"
+    ],
+    "event": "cpu_core/cycles/u",
+    "frequency_hz": 499,
+    "hot_threshold_percent": 5,
+    "initial_workloads": [
+      "llvm_mst",
+      "llvm_uuencode",
+      "llvm_stepanov"
+    ],
+    "minimum_samples": 200,
+    "parent_revision": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+    "planned_measurement": {
+      "batch_selection": "fixed before new comparisons from stock-only duration: max(1, ceil(target / reference_duration)); reject zero reference durations",
+      "batch_target_seconds": 1.0,
+      "blocks": 3,
+      "clean_compilation_observations_per_block": [
+        4,
+        3,
+        3
+      ],
+      "runtime_observations_per_block": 10,
+      "status": "planned; downstream runner gated on successful Stage A, not claimed executed",
+      "warmups_per_block": 2
+    },
+    "policies": [
+      "greedy",
+      "conflict_max_d1_w2",
+      "conflict_max_d2_w3",
+      "conflict_sum_d2_w3"
+    ],
+    "process_timeout_seconds": 20,
+    "schema_version": 1,
+    "test_suite_revision": "2834619c5f535a36498daffc470cf3f4ae12a4f9"
+  },
+  "policies": [
+    {
+      "id": "greedy",
+      "trigger": null
+    },
+    {
+      "depth": 1,
+      "id": "conflict_max_d1_w2",
+      "mode": "forced",
+      "quiescence": 2,
+      "risk": "max",
+      "trigger": "conflict",
+      "width": 2
+    },
+    {
+      "depth": 2,
+      "id": "conflict_max_d2_w3",
+      "mode": "forced",
+      "quiescence": 2,
+      "risk": "max",
+      "trigger": "conflict",
+      "width": 3
+    },
+    {
+      "depth": 2,
+      "id": "conflict_sum_d2_w3",
+      "mode": "forced",
+      "quiescence": 2,
+      "risk": "sum",
+      "trigger": "conflict",
+      "width": 3
+    }
+  ],
+  "profile_multipliers": {
+    "llvm_basicmath": 10
+  },
+  "profiles_only": true,
+  "schema_version": 1,
+  "scope": "additional",
+  "script_hashes": {
+    "analyze.py": "071b70907d5683df156e7d1f7ec4c3f4b21cacda9257f676cf741494e2d988b4",
+    "batch.py": "7af4cfee87223a2389ebb0d87202089ff02a5355f941b15210c668f01691c81d",
+    "cleanup_owned.py": "fbf91f551e1e78e75e7b9165c734ea43f23007a960b9c5d78ec34f21b65c7b2d",
+    "collect.py": "55ffa0cab81adc0b99472c3c59f0f9face42bface894b2cc5cf3f92c42a8f4c8",
+    "evaluate.py": "3c08070c27482e0d9e322df23cc133f54b88ce7cd34bc35023b9476c0d9cf482",
+    "integrity.py": "404ec18740f3e007d04f2aecc1884f0857c3ab477202385acbc618f55895a0f8",
+    "preflight.py": "0b7e91fca395dccf131163b9ccfd8f3b74041d3a83996b80949bdf4f0b256e32",
+    "processes.py": "6e29a85db51324164dae0492b6c0af37665242eb8a3cea8fd72b6c69256c062f",
+    "report.py": "fb8347cca660dfa0ebbe673977d7d20e85a36a6b22b67eed58a53184d25f88f5",
+    "reprofile.py": "1b4386c2b0c9224fe61372c6bd5f664c2b03ec077cfc93ce5cda322ae434bf27",
+    "samples.py": "2ba21902515ca55922483fe9b1be2facf3f186f476b5c6eec7d80ee59aa68684",
+    "startup.py": "5b43c10a24ebd04cf47e4836f9e0f508b79587ef65a7d5db524607ea3d3388a3"
+  },
+  "source_revision": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+  "stage_a": "native/experiments/llvm_realworld_benchmarks/hot_function_profiling/runs/preflight_host_1795320030316162546",
+  "stage_a_hash": "172c859d1f434621a44c0fe0a3208b511761a7b66452a1637067d15d0097e65f",
+  "toolchain": {
+    "clang": "${CHECKOUT}/build/llvm-release/bin/clang",
+    "llc": "${CHECKOUT}/build/llvm-release/bin/llc",
+    "objdump": "${CHECKOUT}/build/llvm-release/bin/llvm-objdump",
+    "origin": "hash-verified Experiment 2 artifacts",
+    "resource_dir": "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "sha256": {
+      "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+      "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+      "objdump": "1fdcb76a7969b3087bd6d9c6249c8e7e078bae0332be67397c5028bad255861a",
+      "size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+      "stock_clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+      "stock_llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2"
+    },
+    "size": "${CHECKOUT}/build/llvm-release/bin/llvm-size",
+    "stock_clang": "${CHECKOUT}/build/stock-bin/clang",
+    "stock_llc": "${CHECKOUT}/build/stock-bin/llc"
+  },
+  "workloads": [
+    {
+      "category": "numerical C",
+      "executable": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath",
+      "id": "llvm_basicmath",
+      "kind": "llvm-test-suite",
+      "presets": [
+        "full"
+      ],
+      "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/MiBench/automotive-basicmath",
+      "runtime": {
+        "args": [],
+        "correctness_timeout": 60,
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      },
+      "selection_reason": "MiBench automotive numerical calculations.",
+      "suite_subdir": "MultiSource/Benchmarks/MiBench/automotive-basicmath",
+      "target": "automotive-basicmath",
+      "test_file": "MultiSource/Benchmarks/MiBench/automotive-basicmath/automotive-basicmath.test"
+    },
+    {
+      "category": "language interpreter",
+      "executable": "MultiSource/Applications/siod/siod",
+      "id": "llvm_siod",
+      "kind": "llvm-test-suite",
+      "presets": [
+        "full"
+      ],
+      "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/siod",
+      "runtime": {
+        "args": [],
+        "correctness_timeout": 60,
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      },
+      "selection_reason": "Scheme interpreter with upstream script and output verification.",
+      "suite_subdir": "MultiSource/Applications/siod",
+      "target": "siod",
+      "test_file": "MultiSource/Applications/siod/siod.test"
+    },
+    {
+      "category": "C++ SAT solver",
+      "executable": "MultiSource/Applications/minisat/minisat",
+      "id": "llvm_minisat",
+      "kind": "llvm-test-suite",
+      "presets": [
+        "full"
+      ],
+      "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat",
+      "runtime": {
+        "args": [],
+        "correctness_timeout": 60,
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      },
+      "selection_reason": "Real C++ solver with upstream small input.",
+      "suite_subdir": "MultiSource/Applications/minisat",
+      "target": "minisat",
+      "test_file": "MultiSource/Applications/minisat/minisat.test"
+    },
+    {
+      "category": "dense scientific computation",
+      "executable": "MultiSource/Applications/sgefa/sgefa",
+      "id": "llvm_sgefa",
+      "kind": "llvm-test-suite",
+      "presets": [
+        "full"
+      ],
+      "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/sgefa",
+      "runtime": {
+        "args": [],
+        "correctness_timeout": 60,
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      },
+      "selection_reason": "Dense factorization application; upstream tolerance verification.",
+      "suite_subdir": "MultiSource/Applications/sgefa",
+      "target": "sgefa",
+      "test_file": "MultiSource/Applications/sgefa/sgefa.test"
+    },
+    {
+      "category": "scientific miniapp",
+      "executable": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk",
+      "id": "llvm_amgmk",
+      "kind": "llvm-test-suite",
+      "presets": [
+        "full"
+      ],
+      "resolved_root": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Benchmarks/ASC_Sequoia/AMGmk",
+      "runtime": {
+        "args": [],
+        "correctness_timeout": 60,
+        "env": {},
+        "inputs": [],
+        "timeout": 60,
+        "verification": {
+          "kind": "llvm-test-suite"
+        }
+      },
+      "selection_reason": "Algebraic multigrid miniapp; not a complete scientific application.",
+      "suite_subdir": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk",
+      "target": "AMGmk",
+      "test_file": "MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk.test"
+    }
+  ]
+}

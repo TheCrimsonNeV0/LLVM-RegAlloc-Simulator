@@ -1,0 +1,248 @@
+[
+  {
+    "event": "cpu_core/cycles/u",
+    "export_returncode": 0,
+    "hot_functions": null,
+    "parsed": {
+      "attribution": "self sample-count share over all captured user-space DSOs; not children/call-chain time or period-weighted perf percentage",
+      "functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 656,
+          "symbol": "profile_inner"
+        }
+      ],
+      "hot_functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 656,
+          "symbol": "profile_inner"
+        }
+      ],
+      "minimum_samples": 200,
+      "reliability": "adequate_sample_count_only",
+      "status": "profiled",
+      "threshold_percent": 5,
+      "total_samples": 656
+    },
+    "perf_data_bytes": 5564180,
+    "perf_data_sha256": "72a99b5d1d961a50963620f7889f8fd1fe7634839df5d570f81f36c82312d87c",
+    "report_returncode": 0,
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/event-0.data",
+    "returncode": 0,
+    "status": "validated",
+    "summary": {
+      "application_resolved_samples": 656,
+      "application_samples": 656,
+      "application_symbol_resolution_fraction": 1.0,
+      "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+      "events": [
+        "cpu_core/cycles/u"
+      ],
+      "hot_functions": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 656,
+          "symbol": "profile_inner"
+        }
+      ],
+      "lost_samples": 0,
+      "missing_leaf_samples": 0,
+      "rankings": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 656,
+          "symbol": "profile_inner"
+        }
+      ],
+      "threshold_percent": 5,
+      "total_samples": 656,
+      "unparsed_lines": []
+    },
+    "validation": {
+      "checks": {
+        "all_lines_parsed": true,
+        "enough_samples": true,
+        "known_stack_fraction": true,
+        "no_lost_samples": true,
+        "symbol_resolution": true
+      },
+      "expected_stack_sample_fraction": 1.0,
+      "passed": true
+    }
+  },
+  {
+    "event": "cycles:u",
+    "export_returncode": 0,
+    "hot_functions": null,
+    "parsed": {
+      "attribution": "self sample-count share over all captured user-space DSOs; not children/call-chain time or period-weighted perf percentage",
+      "functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 654,
+          "symbol": "profile_inner"
+        }
+      ],
+      "hot_functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 654,
+          "symbol": "profile_inner"
+        }
+      ],
+      "minimum_samples": 200,
+      "reliability": "adequate_sample_count_only",
+      "status": "profiled",
+      "threshold_percent": 5,
+      "total_samples": 654
+    },
+    "perf_data_bytes": 5548116,
+    "perf_data_sha256": "c958692e30c797869271ecca58f7be0d9f0591b2d01cb398617595effddcd6b9",
+    "report_returncode": 0,
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/event-1.data",
+    "returncode": 0,
+    "status": "validated",
+    "summary": {
+      "application_resolved_samples": 654,
+      "application_samples": 654,
+      "application_symbol_resolution_fraction": 1.0,
+      "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+      "events": [
+        "cpu_core/cycles/u"
+      ],
+      "hot_functions": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 654,
+          "symbol": "profile_inner"
+        }
+      ],
+      "lost_samples": 0,
+      "missing_leaf_samples": 0,
+      "rankings": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 654,
+          "symbol": "profile_inner"
+        }
+      ],
+      "threshold_percent": 5,
+      "total_samples": 654,
+      "unparsed_lines": []
+    },
+    "validation": {
+      "checks": {
+        "all_lines_parsed": true,
+        "enough_samples": true,
+        "known_stack_fraction": true,
+        "no_lost_samples": true,
+        "symbol_resolution": true
+      },
+      "expected_stack_sample_fraction": 1.0,
+      "passed": true
+    }
+  },
+  {
+    "event": "cpu-clock:u",
+    "export_returncode": 0,
+    "hot_functions": null,
+    "parsed": {
+      "attribution": "self sample-count share over all captured user-space DSOs; not children/call-chain time or period-weighted perf percentage",
+      "functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 650,
+          "symbol": "profile_inner"
+        }
+      ],
+      "hot_functions": [
+        {
+          "dso": "known-probe",
+          "sample_percent": 100.0,
+          "samples": 650,
+          "symbol": "profile_inner"
+        }
+      ],
+      "minimum_samples": 200,
+      "reliability": "adequate_sample_count_only",
+      "status": "profiled",
+      "threshold_percent": 5,
+      "total_samples": 650
+    },
+    "perf_data_bytes": 5514060,
+    "perf_data_sha256": "5e7d4a545ae0bc811c708c97fabbcd43e7444c0eb5620c73955df02654fcced4",
+    "report_returncode": 0,
+    "retention_path": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/event-2.data",
+    "returncode": 0,
+    "status": "validated",
+    "summary": {
+      "application_resolved_samples": 650,
+      "application_samples": 650,
+      "application_symbol_resolution_fraction": 1.0,
+      "denominator": "all sampled leaves in the selected application executable, including unresolved application symbols; shared libraries and driver excluded; all-user share retained separately",
+      "events": [
+        "cpu-clock:u"
+      ],
+      "hot_functions": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 650,
+          "symbol": "profile_inner"
+        }
+      ],
+      "lost_samples": 0,
+      "missing_leaf_samples": 0,
+      "rankings": [
+        {
+          "all_user_self_sample_percent": 100.0,
+          "app_self_sample_percent": 100.0,
+          "dso": "${CHECKOUT}/build/hot-function-profiling/1795320030316162546/known-probe",
+          "hot": true,
+          "is_application": true,
+          "samples": 650,
+          "symbol": "profile_inner"
+        }
+      ],
+      "threshold_percent": 5,
+      "total_samples": 650,
+      "unparsed_lines": []
+    },
+    "validation": {
+      "checks": {
+        "all_lines_parsed": true,
+        "enough_samples": true,
+        "known_stack_fraction": true,
+        "no_lost_samples": true,
+        "symbol_resolution": true
+      },
+      "expected_stack_sample_fraction": 1.0,
+      "passed": true
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "perf",
+    "report",
+    "--stdio",
+    "--no-children",
+    "--no-demangle",
+    "--call-graph",
+    "none",
+    "--show-nr-samples",
+    "--percent-limit",
+    "0",
+    "--field-separator",
+    "\t",
+    "--sort",
+    "dso,symbol",
+    "-i",
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795322851208423845/llvm_amgmk_conflict_max_d1_w2/profile/perf.data"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "# To display the perf.data header info, please use --header/--header-only options.\n#\n#\n# Total Lost Samples: 0\n#\n# Samples: 1K of event 'cpu_core/cycles/u'\n# Event count (approx.): 13550938813\n#\n# Overhead\t     Samples\tShared Object\tSymbol                                                \tIPC   [IPC Coverage]\n 63.61% \t 936        \tAMGmk        \t[.] hypre_BoomerAMGSeqRelax                           \t-      -            \n 29.97% \t 442        \tAMGmk        \t[.] hypre_CSRMatrixMatvec                             \t-      -            \n 2.85%  \t 42         \tlibc.so.6    \t[.] __memset_avx2_unaligned_erms                      \t-      -            \n 2.80%  \t 42         \tAMGmk        \t[.] hypre_SeqVectorAxpy                               \t-      -            \n 0.13%  \t 2          \tAMGmk        \t[.] GenerateSeqLaplacian                              \t-      -            \n 0.09%  \t 2          \tpython3.12   \t[.] _PyEval_EvalFrameDefault                          \t-      -            \n 0.07%  \t 1          \tAMGmk        \t[.] test_Relax                                        \t-      -            \n 0.07%  \t 1          \t[unknown]    \t[k] 0xffffffff87e00ef0                                \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] tupledealloc                                      \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] OPENSSL_LH_retrieve                               \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] type_new                                          \t-      -            \n 0.06%  \t 1          \tpython3.12   \t[.] method_vectorcall.llvm.12408582019548959275       \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] _PyCode_New                                       \t-      -            \n 0.05%  \t 1          \tpython3.12   \t[.] method_vectorcall_VARARGS.llvm.2054067849976140293\t-      -            \n 0.03%  \t 1          \tpython3.12   \t[.] mro_implementation                                \t-      -            \n 0.02%  \t 1          \tpython3.12   \t[.] gc_collect_main.llvm.12708884480810615701         \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] PyUnicode_InternFromString                        \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] PyType_GenericAlloc                               \t-      -            \n 0.01%  \t 1          \tlibc.so.6    \t[.] __wcslen_avx2                                     \t-      -            \n 0.01%  \t 1          \tpython3.12   \t[.] _PyCode_Quicken                                   \t-      -            \n\n\n#\n# (Cannot load tips.txt file, please install perf!)\n#\n",
+  "wall_seconds": 0.03195628999674227
+}

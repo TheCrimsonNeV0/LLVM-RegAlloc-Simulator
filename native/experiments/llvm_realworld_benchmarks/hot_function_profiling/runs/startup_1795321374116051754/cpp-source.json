@@ -1,0 +1,5 @@
+{
+  "diagnostic_only": true,
+  "executable_sha256": "9d8a051cf9ad3b54db55240c9696703f2417a611d58e6cfd6efc6d9e65468f42",
+  "source": "#include <iostream>\nint main(){return 0;}\n"
+}

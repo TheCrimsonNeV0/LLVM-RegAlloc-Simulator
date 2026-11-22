@@ -1,0 +1,14 @@
+{
+  "command": [
+    "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk/AMGmk"
+  ],
+  "cwd": "${CHECKOUT}/build/hot-function-evaluation/evaluation_additional_1795321417331386220/llvm_amgmk_greedy/build/MultiSource/Benchmarks/ASC_Sequoia/AMGmk",
+  "env": {},
+  "expected_exit_code": 0,
+  "invocation_timeout": 60,
+  "reference_stock_seconds": 2.8192,
+  "repetitions": 1,
+  "selection_rule": "ceil(1 second / preserved stock-only duration); original inputs unchanged",
+  "stdin": null,
+  "stdout_sha256": "a9b9491c767900ec2f8e1a862038857c6c41e319182dc57f5d08695010d9774d"
+}

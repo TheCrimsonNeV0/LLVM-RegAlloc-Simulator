@@ -1,0 +1,53 @@
+[
+  {
+    "definition": "same complete comparable workload intersection for all three chess policies; exploratory, no incomplete cases silently aggregated",
+    "excluded_planned_workloads": [
+      "llvm_amgmk",
+      "llvm_sgefa",
+      "llvm_siod"
+    ],
+    "geomean_greedy_over_chess": 1.000670200751323,
+    "included_common_workloads": [
+      "llvm_basicmath",
+      "llvm_minisat",
+      "llvm_mst",
+      "llvm_stepanov",
+      "llvm_uuencode"
+    ],
+    "policy": "conflict_max_d1_w2"
+  },
+  {
+    "definition": "same complete comparable workload intersection for all three chess policies; exploratory, no incomplete cases silently aggregated",
+    "excluded_planned_workloads": [
+      "llvm_amgmk",
+      "llvm_sgefa",
+      "llvm_siod"
+    ],
+    "geomean_greedy_over_chess": 1.00114207783361,
+    "included_common_workloads": [
+      "llvm_basicmath",
+      "llvm_minisat",
+      "llvm_mst",
+      "llvm_stepanov",
+      "llvm_uuencode"
+    ],
+    "policy": "conflict_max_d2_w3"
+  },
+  {
+    "definition": "same complete comparable workload intersection for all three chess policies; exploratory, no incomplete cases silently aggregated",
+    "excluded_planned_workloads": [
+      "llvm_amgmk",
+      "llvm_sgefa",
+      "llvm_siod"
+    ],
+    "geomean_greedy_over_chess": 0.9929901423170715,
+    "included_common_workloads": [
+      "llvm_basicmath",
+      "llvm_minisat",
+      "llvm_mst",
+      "llvm_stepanov",
+      "llvm_uuencode"
+    ],
+    "policy": "conflict_sum_d2_w3"
+  }
+]

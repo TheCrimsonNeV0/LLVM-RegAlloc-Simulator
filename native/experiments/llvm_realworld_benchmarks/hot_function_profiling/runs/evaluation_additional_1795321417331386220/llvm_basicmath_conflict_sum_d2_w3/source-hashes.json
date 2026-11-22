@@ -1,0 +1,62 @@
+[
+  {
+    "bytes": 91,
+    "path": "CMakeLists.txt",
+    "sha256": "d62ad68aec7e3d96c5fda2aa5865f42c67c7402eb8d673005dc66714330fdcd8"
+  },
+  {
+    "bytes": 72,
+    "path": "LICENSE",
+    "sha256": "d5433a2f12b96fb7dd1ec0e09f8268ce220a93859fa2c6441ac11724169dad95"
+  },
+  {
+    "bytes": 140,
+    "path": "Makefile",
+    "sha256": "5581ef59dfeecc031de97fd210b0a8db682d8b7ccf8ea6cb55372a411f14084d"
+  },
+  {
+    "bytes": 33,
+    "path": "automotive-basicmath.reference_output",
+    "sha256": "4a964b5c7ff0bf7bdd1458cb73e88eaef1c2e8493b43c2ad6bdf4d647d75dd94"
+  },
+  {
+    "bytes": 3207,
+    "path": "basicmath.c",
+    "sha256": "376353e264b170ce91ee3634d7a219cbbf495e04f8ddba1ef3f90773af726c9c"
+  },
+  {
+    "bytes": 1513,
+    "path": "cubic.c",
+    "sha256": "53aff63e5aeea2309e329cade93ce17011d6a738584634b9aa0b1abdeebe225d"
+  },
+  {
+    "bytes": 2636,
+    "path": "isqrt.c",
+    "sha256": "2ad681a09d95cd50d3bb790cbcb972aae66fe493ef5924c52b188986ff16007d"
+  },
+  {
+    "bytes": 206,
+    "path": "pi.h",
+    "sha256": "68046567cb1e997fc99de340947ab0c919aa12d8257c2305b3db5ed9b7fa4a85"
+  },
+  {
+    "bytes": 724,
+    "path": "rad2deg.c",
+    "sha256": "2dd4c177c344eb271035d534e71c7130e21ebeacd1cf2f4c84f75ed78dbd343c"
+  },
+  {
+    "bytes": 869,
+    "path": "round.h",
+    "sha256": "5e194764a0bc2428c11c9271ddd6bf836e64e7f04814b0d64568491f8fcdbf35"
+  },
+  {
+    "bytes": 2931,
+    "path": "snipmath.h",
+    "sha256": "8c2e23ec1743da869b12381d16487a8d35d0a03230510ccf2e1b736108a2bc4a"
+  },
+  {
+    "bytes": 919,
+    "path": "sniptype.h",
+    "sha256": "28ced92f2b9a002fab0274a360678e479d738257a99c0b0d8fd896b9e3b4833a"
+  }
+]

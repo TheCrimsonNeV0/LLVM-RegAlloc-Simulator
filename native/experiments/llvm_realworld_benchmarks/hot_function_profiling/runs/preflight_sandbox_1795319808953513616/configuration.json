@@ -1,0 +1,100 @@
+{
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "context": "sandbox",
+  "cpu": 0,
+  "git_revision": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+  "manifest": {
+    "additional_workloads": [
+      "llvm_basicmath",
+      "llvm_siod",
+      "llvm_minisat",
+      "llvm_sgefa",
+      "llvm_amgmk"
+    ],
+    "automatic_security_changes": false,
+    "call_graph": "dwarf,8192",
+    "denominator": "application executable self samples; all-user-DSO share reported separately; no inclusive/sample-share-as-wall-time inference",
+    "diagnostic_events": [
+      "cycles:u",
+      "cpu-clock:u"
+    ],
+    "event": "cpu_core/cycles/u",
+    "frequency_hz": 499,
+    "hot_threshold_percent": 5,
+    "initial_workloads": [
+      "llvm_mst",
+      "llvm_uuencode",
+      "llvm_stepanov"
+    ],
+    "minimum_samples": 200,
+    "parent_revision": "4ee55325c6554c8784d59c9d954225b0e888cb5a",
+    "planned_measurement": {
+      "batch_selection": "fixed before new comparisons from stock-only duration: max(1, ceil(target / reference_duration)); reject zero reference durations",
+      "batch_target_seconds": 1.0,
+      "blocks": 3,
+      "clean_compilation_observations_per_block": [
+        4,
+        3,
+        3
+      ],
+      "runtime_observations_per_block": 10,
+      "status": "planned; downstream runner gated on successful Stage A, not claimed executed",
+      "warmups_per_block": 2
+    },
+    "policies": [
+      "greedy",
+      "conflict_max_d1_w2",
+      "conflict_max_d2_w3",
+      "conflict_sum_d2_w3"
+    ],
+    "process_timeout_seconds": 20,
+    "schema_version": 1,
+    "test_suite_revision": "2834619c5f535a36498daffc470cf3f4ae12a4f9"
+  },
+  "manifest_sha256": "33fdf92a5c52fb1e3dd7e0e46bfc62169b9c8b34d62f9cb3ad8410fbbdae4250",
+  "perf_data_retention": "ignored build/hot-function-profiling; successful data require portable export before publication",
+  "probe_source_sha256": "c50b05c8112196887fc716e0a1fa516fc0c999d8946deb5c81070c93935eeffc",
+  "scripts_sha256": {
+    "preflight.py": "0bb2d386e04fe526078bff93815c7398e8f04dd681fd5d14d240c80ae704af4c",
+    "report.py": "83fafaec34d9f91da5276f71e6ed4758732c29131b119bc8a9cf213f38eba3db"
+  },
+  "toolchain": {
+    "clang": "${CHECKOUT}/build/llvm-release/bin/clang",
+    "llc": "${CHECKOUT}/build/llvm-release/bin/llc",
+    "objdump": "${CHECKOUT}/build/llvm-release/bin/llvm-objdump",
+    "origin": "hash-verified Experiment 2 artifacts",
+    "resource_dir": "${CHECKOUT}/build/llvm-release/lib/clang/21",
+    "sha256": {
+      "clang": "789e8ff0a39f390091f4ffc30475169350d01e206367eb2373bebd70b433833f",
+      "llc": "6834dbb80b433f1db3ea4e9e95cfec7006f18dc07bd6aa79a2396e999b813bce",
+      "objdump": "1fdcb76a7969b3087bd6d9c6249c8e7e078bae0332be67397c5028bad255861a",
+      "size": "46490f01013a3b41fdbcba4e905d542ed33ea082e1120275637a6bd50d0067cd",
+      "stock_clang": "3a35a93c5fdc317fe2cd18b3253d12bf69b6fe4e88b1730dcd338d8cdcd151c5",
+      "stock_llc": "677b2efa556492ad8292897d91f7d3814a7d16614f705eaa08955e42fb762de2"
+    },
+    "size": "${CHECKOUT}/build/llvm-release/bin/llvm-size",
+    "stock_clang": "${CHECKOUT}/build/stock-bin/clang",
+    "stock_llc": "${CHECKOUT}/build/stock-bin/llc"
+  }
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "address": 5184,
+    "bytes": 510,
+    "code_sha256": "4d50bb3f3b71ebf312bdf0925f22243e3504e8c458add241563d11a63f7ccef4",
+    "instructions": 125,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Main.cpp:195",
+    "symbol": "_Z10printStatsR6Solver"
+  },
+  {
+    "address": 4640,
+    "bytes": 297,
+    "code_sha256": "14c8f45f2b9fb97fb0a46a4c6ec552dab9239686c1e3524156e729a6f455e423",
+    "instructions": 71,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Main.cpp:211",
+    "symbol": "_Z10printUsagePPc"
+  },
+  {
+    "address": 27584,
+    "bytes": 685,
+    "code_sha256": "753d5d0ff4cd834d90ce8487d5dfefad554af3326f58da009b0af26a106cd0c3",
+    "instructions": 182,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Sort.h:55",
+    "symbol": "_Z4sortI3Lit16LessThan_defaultIS0_EEvPT_iT0_"
+  },
+  {
+    "address": 28272,
+    "bytes": 784,
+    "code_sha256": "29b54e53dbc5460824d303856576702ba3d3664f9af825ca1e73f746bdff069e",
+    "instructions": 207,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Sort.h:55",
+    "symbol": "_Z4sortIP6Clause11reduceDB_ltEvPT_iT0_"
+  },
+  {
+    "address": 5696,
+    "bytes": 64,
+    "code_sha256": "9afe9bf4186b2fd0d740348e3dabeb2c0ac1ec51fb59ff00ecf5b869ccc56cb2",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Main.cpp:223",
+    "symbol": "_Z9hasPrefixPKcS0_"
+  },
+  {
+    "address": 9088,
+    "bytes": 502,
+    "code_sha256": "6ced8be60211e979859338f362b5eea2de6b11a224a6335df30b9a0cfcc3ff26",
+    "instructions": 133,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Main.cpp:122",
+    "symbol": "_ZL8parseIntI12StreamBufferEiRT_"
+  },
+  {
+    "address": 26832,
+    "bytes": 405,
+    "code_sha256": "b62bdb06c57a7e6134236043204b671d3f8463eaac89b619aaebb46f3b669dba",
+    "instructions": 120,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Heap.h:140",
+    "symbol": "_ZN4HeapIN6Solver10VarOrderLtEE6filterINS0_9VarFilterEEEvRKT_"
+  },
+  {
+    "address": 27248,
+    "bytes": 335,
+    "code_sha256": "b0433e220aef490ec4608f43b25ad8cb7d581cc169207fd0d31484bc38c0680f",
+    "instructions": 106,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Heap.h:89",
+    "symbol": "_ZN4HeapIN6Solver10VarOrderLtEE6insertEi"
+  },
+  {
+    "address": 15264,
+    "bytes": 255,
+    "code_sha256": "dafa0d0de98ea69aa1fe943f79735f39bf065ed800c615fc94530a5f5b149e59",
+    "instructions": 64,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:159",
+    "symbol": "_ZN6Solver11cancelUntilEi"
+  },
+  {
+    "address": 25664,
+    "bytes": 489,
+    "code_sha256": "ef6affee67827e15b4d8f3bfdf645c612e060a84ad151252a1930ee997c0bafb",
+    "instructions": 126,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:695",
+    "symbol": "_ZN6Solver11verifyModelEv"
+  },
+  {
+    "address": 20800,
+    "bytes": 428,
+    "code_sha256": "004540a16a9c51e94c390a0da231060946b601ac1241f832557c207d878c947a",
+    "instructions": 124,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:352",
+    "symbol": "_ZN6Solver12analyzeFinalE3LitR3vecIS0_E"
+  },
+  {
+    "address": 14272,
+    "bytes": 220,
+    "code_sha256": "2e6f976488177bf9fcc60020c9780f642d2a62d29ae53962aaf479c32228fbcc",
+    "instructions": 65,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:126",
+    "symbol": "_ZN6Solver12attachClauseER6Clause"
+  },
+  {
+    "address": 14496,
+    "bytes": 639,
+    "code_sha256": "a756f8b91afa45ec4ba53b9a81eca1fddebafd9bebf1d6f125a8ff8c3e333fa5",
+    "instructions": 171,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:134",
+    "symbol": "_ZN6Solver12detachClauseER6Clause"
+  },
+  {
+    "address": 20176,
+    "bytes": 624,
+    "code_sha256": "d90d62b93de0ee4fae0d2656cd0c932c40c637128cbcd43283c7e1d42cf1f9ea",
+    "instructions": 157,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:314",
+    "symbol": "_ZN6Solver12litRedundantE3Litj"
+  },
+  {
+    "address": 15136,
+    "bytes": 18,
+    "code_sha256": "671fb2e8b03180876db573e89a6d58265119c02191b60cf98d6c3ec4e4a205cb",
+    "instructions": 7,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:144",
+    "symbol": "_ZN6Solver12removeClauseER6Clause"
+  },
+  {
+    "address": 15520,
+    "bytes": 643,
+    "code_sha256": "5f271c26159a15e0431f59277430c373a615f96cd77713f70d39fe298f04a5e5",
+    "instructions": 160,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:175",
+    "symbol": "_ZN6Solver13pickBranchLitEid"
+  },
+  {
+    "address": 21664,
+    "bytes": 197,
+    "code_sha256": "75e23cd22ac7d558e15841b9957bbb0fbd1269ca394a42326b2b32ef9ae5deae",
+    "instructions": 66,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Vec.h:71",
+    "symbol": "_ZN6Solver15removeSatisfiedER3vecIP6ClauseE"
+  },
+  {
+    "address": 13104,
+    "bytes": 157,
+    "code_sha256": "6b9a415aedb4d857f0dac49b0768e93e3ab53e168f5a7148692d69aa6fa9bdaf",
+    "instructions": 44,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:382",
+    "symbol": "_ZN6Solver16uncheckedEnqueueE3LitP6Clause"
+  },
+  {
+    "address": 26160,
+    "bytes": 662,
+    "code_sha256": "902a1d8671acb54aa80d2973d65811b4145a592459a91c89549e91f8490d67d7",
+    "instructions": 152,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:718",
+    "symbol": "_ZN6Solver17checkLiteralCountEv"
+  },
+  {
+    "address": 24704,
+    "bytes": 952,
+    "code_sha256": "8f3d12479bd70a7a889bb03895afa6441ced49f4ebc3c58d985aa84edc4a2550",
+    "instructions": 245,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:653",
+    "symbol": "_ZN6Solver5solveERK3vecI3LitE"
+  },
+  {
+    "address": 9600,
+    "bytes": 87,
+    "code_sha256": "c9598f5af4cb6ea8fa26e0a51ed3b10ef1656ec8ba2dd9534674e9a24d1f04d6",
+    "instructions": 25,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.h:249",
+    "symbol": "_ZN6Solver5solveEv"
+  },
+  {
+    "address": 11184,
+    "bytes": 913,
+    "code_sha256": "440af8f6046a72dc830ac8b5da8eb192937d2f1eeb6d3dcac9562570d9f1defa",
+    "instructions": 208,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:74",
+    "symbol": "_ZN6Solver6newVarEbb"
+  },
+  {
+    "address": 22240,
+    "bytes": 2197,
+    "code_sha256": "245549fb2df357368f7793ed28fefdfd9567c9bced18103011f7c78e5378745d",
+    "instructions": 517,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:548",
+    "symbol": "_ZN6Solver6searchEii"
+  },
+  {
+    "address": 16176,
+    "bytes": 3992,
+    "code_sha256": "5034aac5f28dbaf02972237c272b4f1d2c893b2676e3eb96a6760698c46c97f0",
+    "instructions": 946,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:222",
+    "symbol": "_ZN6Solver7analyzeEP6ClauseR3vecI3LitERi"
+  },
+  {
+    "address": 21232,
+    "bytes": 428,
+    "code_sha256": "eeab0aab9a470313a05198f869b9b4625ca4e920addccd1767292a3d5cf63143",
+    "instructions": 120,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:466",
+    "symbol": "_ZN6Solver8reduceDBEv"
+  },
+  {
+    "address": 21872,
+    "bytes": 367,
+    "code_sha256": "b2c7c852d645933ca3f89d2677b747674a33bde8d51da28d89a7d319ba7e6d47",
+    "instructions": 98,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:509",
+    "symbol": "_ZN6Solver8simplifyEv"
+  },
+  {
+    "address": 12112,
+    "bytes": 991,
+    "code_sha256": "0fe025b02c1467bb85f9ba9992c18977d96cf788b95f57177783e630243a3d0f",
+    "instructions": 258,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:96",
+    "symbol": "_ZN6Solver9addClauseER3vecI3LitE"
+  },
+  {
+    "address": 13264,
+    "bytes": 1000,
+    "code_sha256": "164c268795dc69ee8b57203ae29f5803eb04db9f64f9523e9264ef141a07dd5e",
+    "instructions": 247,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:407",
+    "symbol": "_ZN6Solver9propagateEv"
+  },
+  {
+    "address": 9696,
+    "bytes": 292,
+    "code_sha256": "103d028dc58dc57571c5a671988e37bf8d0f1cb8d81054e8d42a15bbd38f726a",
+    "instructions": 0,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Vec.h:59",
+    "symbol": "_ZN6SolverC1Ev"
+  },
+  {
+    "address": 9696,
+    "bytes": 292,
+    "code_sha256": "103d028dc58dc57571c5a671988e37bf8d0f1cb8d81054e8d42a15bbd38f726a",
+    "instructions": 42,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Vec.h:59",
+    "symbol": "_ZN6SolverC2Ev"
+  },
+  {
+    "address": 10000,
+    "bytes": 1171,
+    "code_sha256": "afa417e5d148f56026bb0a27db911d9764a935b0719506606ee3d5da03219f23",
+    "instructions": 0,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:60",
+    "symbol": "_ZN6SolverD1Ev"
+  },
+  {
+    "address": 10000,
+    "bytes": 1171,
+    "code_sha256": "afa417e5d148f56026bb0a27db911d9764a935b0719506606ee3d5da03219f23",
+    "instructions": 198,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:60",
+    "symbol": "_ZN6SolverD2Ev"
+  },
+  {
+    "address": 24448,
+    "bytes": 243,
+    "code_sha256": "e24b0da3b2d95306264d4a6fdce71b5962c2f06de1b6785d3518ea6b58bc326c",
+    "instructions": 62,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:640",
+    "symbol": "_ZNK6Solver16progressEstimateEv"
+  },
+  {
+    "address": 15168,
+    "bytes": 86,
+    "code_sha256": "aa4e776060315537480e7b852c6cc16314c218e4fecab5d5a5af43577a8647df",
+    "instructions": 28,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Solver.cpp:149",
+    "symbol": "_ZNK6Solver9satisfiedERK6Clause"
+  },
+  {
+    "address": 4944,
+    "bytes": 38,
+    "code_sha256": "dcf5c36dfd1e8ff264bcd7dfb3f6082a7fb3f66dafada43e1f778faa3b930ed7",
+    "instructions": 14,
+    "source_location": "??:?",
+    "symbol": "_start"
+  },
+  {
+    "address": 5760,
+    "bytes": 3327,
+    "code_sha256": "a89f62a372b88035fd2c4c5be7854486c3dd40385e1cd98bff54c7e5d22322f6",
+    "instructions": 727,
+    "source_location": "${CHECKOUT}/build/realworld-test-suite/MultiSource/Applications/minisat/Main.cpp:233",
+    "symbol": "main"
+  }
+]
