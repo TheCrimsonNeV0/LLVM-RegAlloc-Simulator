@@ -270,9 +270,14 @@ IP/offset, PID/TID, time, event, period and DSO, plus full rankings/lost-sample 
 They reproduce published analysis, but cannot re-unwind missing original stack
 bytes: full raw perf-data reproducibility is **not** claimed.
 
-Focused parsing, byte-output, hierarchical-analysis and session-cleanup tests,
-parent tooling/Python/native regressions and ASan/UBSan transcripts are under
-`validation/`. Leak checking remains disabled under the sandbox's ptrace restriction;
+Validation passed: 21 focused profiling/parser/analysis/session-cleanup tests,
+35 parent tooling tests, 25 historical tooling/publication tests, 102 Python
+regressions, 5 native CTest targets, 1 hybrid policy target, and 1 hybrid ASan/UBSan
+target with leak detection disabled. Transcripts are under `validation/`.
+A clean Git clone regenerated all 25 PNG/SVG/PDF figure sets, tables and this
+report with no tracked-file changes, verified 773 input hashes/recomputed sample
+rankings, and passed all 21 focused tests using only saved data and external
+Python packages; no ignored compiler, suite or executable was available. Leak checking remains disabled under the sandbox's ptrace restriction;
 a full sanitized LLVM build was not performed. The clean-checkout audit tests
 saved-data regeneration without ignored local files; exact scope is recorded
 there. A fresh LLVM build and second-machine performance reproduction are untested.

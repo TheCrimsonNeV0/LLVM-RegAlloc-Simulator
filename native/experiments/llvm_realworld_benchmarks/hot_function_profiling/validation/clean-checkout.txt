@@ -1,0 +1,26 @@
+Clean temporary Git clone audit, same machine
+Commit: 0050c18df2809eca071047f95f6d870a778f5315
+Clone: git clone --quiet --no-hardlinks --branch codex/llvm-hot-function-profiling <local-repository> <temporary-clone>
+
+No ignored LLVM binaries/source/build directories, perf.data, public-suite checkout
+or workload executables were present in the clone. Existing external Python
+3.12.14/Matplotlib 3.10.8 packages were used as the documented analysis dependencies.
+Dependency installation itself was not repeated.
+
+Commands executed from the clone:
+python -B native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/integrity.py
+python -B native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/analyze.py native/experiments/llvm_realworld_benchmarks/hot_function_profiling/runs/evaluation_initial_1795320238077877035 native/experiments/llvm_realworld_benchmarks/hot_function_profiling/runs/evaluation_additional_1795322851208423845
+python -B native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tools/make_report.py
+python -B -m unittest discover -s native/experiments/llvm_realworld_benchmarks/hot_function_profiling/tests -v
+git status --short
+
+Outcome:
+- 773 immutable input files verified.
+- Decoded self-sample counts/rankings recomputed successfully.
+- All numerical tables, report, and 25 figures in each of PNG/SVG/PDF regenerated.
+- Git status remained empty: regenerated tracked outputs were byte-identical.
+- All 21 focused tests passed, including the separate-job-group timeout regression.
+
+Not tested in this audit: fresh LLVM build, package installation, new profiling
+permission setup, re-execution of the complete benchmark cohorts, or second-machine
+performance reproduction. These remain documented workflows, not claimed results.
